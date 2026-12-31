@@ -1,0 +1,4 @@
+chapter_id,chapter_name,chapter_description,item_id,item_name,item_description,questions
+AIMS-PROXY,Fictional AI oversight program,Original fixture; not official standard,AI-01,AI triage privileged access,Each enabled privileged human account in the fictional AI-assisted exception triage service has exactly one active employee owner.,N/A
+AIMS-PROXY,Fictional AI oversight program,Original fixture; not official standard,AI-02,AI use and impact review,"The proposed AI triage service has a documented intended use, affected stakeholders, impact assessment and approval before launch.",N/A
+AIMS-PROXY,Fictional AI oversight program,Original fixture; not official standard,AI-03,Human oversight and quality monitoring,"The AI triage service records reviewer overrides, incorrect suggestions and escalation decisions; an accountable owner periodically reviews the results.",N/A

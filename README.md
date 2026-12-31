@@ -21,6 +21,7 @@ A public research and architecture project by John Flack, FAIR-CCRP, exploring t
 | [Experiment results](docs/benchmark-results.md) | End-to-end results, risk scenario, portability and comparison boundaries |
 | [Market benchmark evidence](docs/market-benchmark-evidence.md) | Paired published hosting fees, customer studies and commissioned economic models |
 | [Field trial protocol](benchmark/field-protocol.md) | Equivalent inputs, quality gates, effort and lifetime-cost measurement |
+| [Free Eramba and framework trial](docs/eramba-free-framework-comparison.md) | Zero-cost comparator, content licensing, ten original cross-profile claims and import drafts |
 | [Sample proof packet](reports/sample-proof.json) | Portable degraded → later synthetic retest, receipts and proposed closure |
 | [Matched benchmark JSON](reports/matched-benchmark.json) | Full local results and explicit NOT_RUN external comparators |
 
@@ -28,6 +29,7 @@ A public research and architecture project by John Flack, FAIR-CCRP, exploring t
 python -m grc_slice demo
 python -m grc_slice verify reports/demo-bundle.json
 python -m grc_slice benchmark
+python -m grc_slice frameworks
 python -m unittest discover -s tests -v
 ```
 

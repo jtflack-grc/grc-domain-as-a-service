@@ -1,0 +1,4 @@
+chapter_id,chapter_name,chapter_description,item_id,item_name,item_description,questions
+ISMS-PROXY,Fictional information security program,Original fixture; not official standard,IS-01,Privileged identity reconciliation,Each enabled privileged human ledger account has exactly one active employee owner.,N/A
+ISMS-PROXY,Fictional information security program,Original fixture; not official standard,IS-02,Independent change approval,Ledger changes have independent prior approval or a valid independently approved exception reported separately.,N/A
+ISMS-PROXY,Fictional information security program,Original fixture; not official standard,IS-03,Management review,"Management records its review of security objectives, program effectiveness, and improvement decisions.",N/A

@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "label": "ORIGINAL FICTIONAL OBLIGATIONS; NOT FRAMEWORK TEXT OR A COMPLIANCE ASSESSMENT",
+  "profiles": [
+    {"id": "ISMS-PROXY", "family": "ISO/IEC 27001:2022", "title": "Fictional information security program", "source": "https://www.iso.org/standard/27001"},
+    {"id": "SOC-PROXY", "family": "SOC 2 trust services criteria", "title": "Fictional customer assurance program", "source": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"},
+    {"id": "AIMS-PROXY", "family": "ISO/IEC 42001:2023", "title": "Fictional AI oversight program", "source": "https://www.iso.org/standard/42001"}
+  ],
+  "claims": [
+    {"id":"IS-01","profile":"ISMS-PROXY","title":"Privileged identity reconciliation","statement":"Each enabled privileged human ledger account has exactly one active employee owner.","scope":"ledger-production","period":"case","control":"AC-001","version":1,"mapping":"exact"},
+    {"id":"IS-02","profile":"ISMS-PROXY","title":"Independent change approval","statement":"Ledger changes have independent prior approval or a valid independently approved exception reported separately.","scope":"ledger-production","period":"case","control":"CM-001","version":1,"mapping":"exact"},
+    {"id":"IS-03","profile":"ISMS-PROXY","title":"Management review","statement":"Management records its review of security objectives, program effectiveness, and improvement decisions.","scope":"ledger-production","period":"case","control":null,"version":null,"mapping":"none"},
+    {"id":"SO-01","profile":"SOC-PROXY","title":"Privileged identity reconciliation","statement":"For the scoped service, each enabled privileged human ledger account has exactly one active employee owner.","scope":"ledger-production","period":"case","control":"AC-001","version":1,"mapping":"exact"},
+    {"id":"SO-02","profile":"SOC-PROXY","title":"Independent change approval","statement":"For the scoped ledger service, changes have independent prior approval or a valid independently approved exception reported separately.","scope":"ledger-production","period":"case","control":"CM-001","version":1,"mapping":"exact"},
+    {"id":"SO-03","profile":"SOC-PROXY","title":"Prior-period change approval","statement":"The same ledger change approval claim must be evidenced for November 2026.","scope":"ledger-production","period":["2026-11-01T00:00:00Z","2026-12-01T00:00:00Z"],"control":"CM-001","version":1,"mapping":"exact"},
+    {"id":"SO-04","profile":"SOC-PROXY","title":"All privileged account ownership","statement":"Human and non-human privileged ledger identities have current authorized owners.","scope":"ledger-production","period":"case","control":"AC-001","version":1,"mapping":"partial"},
+    {"id":"AI-01","profile":"AIMS-PROXY","title":"AI triage privileged access","statement":"Each enabled privileged human account in the fictional AI-assisted exception triage service has exactly one active employee owner.","scope":"ai-triage-production","period":"case","control":"AC-001","version":1,"mapping":"exact"},
+    {"id":"AI-02","profile":"AIMS-PROXY","title":"AI use and impact review","statement":"The proposed AI triage service has a documented intended use, affected stakeholders, impact assessment and approval before launch.","scope":"ai-triage-production","period":"case","control":null,"version":null,"mapping":"none"},
+    {"id":"AI-03","profile":"AIMS-PROXY","title":"Human oversight and quality monitoring","statement":"The AI triage service records reviewer overrides, incorrect suggestions and escalation decisions; an accountable owner periodically reviews the results.","scope":"ai-triage-production","period":"case","control":null,"version":null,"mapping":"none"}
+  ]
+}

@@ -6,6 +6,7 @@ This protocol is ready for authorized isolated product access. No registration, 
 
 1. **Managed**: Eramba Enterprise hosted (paired comparator), then optionally Vanta or Drata if the plan includes needed capabilities.
 2. **Packaged self-hosted**: Eramba Enterprise self-hosted (same edition as #1); CISO Assistant Community as a separately identified alternative.
+   For a zero-cost narrower comparison, use [Eramba Community and the original obligation profiles](../docs/eramba-free-framework-comparison.md). Keep it separate from the Enterprise hosting pair.
 3. **Domain-owned**: this exact code version and workload. Independent SQL execution is a local rule cross-check, not comparator #2.
 
 Record exact product, version/edition, trial limits, config effort, support arrangement, instance size, scope/missing features, license and operator identity/role. Use equivalent synthetic inputs; no production or confidential data. Avoid external platform actions if access has not been explicitly authorized.
@@ -17,7 +18,7 @@ Record exact product, version/edition, trial limits, config effort, support arra
 - For each case, retain obtained status, control/claim identifier, evidence source/period/scope references, reviewer decision, risk assumptions, actual treatment recommendation, timestamps, reviewer notes and human minutes. Missing inputs should never become a pass. Valid exception is distinct from pass.
 - Run in randomized case order. Hold expected labels away from evaluators where possible; require independent reviewer adjudication of result and proof, then document disagreements. Assess scope/completeness, not screenshots alone. Capture false pass, false fail, abstention, correct status, result and evidence trace coverage; do not equate compliance pass rate with correctness.
 - Separate measured machine elapsed time, human task minutes, integration/build/setup hours, and independent reviewer hours. Count residual work (export preparation, evidence collection, investigation, approvals, manual exceptions). Starting clock includes fixture ingestion and finishes at independently reviewable result. Avoid comparing machine runtime to employee labor.
-- Reused claims: explicitly add one equivalent and one non-equivalent request for each control in a follow-on cohort; measure unique versus overlapping claim time and incorrect evidence reuse. Not included in current 40-claim result.
+- Reused claims: explicitly add one equivalent and one non-equivalent request for each control in a follow-on cohort; measure unique versus overlapping claim time and incorrect evidence reuse. Not included in current 40-claim result; the separate original-proxy cohort is now executable using `python -m grc_slice.frameworks`.
 
 ## Maintenance and ownership
 
