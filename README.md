@@ -12,6 +12,27 @@ A public research and architecture project by John Flack, FAIR-CCRP, exploring t
 - Four shared services and ten domain modules can represent the entire corpus without creating thirty disconnected applications.
 - An independent, domain-owned approach deserves a fair comparison with managed SaaS and existing self-hosted alternatives. Lower development friction does not eliminate maintenance, security, governance or operational cost.
 
+## Executable research slice
+
+**Steps 2–3 implemented and tested; step 4 partially executed.** A fixture-only assurance-to-risk workflow connects two versioned controls to source coverage, claim-specific evidence, test receipts, findings, a bounded loss scenario and a human-review treatment recommendation. Twenty synthetic cases, 40 control outcomes, 20 scenario decisions and five accelerated maintenance drills are reproducible. Both Python and a local SQL predicate reference matched the author-defined fixture oracle; no external GRC tenant has been tested.
+
+| Artifact | Purpose |
+|---|---|
+| [Experiment results](docs/benchmark-results.md) | End-to-end results, risk scenario, portability and comparison boundaries |
+| [Market benchmark evidence](docs/market-benchmark-evidence.md) | Paired published hosting fees, customer studies and commissioned economic models |
+| [Field trial protocol](benchmark/field-protocol.md) | Equivalent inputs, quality gates, effort and lifetime-cost measurement |
+| [Sample proof packet](reports/sample-proof.json) | Portable degraded → later synthetic retest, receipts and proposed closure |
+| [Matched benchmark JSON](reports/matched-benchmark.json) | Full local results and explicit NOT_RUN external comparators |
+
+```sh
+python -m grc_slice demo
+python -m grc_slice verify reports/demo-bundle.json
+python -m grc_slice benchmark
+python -m unittest discover -s tests -v
+```
+
+No credentials, subscriptions, containers, connection to external systems or paid dependencies are required to replay this local experiment. The [catalog](fixtures/catalog.json), [model](fixtures/risk_model.json), [raw workload](fixtures/workload.json) and [expected results](fixtures/expected.json) are checked in. All inputs and risk estimates are fictional; no automated risk acceptance or production assurance claim.
+
 ## Read the research
 
 | Artifact | Purpose |
@@ -23,7 +44,7 @@ A public research and architecture project by John Flack, FAIR-CCRP, exploring t
 | [Reference architecture](docs/architecture.md) | Shared services, domain modules, lifecycle and proposed vertical slices |
 | [Portfolio reuse](docs/portfolio-reuse.md) | Existing public work that may be reused or adapted |
 | [Domain as a Service](docs/domain-as-a-service.md) | Thesis, alternatives, historical analogy and counterarguments |
-| [Benchmark design](docs/benchmark-design.md) | An experiment that could disprove the thesis |
+| [Benchmark design](docs/benchmark-design.md) | Pre-study design and falsification criteria |
 | [Research companions](docs/research-companions.md) | Additional research leads and webinars |
 
 The canonical corpus is [projects.json](data/projects.json); [CSV](data/projects.csv) is available for analysis and [summary.json](data/summary.json) for downstream reporting. [Module definitions](data/modules.json) are analyst-defined and nonexclusive.
@@ -38,7 +59,7 @@ python scripts/analyze.py --check
 python -m unittest discover -s tests -v
 ```
 
-The script validates the corpus and regenerates the summary, CSV, and register. It does not contact external systems. No credentials, scans, paid services, workplace data, or live infrastructure are required. This snapshot records a research design as of December 31, 2026; no product functionality or benchmark findings are implied.
+The script validates the corpus and regenerates the summary, CSV, and register. It does not contact external systems. No credentials, scans, paid services, workplace data, or live infrastructure are required. The corpus snapshot records the original research design as of December 31, 2026. The separate fixture experiment documents measured local results, not production functionality or vendor comparison results.
 
 ## Attribution and permissions
 

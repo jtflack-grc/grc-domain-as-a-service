@@ -1,6 +1,6 @@
 # Reference architecture: a domain-owned GRC control plane
 
-**Status:** conceptual research specification, not deployed software. All named modules came from the rolling analysis. Interfaces and lifecycle below are proposals. No live systems, scanning, credentials, employer or client data are required for the initial research prototype.
+**Status:** conceptual full-system architecture; the initial fixture-only [assurance-to-risk slice](benchmark-results.md) has been implemented and evaluated. Other interfaces and lifecycle below remain proposals, not deployed software. No live systems, scanning, credentials, employer or client data are required for the initial research prototype.
 
 ## Why not thirty applications?
 
@@ -107,4 +107,4 @@ Start with fixture datasets and public references only. No scraping private trus
 
 ## Proposed next gate
 
-No implementation starts until a single high-value slice is selected, existing licenses/interfaces are examined and duplicate development ruled out. Build may be rejected in favor of adapting an existing tool. The research package is itself the initial artifact. [Benchmark](benchmark-design.md) defines how to test ownership economics. A full stack, plugin ecosystem, cloud service or production compliance claims are explicitly out of scope for this commit.
+The first high-value slice has been selected and implemented in `grc_slice/`, using public research patterns and independently authored code (not importing existing repositories). Its fixture evidence, risk decision and matched local evaluation are in [results](benchmark-results.md). The rest of this architecture remains prospective. The next gate is an authorized same-workload product trial using the [field protocol](../benchmark/field-protocol.md), not a general platform build. A full stack, cloud service and production compliance claims remain out of scope.

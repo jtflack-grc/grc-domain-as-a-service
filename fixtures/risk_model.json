@@ -1,0 +1,16 @@
+{
+  "id":"RS-001","version":1,"scope":"ledger-production",
+  "scenario":"An unauthorized financially material production change causes a service disruption or incorrect ledger processing and response costs.",
+  "time_horizon_years":1,"currency":"USD","trials":12000,"seed":20261231,
+  "threat_events_per_year":[1.0,3.0,7.0],
+  "loss_per_event":[80000,220000,600000],
+  "conditional_loss_probability":{
+    "effective":[0.03,0.07,0.12],
+    "exception":[0.08,0.16,0.30],
+    "degraded":[0.20,0.35,0.55],
+    "uncertain":[0.06,0.25,0.60]
+  },
+  "risk_appetite":{"annual_loss_threshold":300000,"max_exceedance_probability":0.15},
+  "treatment":{"id":"TR-001","description":"Restore the demonstrated controls, verify complete source coverage, and independently retest","annualized_cost":35000,"assumed_post_treatment_state":"effective"},
+  "assumptions":"Synthetic analyst-elicited examples; conditional loss probability is not measured control effectiveness. Frequency and per-event loss are held constant. Combined failures change one scenario's susceptibility state rather than summing duplicate losses. An independently reviewed model and actual evidence would be required for decision authority."
+}

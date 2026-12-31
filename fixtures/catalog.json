@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "catalog_version": "1.0.0",
+  "controls": [
+    {"id":"AC-001","version":1,"title":"Privileged human identities have an active HR owner","scope":"ledger-production","owner":"Identity Operations","test":"active_privileged_owner","required_sources":["hr","iam"],"max_age_hours":48,"assertion":"Every enabled privileged human account is linked to exactly one active employee. Non-human accounts are outside this specific claim."},
+    {"id":"CM-001","version":1,"title":"Production changes receive independent prior approval","scope":"ledger-production","owner":"Change Management","test":"independent_approval","required_sources":["changes","exceptions"],"max_age_hours":48,"assertion":"Every executed in-scope change has an independent approval before execution, or a recorded, scoped, independently approved exception valid at execution. Exceptions are not ordinary passes."}
+  ]
+}

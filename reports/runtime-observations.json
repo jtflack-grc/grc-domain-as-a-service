@@ -1,0 +1,58 @@
+{
+  "method": "Sequential fresh Python subprocess wall time: process startup, deterministic input, 20-case batch, local disk round-trip and replay or five change drills. No warm subprocess reused. No human labor or remote APIs.",
+  "python": "3.12.16",
+  "sqlite": "3.55.0",
+  "os": "Linux",
+  "repeats": 5,
+  "observations": [
+    {
+      "backend": "python",
+      "task": "bundle_replay",
+      "runs_seconds": [
+        0.2693,
+        0.2471,
+        0.2334,
+        0.2836,
+        0.2476
+      ],
+      "median_seconds": 0.2476
+    },
+    {
+      "backend": "sqlite",
+      "task": "bundle_replay",
+      "runs_seconds": [
+        0.2726,
+        0.2629,
+        0.1819,
+        0.1843,
+        0.3394
+      ],
+      "median_seconds": 0.2629
+    },
+    {
+      "backend": "python",
+      "task": "maintenance_batch",
+      "runs_seconds": [
+        0.5011,
+        0.3923,
+        0.4005,
+        0.3292,
+        0.315
+      ],
+      "median_seconds": 0.3923
+    },
+    {
+      "backend": "sqlite",
+      "task": "maintenance_batch",
+      "runs_seconds": [
+        0.3421,
+        0.4627,
+        0.4196,
+        0.421,
+        0.4496
+      ],
+      "median_seconds": 0.421
+    }
+  ],
+  "limitations": "Single shared execution environment; variable load/cache, tiny synthetic workload, no deployment or product data. Does not compare GRC vendor performance."
+}

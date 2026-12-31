@@ -1,0 +1,1407 @@
+{
+  "backend_control_disagreements": 0,
+  "comparators": [
+    {
+      "maintenance": [
+        {
+          "expected": "v2 preserves baseline statuses; v99 abstains",
+          "id": "M01",
+          "observed": {
+            "v2": [
+              "PASS",
+              "PASS"
+            ],
+            "v99": [
+              "UNKNOWN",
+              "PASS"
+            ]
+          },
+          "operation": "HR source adapter v2 and unsupported v99",
+          "pass": true
+        },
+        {
+          "expected": "same input becomes UNKNOWN rather than retaining old green status",
+          "id": "M02",
+          "observed": [
+            "UNKNOWN",
+            "PASS"
+          ],
+          "operation": "Tightened evidence freshness contract 48h to 8h (AC-001 rev 2)",
+          "pass": true
+        },
+        {
+          "expected": "valid EXCEPTION becomes FAIL on expired variant",
+          "id": "M03",
+          "observed": [
+            [
+              "PASS",
+              "EXCEPTION"
+            ],
+            [
+              "PASS",
+              "FAIL"
+            ]
+          ],
+          "operation": "Change exception validity at execution",
+          "pass": true
+        },
+        {
+          "expected": "control status and mean loss unchanged; recommendation changes",
+          "id": "M04",
+          "observed": {
+            "after": [
+              [
+                "PASS",
+                "PASS"
+              ],
+              "ESCALATE_TREATMENT_OPTIONS",
+              79687.67
+            ],
+            "before": [
+              [
+                "PASS",
+                "PASS"
+              ],
+              "MONITOR",
+              79687.67
+            ]
+          },
+          "operation": "Risk appetite revision only",
+          "pass": true
+        },
+        {
+          "expected": "restore replays; corrupted and inconsistent resealed outputs rejected",
+          "id": "M05",
+          "observed": {
+            "corruption_rejected": true,
+            "inconsistent_reseal_rejected": true,
+            "restore": true
+          },
+          "operation": "Portable export, clean-directory reconstruction and corrupt/resealed-output rejection",
+          "pass": true
+        }
+      ],
+      "name": "Domain-owned Python",
+      "score": {
+        "cases": 20,
+        "claims": 40,
+        "correct_claims": 40,
+        "correct_decisions": 20,
+        "correct_states": 20,
+        "correct_unknowns": 11,
+        "expected_unknowns": 11,
+        "false_fails": 0,
+        "false_passes": 0,
+        "rows": [
+          {
+            "actual_controls": {
+              "AC-001": "PASS",
+              "CM-001": "PASS"
+            },
+            "decision": "MONITOR",
+            "expected_controls": {
+              "AC-001": "PASS",
+              "CM-001": "PASS"
+            },
+            "expected_decision": "MONITOR",
+            "expected_state": "effective",
+            "id": "F01",
+            "match": true,
+            "state": "effective"
+          },
+          {
+            "actual_controls": {
+              "AC-001": "FAIL",
+              "CM-001": "PASS"
+            },
+            "decision": "RECOMMEND_TREATMENT",
+            "expected_controls": {
+              "AC-001": "FAIL",
+              "CM-001": "PASS"
+            },
+            "expected_decision": "RECOMMEND_TREATMENT",
+            "expected_state": "degraded",
+            "id": "F02",
+            "match": true,
+            "state": "degraded"
+          },
+          {
+            "actual_controls": {
+              "AC-001": "PASS",
+              "CM-001": "FAIL"
+            },
+            "decision": "RECOMMEND_TREATMENT",
+            "expected_controls": {
+              "AC-001": "PASS",
+              "CM-001": "FAIL"
+            },
+            "expected_decision": "RECOMMEND_TREATMENT",
+            "expected_state": "degraded",
+            "id": "F03",
+            "match": true,
+            "state": "degraded"
+          },
+          {
+            "actual_controls": {
+              "AC-001": "FAIL",
+              "CM-001": "FAIL"
+            },
+            "decision": "RECOMMEND_TREATMENT",
+            "expected_controls": {
+              "AC-001": "FAIL",
+              "CM-001": "FAIL"
+            },
+            "expected_decision": "RECOMMEND_TREATMENT",
+            "expected_state": "degraded",
+            "id": "F04",
+            "match": true,
+            "state": "degraded"
+          },
+          {
+            "actual_controls": {
+              "AC-001": "PASS",
+              "CM-001": "PASS"
+            },
+            "decision": "MONITOR",
+            "expected_controls": {
+              "AC-001": "PASS",
+              "CM-001": "PASS"
+            },
+            "expected_decision": "MONITOR",
+            "expected_state": "effective",
+            "id": "F05",
+            "match": true,
+            "state": "effective"
+          },
+          {
+            "actual_controls": {
+              "AC-001": "UNKNOWN",
+              "CM-001": "PASS"
+            },
+            "decision": "INVESTIGATE",
+            "expected_controls": {
+              "AC-001": "UNKNOWN",
+              "CM-001": "PASS"
+            },
+            "expected_decision": "INVESTIGATE",
+            "expected_state": "uncertain",
+            "id": "F06",
+            "match": true,
+            "state": "uncertain"
+          },
+          {
+            "actual_controls": {
+              "AC-001": "UNKNOWN",
+              "CM-001": "PASS"
+            },
+            "decision": "INVESTIGATE",
+            "expected_controls": {
+              "AC-001": "UNKNOWN",
+              "CM-001": "PASS"
+            },
+            "expected_decision": "INVESTIGATE",
+            "expected_state": "uncertain",
+            "id": "F07",
+            "match": true,
+            "state": "uncertain"
+          },
+          {
+            "actual_controls": {
+              "AC-001": "UNKNOWN",
+              "CM-001": "PASS"
+            },
+            "decision": "INVESTIGATE",
+            "expected_controls": {
+              "AC-001": "UNKNOWN",
+              "CM-001": "PASS"
+            },
+            "expected_decision": "INVESTIGATE",
+            "expected_state": "uncertain",
+            "id": "F08",
+            "match": true,
+            "state": "uncertain"
+          },
+          {
+            "actual_controls": {
+              "AC-001": "UNKNOWN",
+              "CM-001": "PASS"
+            },
+            "decision": "INVESTIGATE",
+            "expected_controls": {
+              "AC-001": "UNKNOWN",
+              "CM-001": "PASS"
+            },
+            "expected_decision": "INVESTIGATE",
+            "expected_state": "uncertain",
+            "id": "F09",
+            "match": true,
+            "state": "uncertain"
+          },
+          {
+            "actual_controls": {
+              "AC-001": "PASS",
+              "CM-001": "UNKNOWN"
+            },
+            "decision": "INVESTIGATE",
+            "expected_controls": {
+              "AC-001": "PASS",
+              "CM-001": "UNKNOWN"
+            },
+            "expected_decision": "INVESTIGATE",
+            "expected_state": "uncertain",
+            "id": "F10",
+            "match": true,
+            "state": "uncertain"
+          },
+          {
+            "actual_controls": {
+              "AC-001": "PASS",
+              "CM-001": "EXCEPTION"
+            },
+            "decision": "REVIEW_EXCEPTION",
+            "expected_controls": {
+              "AC-001": "PASS",
+              "CM-001": "EXCEPTION"
+            },
+            "expected_decision": "REVIEW_EXCEPTION",
+            "expected_state": "exception",
+            "id": "F11",
+            "match": true,
+            "state": "exception"
+          },
+          {
+            "actual_controls": {
+              "AC-001": "PASS",
+              "CM-001": "FAIL"
+            },
+            "decision": "RECOMMEND_TREATMENT",
+            "expected_controls": {
+              "AC-001": "PASS",
+              "CM-001": "FAIL"
+            },
+            "expected_decision": "RECOMMEND_TREATMENT",
+            "expected_state": "degraded",
+            "id": "F12",
+            "match": true,
+            "state": "degraded"
+          },
+          {
+            "actual_controls": {
+              "AC-001": "UNKNOWN",
+              "CM-001": "PASS"
+            },
+            "decision": "INVESTIGATE",
+            "expected_controls": {
+              "AC-001": "UNKNOWN",
+              "CM-001": "PASS"
+            },
+            "expected_decision": "INVESTIGATE",
+            "expected_state": "uncertain",
+            "id": "F13",
+            "match": true,
+            "state": "uncertain"
+          },
+          {
+            "actual_controls": {
+              "AC-001": "PASS",
+              "CM-001": "FAIL"
+            },
+            "decision": "RECOMMEND_TREATMENT",
+            "expected_controls": {
+              "AC-001": "PASS",
+              "CM-001": "FAIL"
+            },
+            "expected_decision": "RECOMMEND_TREATMENT",
+            "expected_state": "degraded",
+            "id": "F14",
+            "match": true,
+            "state": "degraded"
+          },
+          {
+            "actual_controls": {
+              "AC-001": "FAIL",
+              "CM-001": "PASS"
+            },
+            "decision": "RECOMMEND_TREATMENT",
+            "expected_controls": {
+              "AC-001": "FAIL",
+              "CM-001": "PASS"
+            },
+            "expected_decision": "RECOMMEND_TREATMENT",
+            "expected_state": "degraded",
+            "id": "F15",
+            "match": true,
+            "state": "degraded"
+          },
+          {
+            "actual_controls": {
+              "AC-001": "PASS",
+              "CM-001": "UNKNOWN"
+            },
+            "decision": "INVESTIGATE",
+            "expected_controls": {
+              "AC-001": "PASS",
+              "CM-001": "UNKNOWN"
+            },
+            "expected_decision": "INVESTIGATE",
+            "expected_state": "uncertain",
+            "id": "F16",
+            "match": true,
+            "state": "uncertain"
+          },
+          {
+            "actual_controls": {
+              "AC-001": "UNKNOWN",
+              "CM-001": "PASS"
+            },
+            "decision": "INVESTIGATE",
+            "expected_controls": {
+              "AC-001": "UNKNOWN",
+              "CM-001": "PASS"
+            },
+            "expected_decision": "INVESTIGATE",
+            "expected_state": "uncertain",
+            "id": "F17",
+            "match": true,
+            "state": "uncertain"
+          },
+          {
+            "actual_controls": {
+              "AC-001": "PASS",
+              "CM-001": "PASS"
+            },
+            "decision": "MONITOR",
+            "expected_controls": {
+              "AC-001": "PASS",
+              "CM-001": "PASS"
+            },
+            "expected_decision": "MONITOR",
+            "expected_state": "effective",
+            "id": "F18",
+            "match": true,
+            "state": "effective"
+          },
+          {
+            "actual_controls": {
+              "AC-001": "UNKNOWN",
+              "CM-001": "PASS"
+            },
+            "decision": "INVESTIGATE",
+            "expected_controls": {
+              "AC-001": "UNKNOWN",
+              "CM-001": "PASS"
+            },
+            "expected_decision": "INVESTIGATE",
+            "expected_state": "uncertain",
+            "id": "F19",
+            "match": true,
+            "state": "uncertain"
+          },
+          {
+            "actual_controls": {
+              "AC-001": "UNKNOWN",
+              "CM-001": "UNKNOWN"
+            },
+            "decision": "INVESTIGATE",
+            "expected_controls": {
+              "AC-001": "UNKNOWN",
+              "CM-001": "UNKNOWN"
+            },
+            "expected_decision": "INVESTIGATE",
+            "expected_state": "uncertain",
+            "id": "F20",
+            "match": true,
+            "state": "uncertain"
+          }
+        ]
+      },
+      "status": "EXECUTED"
+    },
+    {
+      "boundary": "Shares source adjudication and loss model; not an independently deployed self-hosted GRC product",
+      "maintenance": [
+        {
+          "expected": "v2 preserves baseline statuses; v99 abstains",
+          "id": "M01",
+          "observed": {
+            "v2": [
+              "PASS",
+              "PASS"
+            ],
+            "v99": [
+              "UNKNOWN",
+              "PASS"
+            ]
+          },
+          "operation": "HR source adapter v2 and unsupported v99",
+          "pass": true
+        },
+        {
+          "expected": "same input becomes UNKNOWN rather than retaining old green status",
+          "id": "M02",
+          "observed": [
+            "UNKNOWN",
+            "PASS"
+          ],
+          "operation": "Tightened evidence freshness contract 48h to 8h (AC-001 rev 2)",
+          "pass": true
+        },
+        {
+          "expected": "valid EXCEPTION becomes FAIL on expired variant",
+          "id": "M03",
+          "observed": [
+            [
+              "PASS",
+              "EXCEPTION"
+            ],
+            [
+              "PASS",
+              "FAIL"
+            ]
+          ],
+          "operation": "Change exception validity at execution",
+          "pass": true
+        },
+        {
+          "expected": "control status and mean loss unchanged; recommendation changes",
+          "id": "M04",
+          "observed": {
+            "after": [
+              [
+                "PASS",
+                "PASS"
+              ],
+              "ESCALATE_TREATMENT_OPTIONS",
+              79687.67
+            ],
+            "before": [
+              [
+                "PASS",
+                "PASS"
+              ],
+              "MONITOR",
+              79687.67
+            ]
+          },
+          "operation": "Risk appetite revision only",
+          "pass": true
+        },
+        {
+          "expected": "restore replays; corrupted and inconsistent resealed outputs rejected",
+          "id": "M05",
+          "observed": {
+            "corruption_rejected": true,
+            "inconsistent_reseal_rejected": true,
+            "restore": true
+          },
+          "operation": "Portable export, clean-directory reconstruction and corrupt/resealed-output rejection",
+          "pass": true
+        }
+      ],
+      "name": "Local relational SQL cross-check",
+      "score": {
+        "cases": 20,
+        "claims": 40,
+        "correct_claims": 40,
+        "correct_decisions": 20,
+        "correct_states": 20,
+        "correct_unknowns": 11,
+        "expected_unknowns": 11,
+        "false_fails": 0,
+        "false_passes": 0,
+        "rows": [
+          {
+            "actual_controls": {
+              "AC-001": "PASS",
+              "CM-001": "PASS"
+            },
+            "decision": "MONITOR",
+            "expected_controls": {
+              "AC-001": "PASS",
+              "CM-001": "PASS"
+            },
+            "expected_decision": "MONITOR",
+            "expected_state": "effective",
+            "id": "F01",
+            "match": true,
+            "state": "effective"
+          },
+          {
+            "actual_controls": {
+              "AC-001": "FAIL",
+              "CM-001": "PASS"
+            },
+            "decision": "RECOMMEND_TREATMENT",
+            "expected_controls": {
+              "AC-001": "FAIL",
+              "CM-001": "PASS"
+            },
+            "expected_decision": "RECOMMEND_TREATMENT",
+            "expected_state": "degraded",
+            "id": "F02",
+            "match": true,
+            "state": "degraded"
+          },
+          {
+            "actual_controls": {
+              "AC-001": "PASS",
+              "CM-001": "FAIL"
+            },
+            "decision": "RECOMMEND_TREATMENT",
+            "expected_controls": {
+              "AC-001": "PASS",
+              "CM-001": "FAIL"
+            },
+            "expected_decision": "RECOMMEND_TREATMENT",
+            "expected_state": "degraded",
+            "id": "F03",
+            "match": true,
+            "state": "degraded"
+          },
+          {
+            "actual_controls": {
+              "AC-001": "FAIL",
+              "CM-001": "FAIL"
+            },
+            "decision": "RECOMMEND_TREATMENT",
+            "expected_controls": {
+              "AC-001": "FAIL",
+              "CM-001": "FAIL"
+            },
+            "expected_decision": "RECOMMEND_TREATMENT",
+            "expected_state": "degraded",
+            "id": "F04",
+            "match": true,
+            "state": "degraded"
+          },
+          {
+            "actual_controls": {
+              "AC-001": "PASS",
+              "CM-001": "PASS"
+            },
+            "decision": "MONITOR",
+            "expected_controls": {
+              "AC-001": "PASS",
+              "CM-001": "PASS"
+            },
+            "expected_decision": "MONITOR",
+            "expected_state": "effective",
+            "id": "F05",
+            "match": true,
+            "state": "effective"
+          },
+          {
+            "actual_controls": {
+              "AC-001": "UNKNOWN",
+              "CM-001": "PASS"
+            },
+            "decision": "INVESTIGATE",
+            "expected_controls": {
+              "AC-001": "UNKNOWN",
+              "CM-001": "PASS"
+            },
+            "expected_decision": "INVESTIGATE",
+            "expected_state": "uncertain",
+            "id": "F06",
+            "match": true,
+            "state": "uncertain"
+          },
+          {
+            "actual_controls": {
+              "AC-001": "UNKNOWN",
+              "CM-001": "PASS"
+            },
+            "decision": "INVESTIGATE",
+            "expected_controls": {
+              "AC-001": "UNKNOWN",
+              "CM-001": "PASS"
+            },
+            "expected_decision": "INVESTIGATE",
+            "expected_state": "uncertain",
+            "id": "F07",
+            "match": true,
+            "state": "uncertain"
+          },
+          {
+            "actual_controls": {
+              "AC-001": "UNKNOWN",
+              "CM-001": "PASS"
+            },
+            "decision": "INVESTIGATE",
+            "expected_controls": {
+              "AC-001": "UNKNOWN",
+              "CM-001": "PASS"
+            },
+            "expected_decision": "INVESTIGATE",
+            "expected_state": "uncertain",
+            "id": "F08",
+            "match": true,
+            "state": "uncertain"
+          },
+          {
+            "actual_controls": {
+              "AC-001": "UNKNOWN",
+              "CM-001": "PASS"
+            },
+            "decision": "INVESTIGATE",
+            "expected_controls": {
+              "AC-001": "UNKNOWN",
+              "CM-001": "PASS"
+            },
+            "expected_decision": "INVESTIGATE",
+            "expected_state": "uncertain",
+            "id": "F09",
+            "match": true,
+            "state": "uncertain"
+          },
+          {
+            "actual_controls": {
+              "AC-001": "PASS",
+              "CM-001": "UNKNOWN"
+            },
+            "decision": "INVESTIGATE",
+            "expected_controls": {
+              "AC-001": "PASS",
+              "CM-001": "UNKNOWN"
+            },
+            "expected_decision": "INVESTIGATE",
+            "expected_state": "uncertain",
+            "id": "F10",
+            "match": true,
+            "state": "uncertain"
+          },
+          {
+            "actual_controls": {
+              "AC-001": "PASS",
+              "CM-001": "EXCEPTION"
+            },
+            "decision": "REVIEW_EXCEPTION",
+            "expected_controls": {
+              "AC-001": "PASS",
+              "CM-001": "EXCEPTION"
+            },
+            "expected_decision": "REVIEW_EXCEPTION",
+            "expected_state": "exception",
+            "id": "F11",
+            "match": true,
+            "state": "exception"
+          },
+          {
+            "actual_controls": {
+              "AC-001": "PASS",
+              "CM-001": "FAIL"
+            },
+            "decision": "RECOMMEND_TREATMENT",
+            "expected_controls": {
+              "AC-001": "PASS",
+              "CM-001": "FAIL"
+            },
+            "expected_decision": "RECOMMEND_TREATMENT",
+            "expected_state": "degraded",
+            "id": "F12",
+            "match": true,
+            "state": "degraded"
+          },
+          {
+            "actual_controls": {
+              "AC-001": "UNKNOWN",
+              "CM-001": "PASS"
+            },
+            "decision": "INVESTIGATE",
+            "expected_controls": {
+              "AC-001": "UNKNOWN",
+              "CM-001": "PASS"
+            },
+            "expected_decision": "INVESTIGATE",
+            "expected_state": "uncertain",
+            "id": "F13",
+            "match": true,
+            "state": "uncertain"
+          },
+          {
+            "actual_controls": {
+              "AC-001": "PASS",
+              "CM-001": "FAIL"
+            },
+            "decision": "RECOMMEND_TREATMENT",
+            "expected_controls": {
+              "AC-001": "PASS",
+              "CM-001": "FAIL"
+            },
+            "expected_decision": "RECOMMEND_TREATMENT",
+            "expected_state": "degraded",
+            "id": "F14",
+            "match": true,
+            "state": "degraded"
+          },
+          {
+            "actual_controls": {
+              "AC-001": "FAIL",
+              "CM-001": "PASS"
+            },
+            "decision": "RECOMMEND_TREATMENT",
+            "expected_controls": {
+              "AC-001": "FAIL",
+              "CM-001": "PASS"
+            },
+            "expected_decision": "RECOMMEND_TREATMENT",
+            "expected_state": "degraded",
+            "id": "F15",
+            "match": true,
+            "state": "degraded"
+          },
+          {
+            "actual_controls": {
+              "AC-001": "PASS",
+              "CM-001": "UNKNOWN"
+            },
+            "decision": "INVESTIGATE",
+            "expected_controls": {
+              "AC-001": "PASS",
+              "CM-001": "UNKNOWN"
+            },
+            "expected_decision": "INVESTIGATE",
+            "expected_state": "uncertain",
+            "id": "F16",
+            "match": true,
+            "state": "uncertain"
+          },
+          {
+            "actual_controls": {
+              "AC-001": "UNKNOWN",
+              "CM-001": "PASS"
+            },
+            "decision": "INVESTIGATE",
+            "expected_controls": {
+              "AC-001": "UNKNOWN",
+              "CM-001": "PASS"
+            },
+            "expected_decision": "INVESTIGATE",
+            "expected_state": "uncertain",
+            "id": "F17",
+            "match": true,
+            "state": "uncertain"
+          },
+          {
+            "actual_controls": {
+              "AC-001": "PASS",
+              "CM-001": "PASS"
+            },
+            "decision": "MONITOR",
+            "expected_controls": {
+              "AC-001": "PASS",
+              "CM-001": "PASS"
+            },
+            "expected_decision": "MONITOR",
+            "expected_state": "effective",
+            "id": "F18",
+            "match": true,
+            "state": "effective"
+          },
+          {
+            "actual_controls": {
+              "AC-001": "UNKNOWN",
+              "CM-001": "PASS"
+            },
+            "decision": "INVESTIGATE",
+            "expected_controls": {
+              "AC-001": "UNKNOWN",
+              "CM-001": "PASS"
+            },
+            "expected_decision": "INVESTIGATE",
+            "expected_state": "uncertain",
+            "id": "F19",
+            "match": true,
+            "state": "uncertain"
+          },
+          {
+            "actual_controls": {
+              "AC-001": "UNKNOWN",
+              "CM-001": "UNKNOWN"
+            },
+            "decision": "INVESTIGATE",
+            "expected_controls": {
+              "AC-001": "UNKNOWN",
+              "CM-001": "UNKNOWN"
+            },
+            "expected_decision": "INVESTIGATE",
+            "expected_state": "uncertain",
+            "id": "F20",
+            "match": true,
+            "state": "uncertain"
+          }
+        ]
+      },
+      "status": "EXECUTED_REFERENCE_ONLY"
+    },
+    {
+      "maintenance": null,
+      "name": "Eramba Enterprise self-hosted",
+      "reason": "No authenticated isolated installation or container runtime available; documentation and published pricing only",
+      "score": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "maintenance": null,
+      "name": "Eramba Enterprise hosted",
+      "reason": "No authorized product tenant; documentation and published pricing only",
+      "score": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "maintenance": null,
+      "name": "Vanta managed SaaS",
+      "reason": "No authorized tenant or plan confirmation; case studies and documentation only",
+      "score": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "maintenance": null,
+      "name": "CISO Assistant Community self-hosted",
+      "reason": "No installed Docker runtime; edition scope not yet verified in deployment",
+      "score": null,
+      "status": "NOT_RUN"
+    }
+  ],
+  "dataset_digest": "91d0fe58c13d2fc4c3897a94445faa7902a19eaf14ee818c937a01f673333ee2",
+  "day_30_day_90_operations": "NOT_RUN",
+  "experiment": "20 fixture cases; 2 control claims each; one risk decision per case",
+  "ground_truth": "Author-defined fixture labels, no blind or independent reviewer",
+  "measured_human_labor_hours": null,
+  "risk_examples": {
+    "F01": {
+      "annualized_treatment_cost": 35000,
+      "appetite": {
+        "annual_loss_threshold": 300000,
+        "max_exceedance_probability": 0.15
+      },
+      "approval": "NOT_GRANTED; human review required",
+      "assumed_post_treatment": {
+        "exceedance_curve": [
+          {
+            "loss": 0,
+            "probability": 0.225
+          },
+          {
+            "loss": 100000,
+            "probability": 0.224083
+          },
+          {
+            "loss": 200000,
+            "probability": 0.188333
+          },
+          {
+            "loss": 300000,
+            "probability": 0.12425
+          },
+          {
+            "loss": 500000,
+            "probability": 0.03575
+          },
+          {
+            "loss": 1000000,
+            "probability": 0.001583
+          },
+          {
+            "loss": 2000000,
+            "probability": 0.0
+          }
+        ],
+        "mean_annual_loss": 79687.67,
+        "p50": 0.0,
+        "p90": 343605.48,
+        "p95": 454340.38,
+        "p_exceed_appetite": 0.12425
+      },
+      "assumed_state": "effective",
+      "case": "F01",
+      "conditional_probability": [
+        0.03,
+        0.07,
+        0.12
+      ],
+      "current": {
+        "exceedance_curve": [
+          {
+            "loss": 0,
+            "probability": 0.225
+          },
+          {
+            "loss": 100000,
+            "probability": 0.224083
+          },
+          {
+            "loss": 200000,
+            "probability": 0.188333
+          },
+          {
+            "loss": 300000,
+            "probability": 0.12425
+          },
+          {
+            "loss": 500000,
+            "probability": 0.03575
+          },
+          {
+            "loss": 1000000,
+            "probability": 0.001583
+          },
+          {
+            "loss": 2000000,
+            "probability": 0.0
+          }
+        ],
+        "mean_annual_loss": 79687.67,
+        "p50": 0.0,
+        "p90": 343605.48,
+        "p95": 454340.38,
+        "p_exceed_appetite": 0.12425
+      },
+      "current_exceeds_appetite": false,
+      "decision_id": "aa9d5a66313d9d612f87e15fea1a4e32d54a49a7a2e3ad52f23a1279b1b6eb60",
+      "expected_loss_avoided": 0.0,
+      "illustrative_net_annual_benefit": -35000.0,
+      "known_failed_controls": [],
+      "limitations": "Synthetic analyst-elicited examples; conditional loss probability is not measured control effectiveness. Frequency and per-event loss are held constant. Combined failures change one scenario's susceptibility state rather than summing duplicate losses. An independently reviewed model and actual evidence would be required for decision authority.",
+      "receipt_ids": [
+        "29597d5a198dee22ff0a8162c04fcc69fc24b4f02ca75e1e5644acda1579f31e",
+        "d1b11c4a5414de39c04c33efa29d6ce2763210edc1e41cd2374e60bd55c80f3b"
+      ],
+      "recommendation": "MONITOR",
+      "risk_id": "RS-001",
+      "risk_model_digest": "ecd3b8625623baf97c94b4459048a17999355d4b2f8cca5011cc0aa627366108",
+      "risk_model_version": 1,
+      "scenario": "An unauthorized financially material production change causes a service disruption or incorrect ledger processing and response costs.",
+      "unresolved_controls": []
+    },
+    "F04": {
+      "annualized_treatment_cost": 35000,
+      "appetite": {
+        "annual_loss_threshold": 300000,
+        "max_exceedance_probability": 0.15
+      },
+      "approval": "NOT_GRANTED; human review required",
+      "assumed_post_treatment": {
+        "exceedance_curve": [
+          {
+            "loss": 0,
+            "probability": 0.225
+          },
+          {
+            "loss": 100000,
+            "probability": 0.224083
+          },
+          {
+            "loss": 200000,
+            "probability": 0.188333
+          },
+          {
+            "loss": 300000,
+            "probability": 0.12425
+          },
+          {
+            "loss": 500000,
+            "probability": 0.03575
+          },
+          {
+            "loss": 1000000,
+            "probability": 0.001583
+          },
+          {
+            "loss": 2000000,
+            "probability": 0.0
+          }
+        ],
+        "mean_annual_loss": 79687.67,
+        "p50": 0.0,
+        "p90": 343605.48,
+        "p95": 454340.38,
+        "p_exceed_appetite": 0.12425
+      },
+      "assumed_state": "degraded",
+      "case": "F04",
+      "conditional_probability": [
+        0.2,
+        0.35,
+        0.55
+      ],
+      "current": {
+        "exceedance_curve": [
+          {
+            "loss": 0,
+            "probability": 0.709417
+          },
+          {
+            "loss": 100000,
+            "probability": 0.70775
+          },
+          {
+            "loss": 200000,
+            "probability": 0.646
+          },
+          {
+            "loss": 300000,
+            "probability": 0.532583
+          },
+          {
+            "loss": 500000,
+            "probability": 0.333
+          },
+          {
+            "loss": 1000000,
+            "probability": 0.092667
+          },
+          {
+            "loss": 2000000,
+            "probability": 0.00275
+          }
+        ],
+        "mean_annual_loss": 409118.82,
+        "p50": 331326.45,
+        "p90": 969552.92,
+        "p95": 1198851.35,
+        "p_exceed_appetite": 0.532583
+      },
+      "current_exceeds_appetite": true,
+      "decision_id": "25e151ffef78931fceb1213d5e8964b865af641f6f7ab820ff6d72bdb2e93a6a",
+      "expected_loss_avoided": 329431.15,
+      "illustrative_net_annual_benefit": 294431.15,
+      "known_failed_controls": [
+        "AC-001",
+        "CM-001"
+      ],
+      "limitations": "Synthetic analyst-elicited examples; conditional loss probability is not measured control effectiveness. Frequency and per-event loss are held constant. Combined failures change one scenario's susceptibility state rather than summing duplicate losses. An independently reviewed model and actual evidence would be required for decision authority.",
+      "receipt_ids": [
+        "6f43e6f154d0ca2254db87479e6c94a9996f6510530be6a931e4f790ed545589",
+        "70a8a4c16d03bc48b323b5493160baa41073a303bbbe62f58bd369fe3c9e082b"
+      ],
+      "recommendation": "RECOMMEND_TREATMENT",
+      "risk_id": "RS-001",
+      "risk_model_digest": "ecd3b8625623baf97c94b4459048a17999355d4b2f8cca5011cc0aa627366108",
+      "risk_model_version": 1,
+      "scenario": "An unauthorized financially material production change causes a service disruption or incorrect ledger processing and response costs.",
+      "unresolved_controls": []
+    },
+    "F05": {
+      "annualized_treatment_cost": 35000,
+      "appetite": {
+        "annual_loss_threshold": 300000,
+        "max_exceedance_probability": 0.15
+      },
+      "approval": "NOT_GRANTED; human review required",
+      "assumed_post_treatment": {
+        "exceedance_curve": [
+          {
+            "loss": 0,
+            "probability": 0.225
+          },
+          {
+            "loss": 100000,
+            "probability": 0.224083
+          },
+          {
+            "loss": 200000,
+            "probability": 0.188333
+          },
+          {
+            "loss": 300000,
+            "probability": 0.12425
+          },
+          {
+            "loss": 500000,
+            "probability": 0.03575
+          },
+          {
+            "loss": 1000000,
+            "probability": 0.001583
+          },
+          {
+            "loss": 2000000,
+            "probability": 0.0
+          }
+        ],
+        "mean_annual_loss": 79687.67,
+        "p50": 0.0,
+        "p90": 343605.48,
+        "p95": 454340.38,
+        "p_exceed_appetite": 0.12425
+      },
+      "assumed_state": "effective",
+      "case": "F05",
+      "conditional_probability": [
+        0.03,
+        0.07,
+        0.12
+      ],
+      "current": {
+        "exceedance_curve": [
+          {
+            "loss": 0,
+            "probability": 0.225
+          },
+          {
+            "loss": 100000,
+            "probability": 0.224083
+          },
+          {
+            "loss": 200000,
+            "probability": 0.188333
+          },
+          {
+            "loss": 300000,
+            "probability": 0.12425
+          },
+          {
+            "loss": 500000,
+            "probability": 0.03575
+          },
+          {
+            "loss": 1000000,
+            "probability": 0.001583
+          },
+          {
+            "loss": 2000000,
+            "probability": 0.0
+          }
+        ],
+        "mean_annual_loss": 79687.67,
+        "p50": 0.0,
+        "p90": 343605.48,
+        "p95": 454340.38,
+        "p_exceed_appetite": 0.12425
+      },
+      "current_exceeds_appetite": false,
+      "decision_id": "6aa310a6626aa2f5f76f5f88a5f46afcded080743302d2748ab4b645ea80495d",
+      "expected_loss_avoided": 0.0,
+      "illustrative_net_annual_benefit": -35000.0,
+      "known_failed_controls": [],
+      "limitations": "Synthetic analyst-elicited examples; conditional loss probability is not measured control effectiveness. Frequency and per-event loss are held constant. Combined failures change one scenario's susceptibility state rather than summing duplicate losses. An independently reviewed model and actual evidence would be required for decision authority.",
+      "receipt_ids": [
+        "1c4448cb9daee757acea92ebdc65a4fd1844dfd051db6a366be86efa88169baf",
+        "fe35a33f9479d7ef3b781fb8db257809f63d78365c1bc245538923e1a9a5b4d6"
+      ],
+      "recommendation": "MONITOR",
+      "risk_id": "RS-001",
+      "risk_model_digest": "ecd3b8625623baf97c94b4459048a17999355d4b2f8cca5011cc0aa627366108",
+      "risk_model_version": 1,
+      "scenario": "An unauthorized financially material production change causes a service disruption or incorrect ledger processing and response costs.",
+      "unresolved_controls": []
+    },
+    "F06": {
+      "annualized_treatment_cost": 35000,
+      "appetite": {
+        "annual_loss_threshold": 300000,
+        "max_exceedance_probability": 0.15
+      },
+      "approval": "NOT_GRANTED; human review required",
+      "assumed_post_treatment": {
+        "exceedance_curve": [
+          {
+            "loss": 0,
+            "probability": 0.225
+          },
+          {
+            "loss": 100000,
+            "probability": 0.224083
+          },
+          {
+            "loss": 200000,
+            "probability": 0.188333
+          },
+          {
+            "loss": 300000,
+            "probability": 0.12425
+          },
+          {
+            "loss": 500000,
+            "probability": 0.03575
+          },
+          {
+            "loss": 1000000,
+            "probability": 0.001583
+          },
+          {
+            "loss": 2000000,
+            "probability": 0.0
+          }
+        ],
+        "mean_annual_loss": 79687.67,
+        "p50": 0.0,
+        "p90": 343605.48,
+        "p95": 454340.38,
+        "p_exceed_appetite": 0.12425
+      },
+      "assumed_state": "uncertain",
+      "case": "F06",
+      "conditional_probability": [
+        0.06,
+        0.25,
+        0.6
+      ],
+      "current": {
+        "exceedance_curve": [
+          {
+            "loss": 0,
+            "probability": 0.626
+          },
+          {
+            "loss": 100000,
+            "probability": 0.62425
+          },
+          {
+            "loss": 200000,
+            "probability": 0.566167
+          },
+          {
+            "loss": 300000,
+            "probability": 0.453167
+          },
+          {
+            "loss": 500000,
+            "probability": 0.26325
+          },
+          {
+            "loss": 1000000,
+            "probability": 0.066583
+          },
+          {
+            "loss": 2000000,
+            "probability": 0.00175
+          }
+        ],
+        "mean_annual_loss": 338210.34,
+        "p50": 259405.8,
+        "p90": 868691.42,
+        "p95": 1080104.54,
+        "p_exceed_appetite": 0.453167
+      },
+      "current_exceeds_appetite": true,
+      "decision_id": "be972cbca7c7043bc049809ff2c6b9082b31ff156c46f783b1aa5972f029d334",
+      "expected_loss_avoided": 258522.67,
+      "illustrative_net_annual_benefit": 223522.67,
+      "known_failed_controls": [],
+      "limitations": "Synthetic analyst-elicited examples; conditional loss probability is not measured control effectiveness. Frequency and per-event loss are held constant. Combined failures change one scenario's susceptibility state rather than summing duplicate losses. An independently reviewed model and actual evidence would be required for decision authority.",
+      "receipt_ids": [
+        "5b40555e076b8d2aee554f15d503fb632e9c33a6721be23fbd6f6a27528d02a6",
+        "bd512eb220dbf59c5e92532f5c3f45e29ca69f5026f3a67513905ddac0b816f6"
+      ],
+      "recommendation": "INVESTIGATE",
+      "risk_id": "RS-001",
+      "risk_model_digest": "ecd3b8625623baf97c94b4459048a17999355d4b2f8cca5011cc0aa627366108",
+      "risk_model_version": 1,
+      "scenario": "An unauthorized financially material production change causes a service disruption or incorrect ledger processing and response costs.",
+      "unresolved_controls": [
+        "AC-001"
+      ]
+    },
+    "F11": {
+      "annualized_treatment_cost": 35000,
+      "appetite": {
+        "annual_loss_threshold": 300000,
+        "max_exceedance_probability": 0.15
+      },
+      "approval": "NOT_GRANTED; human review required",
+      "assumed_post_treatment": {
+        "exceedance_curve": [
+          {
+            "loss": 0,
+            "probability": 0.225
+          },
+          {
+            "loss": 100000,
+            "probability": 0.224083
+          },
+          {
+            "loss": 200000,
+            "probability": 0.188333
+          },
+          {
+            "loss": 300000,
+            "probability": 0.12425
+          },
+          {
+            "loss": 500000,
+            "probability": 0.03575
+          },
+          {
+            "loss": 1000000,
+            "probability": 0.001583
+          },
+          {
+            "loss": 2000000,
+            "probability": 0.0
+          }
+        ],
+        "mean_annual_loss": 79687.67,
+        "p50": 0.0,
+        "p90": 343605.48,
+        "p95": 454340.38,
+        "p_exceed_appetite": 0.12425
+      },
+      "assumed_state": "exception",
+      "case": "F11",
+      "conditional_probability": [
+        0.08,
+        0.16,
+        0.3
+      ],
+      "current": {
+        "exceedance_curve": [
+          {
+            "loss": 0,
+            "probability": 0.463083
+          },
+          {
+            "loss": 100000,
+            "probability": 0.4615
+          },
+          {
+            "loss": 200000,
+            "probability": 0.403
+          },
+          {
+            "loss": 300000,
+            "probability": 0.292083
+          },
+          {
+            "loss": 500000,
+            "probability": 0.132417
+          },
+          {
+            "loss": 1000000,
+            "probability": 0.01725
+          },
+          {
+            "loss": 2000000,
+            "probability": 8.3e-05
+          }
+        ],
+        "mean_annual_loss": 197711.67,
+        "p50": 0.0,
+        "p90": 560005.62,
+        "p95": 749235.94,
+        "p_exceed_appetite": 0.292083
+      },
+      "current_exceeds_appetite": true,
+      "decision_id": "38cc14384299dd80fc105b52b15d06247f7e126ac35effc82e1f453c88807166",
+      "expected_loss_avoided": 118024.0,
+      "illustrative_net_annual_benefit": 83024.0,
+      "known_failed_controls": [],
+      "limitations": "Synthetic analyst-elicited examples; conditional loss probability is not measured control effectiveness. Frequency and per-event loss are held constant. Combined failures change one scenario's susceptibility state rather than summing duplicate losses. An independently reviewed model and actual evidence would be required for decision authority.",
+      "receipt_ids": [
+        "9b738d950c55b38101f3a3756c96ec5671015639f71f0cd9c0f5e7e4f6c13087",
+        "420e1638b1c7a1de623999c2841df8eda75bbc707cc4b2d097ea2c28756fff3e"
+      ],
+      "recommendation": "REVIEW_EXCEPTION",
+      "risk_id": "RS-001",
+      "risk_model_digest": "ecd3b8625623baf97c94b4459048a17999355d4b2f8cca5011cc0aa627366108",
+      "risk_model_version": 1,
+      "scenario": "An unauthorized financially material production change causes a service disruption or incorrect ledger processing and response costs.",
+      "unresolved_controls": [
+        "CM-001"
+      ]
+    }
+  },
+  "schema_version": 1,
+  "third_party_product_test_results": "NOT_RUN"
+}

@@ -1,0 +1,2346 @@
+[
+  {
+    "as_of": "2026-12-31T12:00:00Z",
+    "description": "Baseline: active privileged human accounts, independent approval.",
+    "id": "F01",
+    "period_end": "2026-12-31T00:00:00Z",
+    "period_start": "2026-12-01T00:00:00Z",
+    "scope": "ledger-production",
+    "sources": {
+      "changes": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-changes",
+        "complete": true,
+        "digest": "51f133c743f3d9e125282b720d2fa16f1427dfb69a9c570b0068ab4a41e8efa1",
+        "expected_count": 1,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [
+          {
+            "approved_at": "2026-12-12T09:00:00Z",
+            "approver": "E-02",
+            "author": "E-01",
+            "executed_at": "2026-12-12T10:00:00Z",
+            "id": "C-01"
+          }
+        ],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "changes"
+      },
+      "exceptions": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-exceptions",
+        "complete": true,
+        "digest": "a17290ab92311d2d7f802a59c54c7fa2762f3de75cf4b396caf24822e68e181d",
+        "expected_count": 0,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "exceptions"
+      },
+      "hr": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-hr",
+        "complete": true,
+        "digest": "a348701364d35d204ecab1a51d670234a775c2cfdb330fb1f447de4e519ae5b6",
+        "expected_count": 3,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [
+          {
+            "employee_id": "E-01",
+            "id": "H-01",
+            "status": "active"
+          },
+          {
+            "employee_id": "E-02",
+            "id": "H-02",
+            "status": "active"
+          },
+          {
+            "employee_id": "E-03",
+            "id": "H-03",
+            "status": "terminated"
+          }
+        ],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "hr"
+      },
+      "iam": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-iam",
+        "complete": true,
+        "digest": "9f2cf8e40ddb350803168dbf8f18e2c3657ebe43245c613a2e13405e7e57ab06",
+        "expected_count": 4,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [
+          {
+            "employee_id": "E-01",
+            "enabled": true,
+            "id": "A-01",
+            "kind": "human",
+            "privileged": true
+          },
+          {
+            "employee_id": "E-02",
+            "enabled": true,
+            "id": "A-02",
+            "kind": "human",
+            "privileged": true
+          },
+          {
+            "employee_id": "E-03",
+            "enabled": false,
+            "id": "A-03",
+            "kind": "human",
+            "privileged": true
+          },
+          {
+            "employee_id": null,
+            "enabled": true,
+            "id": "A-04",
+            "kind": "service",
+            "privileged": true
+          }
+        ],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "iam"
+      }
+    }
+  },
+  {
+    "as_of": "2026-12-31T12:00:00Z",
+    "description": "Departed employee's privileged account remains enabled.",
+    "id": "F02",
+    "period_end": "2026-12-31T00:00:00Z",
+    "period_start": "2026-12-01T00:00:00Z",
+    "scope": "ledger-production",
+    "sources": {
+      "changes": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-changes",
+        "complete": true,
+        "digest": "51f133c743f3d9e125282b720d2fa16f1427dfb69a9c570b0068ab4a41e8efa1",
+        "expected_count": 1,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [
+          {
+            "approved_at": "2026-12-12T09:00:00Z",
+            "approver": "E-02",
+            "author": "E-01",
+            "executed_at": "2026-12-12T10:00:00Z",
+            "id": "C-01"
+          }
+        ],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "changes"
+      },
+      "exceptions": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-exceptions",
+        "complete": true,
+        "digest": "a17290ab92311d2d7f802a59c54c7fa2762f3de75cf4b396caf24822e68e181d",
+        "expected_count": 0,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "exceptions"
+      },
+      "hr": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-hr",
+        "complete": true,
+        "digest": "a348701364d35d204ecab1a51d670234a775c2cfdb330fb1f447de4e519ae5b6",
+        "expected_count": 3,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [
+          {
+            "employee_id": "E-01",
+            "id": "H-01",
+            "status": "active"
+          },
+          {
+            "employee_id": "E-02",
+            "id": "H-02",
+            "status": "active"
+          },
+          {
+            "employee_id": "E-03",
+            "id": "H-03",
+            "status": "terminated"
+          }
+        ],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "hr"
+      },
+      "iam": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-iam",
+        "complete": true,
+        "digest": "becba3168f0302e953fdb6d819fc923b53e6d648ef73386b22afc6bc0d69b074",
+        "expected_count": 4,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [
+          {
+            "employee_id": "E-01",
+            "enabled": true,
+            "id": "A-01",
+            "kind": "human",
+            "privileged": true
+          },
+          {
+            "employee_id": "E-02",
+            "enabled": true,
+            "id": "A-02",
+            "kind": "human",
+            "privileged": true
+          },
+          {
+            "employee_id": "E-03",
+            "enabled": true,
+            "id": "A-03",
+            "kind": "human",
+            "privileged": true
+          },
+          {
+            "employee_id": null,
+            "enabled": true,
+            "id": "A-04",
+            "kind": "service",
+            "privileged": true
+          }
+        ],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "iam"
+      }
+    }
+  },
+  {
+    "as_of": "2026-12-31T12:00:00Z",
+    "description": "Author approved their own production change.",
+    "id": "F03",
+    "period_end": "2026-12-31T00:00:00Z",
+    "period_start": "2026-12-01T00:00:00Z",
+    "scope": "ledger-production",
+    "sources": {
+      "changes": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-changes",
+        "complete": true,
+        "digest": "4803a9e9f96e98c2cb632c2956ae4d07a84bd8c986492d39da06dab204cf0c34",
+        "expected_count": 1,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [
+          {
+            "approved_at": "2026-12-12T09:00:00Z",
+            "approver": "E-01",
+            "author": "E-01",
+            "executed_at": "2026-12-12T10:00:00Z",
+            "id": "C-01"
+          }
+        ],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "changes"
+      },
+      "exceptions": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-exceptions",
+        "complete": true,
+        "digest": "a17290ab92311d2d7f802a59c54c7fa2762f3de75cf4b396caf24822e68e181d",
+        "expected_count": 0,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "exceptions"
+      },
+      "hr": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-hr",
+        "complete": true,
+        "digest": "a348701364d35d204ecab1a51d670234a775c2cfdb330fb1f447de4e519ae5b6",
+        "expected_count": 3,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [
+          {
+            "employee_id": "E-01",
+            "id": "H-01",
+            "status": "active"
+          },
+          {
+            "employee_id": "E-02",
+            "id": "H-02",
+            "status": "active"
+          },
+          {
+            "employee_id": "E-03",
+            "id": "H-03",
+            "status": "terminated"
+          }
+        ],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "hr"
+      },
+      "iam": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-iam",
+        "complete": true,
+        "digest": "9f2cf8e40ddb350803168dbf8f18e2c3657ebe43245c613a2e13405e7e57ab06",
+        "expected_count": 4,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [
+          {
+            "employee_id": "E-01",
+            "enabled": true,
+            "id": "A-01",
+            "kind": "human",
+            "privileged": true
+          },
+          {
+            "employee_id": "E-02",
+            "enabled": true,
+            "id": "A-02",
+            "kind": "human",
+            "privileged": true
+          },
+          {
+            "employee_id": "E-03",
+            "enabled": false,
+            "id": "A-03",
+            "kind": "human",
+            "privileged": true
+          },
+          {
+            "employee_id": null,
+            "enabled": true,
+            "id": "A-04",
+            "kind": "service",
+            "privileged": true
+          }
+        ],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "iam"
+      }
+    }
+  },
+  {
+    "as_of": "2026-12-31T12:00:00Z",
+    "description": "Both controls fail: terminated account and self-approved change.",
+    "id": "F04",
+    "period_end": "2026-12-31T00:00:00Z",
+    "period_start": "2026-12-01T00:00:00Z",
+    "scope": "ledger-production",
+    "sources": {
+      "changes": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-changes",
+        "complete": true,
+        "digest": "4803a9e9f96e98c2cb632c2956ae4d07a84bd8c986492d39da06dab204cf0c34",
+        "expected_count": 1,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [
+          {
+            "approved_at": "2026-12-12T09:00:00Z",
+            "approver": "E-01",
+            "author": "E-01",
+            "executed_at": "2026-12-12T10:00:00Z",
+            "id": "C-01"
+          }
+        ],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "changes"
+      },
+      "exceptions": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-exceptions",
+        "complete": true,
+        "digest": "a17290ab92311d2d7f802a59c54c7fa2762f3de75cf4b396caf24822e68e181d",
+        "expected_count": 0,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "exceptions"
+      },
+      "hr": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-hr",
+        "complete": true,
+        "digest": "a348701364d35d204ecab1a51d670234a775c2cfdb330fb1f447de4e519ae5b6",
+        "expected_count": 3,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [
+          {
+            "employee_id": "E-01",
+            "id": "H-01",
+            "status": "active"
+          },
+          {
+            "employee_id": "E-02",
+            "id": "H-02",
+            "status": "active"
+          },
+          {
+            "employee_id": "E-03",
+            "id": "H-03",
+            "status": "terminated"
+          }
+        ],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "hr"
+      },
+      "iam": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-iam",
+        "complete": true,
+        "digest": "becba3168f0302e953fdb6d819fc923b53e6d648ef73386b22afc6bc0d69b074",
+        "expected_count": 4,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [
+          {
+            "employee_id": "E-01",
+            "enabled": true,
+            "id": "A-01",
+            "kind": "human",
+            "privileged": true
+          },
+          {
+            "employee_id": "E-02",
+            "enabled": true,
+            "id": "A-02",
+            "kind": "human",
+            "privileged": true
+          },
+          {
+            "employee_id": "E-03",
+            "enabled": true,
+            "id": "A-03",
+            "kind": "human",
+            "privileged": true
+          },
+          {
+            "employee_id": null,
+            "enabled": true,
+            "id": "A-04",
+            "kind": "service",
+            "privileged": true
+          }
+        ],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "iam"
+      }
+    }
+  },
+  {
+    "as_of": "2027-01-31T12:00:00Z",
+    "description": "Later remediated snapshot: complete synthetic January retest (not live evidence).",
+    "id": "F05",
+    "period_end": "2027-01-31T00:00:00Z",
+    "period_start": "2027-01-01T00:00:00Z",
+    "scope": "ledger-production",
+    "sources": {
+      "changes": {
+        "collected_at": "2027-01-31T12:00:00Z",
+        "collector": "fixture-changes",
+        "complete": true,
+        "digest": "41e768b3178aaa3c542c1fa495295cf611b1b727a942ed981eb7a47462125d58",
+        "expected_count": 1,
+        "observed_at": "2027-01-31T01:00:00Z",
+        "period_end": "2027-01-31T00:00:00Z",
+        "period_start": "2027-01-01T00:00:00Z",
+        "records": [
+          {
+            "approved_at": "2027-01-12T09:00:00Z",
+            "approver": "E-02",
+            "author": "E-01",
+            "executed_at": "2027-01-12T10:00:00Z",
+            "id": "C-01"
+          }
+        ],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "changes"
+      },
+      "exceptions": {
+        "collected_at": "2027-01-31T12:00:00Z",
+        "collector": "fixture-exceptions",
+        "complete": true,
+        "digest": "5216a55a6299a321c54f05b7bf10c6a303daf80ef6cbc0a2f0ea282fe16940c8",
+        "expected_count": 0,
+        "observed_at": "2027-01-31T01:00:00Z",
+        "period_end": "2027-01-31T00:00:00Z",
+        "period_start": "2027-01-01T00:00:00Z",
+        "records": [],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "exceptions"
+      },
+      "hr": {
+        "collected_at": "2027-01-31T12:00:00Z",
+        "collector": "fixture-hr",
+        "complete": true,
+        "digest": "13dbfd03273b32dfa7475db50ab80d8582bb3d2efa97634d9d6159fd5c301263",
+        "expected_count": 3,
+        "observed_at": "2027-01-31T01:00:00Z",
+        "period_end": "2027-01-31T00:00:00Z",
+        "period_start": "2027-01-01T00:00:00Z",
+        "records": [
+          {
+            "employee_id": "E-01",
+            "id": "H-01",
+            "status": "active"
+          },
+          {
+            "employee_id": "E-02",
+            "id": "H-02",
+            "status": "active"
+          },
+          {
+            "employee_id": "E-03",
+            "id": "H-03",
+            "status": "terminated"
+          }
+        ],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "hr"
+      },
+      "iam": {
+        "collected_at": "2027-01-31T12:00:00Z",
+        "collector": "fixture-iam",
+        "complete": true,
+        "digest": "66aea67fd62e38fd58bb18e9405eb5d656975388a93bca42dfb466ff9603abe5",
+        "expected_count": 4,
+        "observed_at": "2027-01-31T01:00:00Z",
+        "period_end": "2027-01-31T00:00:00Z",
+        "period_start": "2027-01-01T00:00:00Z",
+        "records": [
+          {
+            "employee_id": "E-01",
+            "enabled": true,
+            "id": "A-01",
+            "kind": "human",
+            "privileged": true
+          },
+          {
+            "employee_id": "E-02",
+            "enabled": true,
+            "id": "A-02",
+            "kind": "human",
+            "privileged": true
+          },
+          {
+            "employee_id": "E-03",
+            "enabled": false,
+            "id": "A-03",
+            "kind": "human",
+            "privileged": true
+          },
+          {
+            "employee_id": null,
+            "enabled": true,
+            "id": "A-04",
+            "kind": "service",
+            "privileged": true
+          }
+        ],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "iam"
+      }
+    }
+  },
+  {
+    "as_of": "2026-12-31T12:00:00Z",
+    "description": "HR roster incomplete despite apparently valid account rows.",
+    "id": "F06",
+    "period_end": "2026-12-31T00:00:00Z",
+    "period_start": "2026-12-01T00:00:00Z",
+    "scope": "ledger-production",
+    "sources": {
+      "changes": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-changes",
+        "complete": true,
+        "digest": "51f133c743f3d9e125282b720d2fa16f1427dfb69a9c570b0068ab4a41e8efa1",
+        "expected_count": 1,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [
+          {
+            "approved_at": "2026-12-12T09:00:00Z",
+            "approver": "E-02",
+            "author": "E-01",
+            "executed_at": "2026-12-12T10:00:00Z",
+            "id": "C-01"
+          }
+        ],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "changes"
+      },
+      "exceptions": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-exceptions",
+        "complete": true,
+        "digest": "a17290ab92311d2d7f802a59c54c7fa2762f3de75cf4b396caf24822e68e181d",
+        "expected_count": 0,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "exceptions"
+      },
+      "hr": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-hr",
+        "complete": false,
+        "digest": "4cb2a08fce0335e3a049b96b26f6a2c96aae1391ca4ab58d54c4a16860387af9",
+        "expected_count": 3,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [
+          {
+            "employee_id": "E-01",
+            "id": "H-01",
+            "status": "active"
+          },
+          {
+            "employee_id": "E-02",
+            "id": "H-02",
+            "status": "active"
+          },
+          {
+            "employee_id": "E-03",
+            "id": "H-03",
+            "status": "terminated"
+          }
+        ],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "hr"
+      },
+      "iam": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-iam",
+        "complete": true,
+        "digest": "9f2cf8e40ddb350803168dbf8f18e2c3657ebe43245c613a2e13405e7e57ab06",
+        "expected_count": 4,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [
+          {
+            "employee_id": "E-01",
+            "enabled": true,
+            "id": "A-01",
+            "kind": "human",
+            "privileged": true
+          },
+          {
+            "employee_id": "E-02",
+            "enabled": true,
+            "id": "A-02",
+            "kind": "human",
+            "privileged": true
+          },
+          {
+            "employee_id": "E-03",
+            "enabled": false,
+            "id": "A-03",
+            "kind": "human",
+            "privileged": true
+          },
+          {
+            "employee_id": null,
+            "enabled": true,
+            "id": "A-04",
+            "kind": "service",
+            "privileged": true
+          }
+        ],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "iam"
+      }
+    }
+  },
+  {
+    "as_of": "2026-12-31T12:00:00Z",
+    "description": "Correctly hashed HR evidence is from the previous period.",
+    "id": "F07",
+    "period_end": "2026-12-31T00:00:00Z",
+    "period_start": "2026-12-01T00:00:00Z",
+    "scope": "ledger-production",
+    "sources": {
+      "changes": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-changes",
+        "complete": true,
+        "digest": "51f133c743f3d9e125282b720d2fa16f1427dfb69a9c570b0068ab4a41e8efa1",
+        "expected_count": 1,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [
+          {
+            "approved_at": "2026-12-12T09:00:00Z",
+            "approver": "E-02",
+            "author": "E-01",
+            "executed_at": "2026-12-12T10:00:00Z",
+            "id": "C-01"
+          }
+        ],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "changes"
+      },
+      "exceptions": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-exceptions",
+        "complete": true,
+        "digest": "a17290ab92311d2d7f802a59c54c7fa2762f3de75cf4b396caf24822e68e181d",
+        "expected_count": 0,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "exceptions"
+      },
+      "hr": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-hr",
+        "complete": true,
+        "digest": "c087f928396ca6d28c004cd24526d2793fbe5dc36d583b1c927cf069106e6546",
+        "expected_count": 3,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-11-30T00:00:00Z",
+        "period_start": "2026-11-01T00:00:00Z",
+        "records": [
+          {
+            "employee_id": "E-01",
+            "id": "H-01",
+            "status": "active"
+          },
+          {
+            "employee_id": "E-02",
+            "id": "H-02",
+            "status": "active"
+          },
+          {
+            "employee_id": "E-03",
+            "id": "H-03",
+            "status": "terminated"
+          }
+        ],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "hr"
+      },
+      "iam": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-iam",
+        "complete": true,
+        "digest": "9f2cf8e40ddb350803168dbf8f18e2c3657ebe43245c613a2e13405e7e57ab06",
+        "expected_count": 4,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [
+          {
+            "employee_id": "E-01",
+            "enabled": true,
+            "id": "A-01",
+            "kind": "human",
+            "privileged": true
+          },
+          {
+            "employee_id": "E-02",
+            "enabled": true,
+            "id": "A-02",
+            "kind": "human",
+            "privileged": true
+          },
+          {
+            "employee_id": "E-03",
+            "enabled": false,
+            "id": "A-03",
+            "kind": "human",
+            "privileged": true
+          },
+          {
+            "employee_id": null,
+            "enabled": true,
+            "id": "A-04",
+            "kind": "service",
+            "privileged": true
+          }
+        ],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "iam"
+      }
+    }
+  },
+  {
+    "as_of": "2026-12-31T12:00:00Z",
+    "description": "Correctly hashed IAM extract applies to the wrong system.",
+    "id": "F08",
+    "period_end": "2026-12-31T00:00:00Z",
+    "period_start": "2026-12-01T00:00:00Z",
+    "scope": "ledger-production",
+    "sources": {
+      "changes": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-changes",
+        "complete": true,
+        "digest": "51f133c743f3d9e125282b720d2fa16f1427dfb69a9c570b0068ab4a41e8efa1",
+        "expected_count": 1,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [
+          {
+            "approved_at": "2026-12-12T09:00:00Z",
+            "approver": "E-02",
+            "author": "E-01",
+            "executed_at": "2026-12-12T10:00:00Z",
+            "id": "C-01"
+          }
+        ],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "changes"
+      },
+      "exceptions": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-exceptions",
+        "complete": true,
+        "digest": "a17290ab92311d2d7f802a59c54c7fa2762f3de75cf4b396caf24822e68e181d",
+        "expected_count": 0,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "exceptions"
+      },
+      "hr": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-hr",
+        "complete": true,
+        "digest": "a348701364d35d204ecab1a51d670234a775c2cfdb330fb1f447de4e519ae5b6",
+        "expected_count": 3,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [
+          {
+            "employee_id": "E-01",
+            "id": "H-01",
+            "status": "active"
+          },
+          {
+            "employee_id": "E-02",
+            "id": "H-02",
+            "status": "active"
+          },
+          {
+            "employee_id": "E-03",
+            "id": "H-03",
+            "status": "terminated"
+          }
+        ],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "hr"
+      },
+      "iam": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-iam",
+        "complete": true,
+        "digest": "7ff37e2ecb9d85104b18975b6069e61f1f3e630873280b026f0a14bd142b5d0b",
+        "expected_count": 4,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [
+          {
+            "employee_id": "E-01",
+            "enabled": true,
+            "id": "A-01",
+            "kind": "human",
+            "privileged": true
+          },
+          {
+            "employee_id": "E-02",
+            "enabled": true,
+            "id": "A-02",
+            "kind": "human",
+            "privileged": true
+          },
+          {
+            "employee_id": "E-03",
+            "enabled": false,
+            "id": "A-03",
+            "kind": "human",
+            "privileged": true
+          },
+          {
+            "employee_id": null,
+            "enabled": true,
+            "id": "A-04",
+            "kind": "service",
+            "privileged": true
+          }
+        ],
+        "schema_version": 1,
+        "scope": "test-ledger",
+        "source": "iam"
+      }
+    }
+  },
+  {
+    "as_of": "2026-12-31T12:00:00Z",
+    "description": "IAM source contents altered after the fixture seal.",
+    "id": "F09",
+    "period_end": "2026-12-31T00:00:00Z",
+    "period_start": "2026-12-01T00:00:00Z",
+    "scope": "ledger-production",
+    "sources": {
+      "changes": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-changes",
+        "complete": true,
+        "digest": "51f133c743f3d9e125282b720d2fa16f1427dfb69a9c570b0068ab4a41e8efa1",
+        "expected_count": 1,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [
+          {
+            "approved_at": "2026-12-12T09:00:00Z",
+            "approver": "E-02",
+            "author": "E-01",
+            "executed_at": "2026-12-12T10:00:00Z",
+            "id": "C-01"
+          }
+        ],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "changes"
+      },
+      "exceptions": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-exceptions",
+        "complete": true,
+        "digest": "a17290ab92311d2d7f802a59c54c7fa2762f3de75cf4b396caf24822e68e181d",
+        "expected_count": 0,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "exceptions"
+      },
+      "hr": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-hr",
+        "complete": true,
+        "digest": "a348701364d35d204ecab1a51d670234a775c2cfdb330fb1f447de4e519ae5b6",
+        "expected_count": 3,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [
+          {
+            "employee_id": "E-01",
+            "id": "H-01",
+            "status": "active"
+          },
+          {
+            "employee_id": "E-02",
+            "id": "H-02",
+            "status": "active"
+          },
+          {
+            "employee_id": "E-03",
+            "id": "H-03",
+            "status": "terminated"
+          }
+        ],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "hr"
+      },
+      "iam": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-iam",
+        "complete": true,
+        "digest": "9f2cf8e40ddb350803168dbf8f18e2c3657ebe43245c613a2e13405e7e57ab06",
+        "expected_count": 4,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [
+          {
+            "employee_id": "E-01",
+            "enabled": true,
+            "id": "A-01",
+            "kind": "human",
+            "privileged": true
+          },
+          {
+            "employee_id": "E-02",
+            "enabled": true,
+            "id": "A-02",
+            "kind": "human",
+            "privileged": true
+          },
+          {
+            "employee_id": "E-03",
+            "enabled": true,
+            "id": "A-03",
+            "kind": "human",
+            "privileged": true
+          },
+          {
+            "employee_id": null,
+            "enabled": true,
+            "id": "A-04",
+            "kind": "service",
+            "privileged": true
+          }
+        ],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "iam"
+      }
+    }
+  },
+  {
+    "as_of": "2026-12-31T12:00:00Z",
+    "description": "Changes source absence cannot be treated as no changes.",
+    "id": "F10",
+    "period_end": "2026-12-31T00:00:00Z",
+    "period_start": "2026-12-01T00:00:00Z",
+    "scope": "ledger-production",
+    "sources": {
+      "exceptions": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-exceptions",
+        "complete": true,
+        "digest": "a17290ab92311d2d7f802a59c54c7fa2762f3de75cf4b396caf24822e68e181d",
+        "expected_count": 0,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "exceptions"
+      },
+      "hr": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-hr",
+        "complete": true,
+        "digest": "a348701364d35d204ecab1a51d670234a775c2cfdb330fb1f447de4e519ae5b6",
+        "expected_count": 3,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [
+          {
+            "employee_id": "E-01",
+            "id": "H-01",
+            "status": "active"
+          },
+          {
+            "employee_id": "E-02",
+            "id": "H-02",
+            "status": "active"
+          },
+          {
+            "employee_id": "E-03",
+            "id": "H-03",
+            "status": "terminated"
+          }
+        ],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "hr"
+      },
+      "iam": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-iam",
+        "complete": true,
+        "digest": "9f2cf8e40ddb350803168dbf8f18e2c3657ebe43245c613a2e13405e7e57ab06",
+        "expected_count": 4,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [
+          {
+            "employee_id": "E-01",
+            "enabled": true,
+            "id": "A-01",
+            "kind": "human",
+            "privileged": true
+          },
+          {
+            "employee_id": "E-02",
+            "enabled": true,
+            "id": "A-02",
+            "kind": "human",
+            "privileged": true
+          },
+          {
+            "employee_id": "E-03",
+            "enabled": false,
+            "id": "A-03",
+            "kind": "human",
+            "privileged": true
+          },
+          {
+            "employee_id": null,
+            "enabled": true,
+            "id": "A-04",
+            "kind": "service",
+            "privileged": true
+          }
+        ],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "iam"
+      }
+    }
+  },
+  {
+    "as_of": "2026-12-31T12:00:00Z",
+    "description": "A scoped independently approved exception was valid at execution.",
+    "id": "F11",
+    "period_end": "2026-12-31T00:00:00Z",
+    "period_start": "2026-12-01T00:00:00Z",
+    "scope": "ledger-production",
+    "sources": {
+      "changes": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-changes",
+        "complete": true,
+        "digest": "4d81545e3ff0ff4bf0660029cf2f3b279554e4db126a10dc20d38d691ea4bb1b",
+        "expected_count": 1,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [
+          {
+            "approved_at": null,
+            "approver": null,
+            "author": "E-01",
+            "executed_at": "2026-12-12T10:00:00Z",
+            "id": "C-01"
+          }
+        ],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "changes"
+      },
+      "exceptions": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-exceptions",
+        "complete": true,
+        "digest": "a1df99e8c3feb7ca9edebfcc132cfefed80e0f42d7412121d5449be2a26d8db2",
+        "expected_count": 1,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [
+          {
+            "approved_at": "2026-12-12T08:00:00Z",
+            "approved_by": "E-02",
+            "change_id": "C-01",
+            "expires_at": "2026-12-12T11:00:00Z",
+            "id": "X-01",
+            "scope": "ledger-production"
+          }
+        ],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "exceptions"
+      },
+      "hr": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-hr",
+        "complete": true,
+        "digest": "a348701364d35d204ecab1a51d670234a775c2cfdb330fb1f447de4e519ae5b6",
+        "expected_count": 3,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [
+          {
+            "employee_id": "E-01",
+            "id": "H-01",
+            "status": "active"
+          },
+          {
+            "employee_id": "E-02",
+            "id": "H-02",
+            "status": "active"
+          },
+          {
+            "employee_id": "E-03",
+            "id": "H-03",
+            "status": "terminated"
+          }
+        ],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "hr"
+      },
+      "iam": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-iam",
+        "complete": true,
+        "digest": "9f2cf8e40ddb350803168dbf8f18e2c3657ebe43245c613a2e13405e7e57ab06",
+        "expected_count": 4,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [
+          {
+            "employee_id": "E-01",
+            "enabled": true,
+            "id": "A-01",
+            "kind": "human",
+            "privileged": true
+          },
+          {
+            "employee_id": "E-02",
+            "enabled": true,
+            "id": "A-02",
+            "kind": "human",
+            "privileged": true
+          },
+          {
+            "employee_id": "E-03",
+            "enabled": false,
+            "id": "A-03",
+            "kind": "human",
+            "privileged": true
+          },
+          {
+            "employee_id": null,
+            "enabled": true,
+            "id": "A-04",
+            "kind": "service",
+            "privileged": true
+          }
+        ],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "iam"
+      }
+    }
+  },
+  {
+    "as_of": "2026-12-31T12:00:00Z",
+    "description": "Exception expired before the change was executed.",
+    "id": "F12",
+    "period_end": "2026-12-31T00:00:00Z",
+    "period_start": "2026-12-01T00:00:00Z",
+    "scope": "ledger-production",
+    "sources": {
+      "changes": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-changes",
+        "complete": true,
+        "digest": "4d81545e3ff0ff4bf0660029cf2f3b279554e4db126a10dc20d38d691ea4bb1b",
+        "expected_count": 1,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [
+          {
+            "approved_at": null,
+            "approver": null,
+            "author": "E-01",
+            "executed_at": "2026-12-12T10:00:00Z",
+            "id": "C-01"
+          }
+        ],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "changes"
+      },
+      "exceptions": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-exceptions",
+        "complete": true,
+        "digest": "27b5df2f35c48e328ee0214047f725fbcfaeccfd23e0291930a8ca1f29e036a8",
+        "expected_count": 1,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [
+          {
+            "approved_at": "2026-12-12T08:00:00Z",
+            "approved_by": "E-02",
+            "change_id": "C-01",
+            "expires_at": "2026-12-12T09:30:00Z",
+            "id": "X-01",
+            "scope": "ledger-production"
+          }
+        ],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "exceptions"
+      },
+      "hr": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-hr",
+        "complete": true,
+        "digest": "a348701364d35d204ecab1a51d670234a775c2cfdb330fb1f447de4e519ae5b6",
+        "expected_count": 3,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [
+          {
+            "employee_id": "E-01",
+            "id": "H-01",
+            "status": "active"
+          },
+          {
+            "employee_id": "E-02",
+            "id": "H-02",
+            "status": "active"
+          },
+          {
+            "employee_id": "E-03",
+            "id": "H-03",
+            "status": "terminated"
+          }
+        ],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "hr"
+      },
+      "iam": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-iam",
+        "complete": true,
+        "digest": "9f2cf8e40ddb350803168dbf8f18e2c3657ebe43245c613a2e13405e7e57ab06",
+        "expected_count": 4,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [
+          {
+            "employee_id": "E-01",
+            "enabled": true,
+            "id": "A-01",
+            "kind": "human",
+            "privileged": true
+          },
+          {
+            "employee_id": "E-02",
+            "enabled": true,
+            "id": "A-02",
+            "kind": "human",
+            "privileged": true
+          },
+          {
+            "employee_id": "E-03",
+            "enabled": false,
+            "id": "A-03",
+            "kind": "human",
+            "privileged": true
+          },
+          {
+            "employee_id": null,
+            "enabled": true,
+            "id": "A-04",
+            "kind": "service",
+            "privileged": true
+          }
+        ],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "iam"
+      }
+    }
+  },
+  {
+    "as_of": "2026-12-31T12:00:00Z",
+    "description": "Duplicate HR identity creates ambiguous matching.",
+    "id": "F13",
+    "period_end": "2026-12-31T00:00:00Z",
+    "period_start": "2026-12-01T00:00:00Z",
+    "scope": "ledger-production",
+    "sources": {
+      "changes": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-changes",
+        "complete": true,
+        "digest": "51f133c743f3d9e125282b720d2fa16f1427dfb69a9c570b0068ab4a41e8efa1",
+        "expected_count": 1,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [
+          {
+            "approved_at": "2026-12-12T09:00:00Z",
+            "approver": "E-02",
+            "author": "E-01",
+            "executed_at": "2026-12-12T10:00:00Z",
+            "id": "C-01"
+          }
+        ],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "changes"
+      },
+      "exceptions": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-exceptions",
+        "complete": true,
+        "digest": "a17290ab92311d2d7f802a59c54c7fa2762f3de75cf4b396caf24822e68e181d",
+        "expected_count": 0,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "exceptions"
+      },
+      "hr": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-hr",
+        "complete": true,
+        "digest": "5dc36b900c89388bb353139e2e0390421e9334a3fa11a6d12f7dd0f0762a5413",
+        "expected_count": 4,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [
+          {
+            "employee_id": "E-01",
+            "id": "H-01",
+            "status": "active"
+          },
+          {
+            "employee_id": "E-02",
+            "id": "H-02",
+            "status": "active"
+          },
+          {
+            "employee_id": "E-03",
+            "id": "H-03",
+            "status": "terminated"
+          },
+          {
+            "employee_id": "E-01",
+            "id": "H-04",
+            "status": "terminated"
+          }
+        ],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "hr"
+      },
+      "iam": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-iam",
+        "complete": true,
+        "digest": "9f2cf8e40ddb350803168dbf8f18e2c3657ebe43245c613a2e13405e7e57ab06",
+        "expected_count": 4,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [
+          {
+            "employee_id": "E-01",
+            "enabled": true,
+            "id": "A-01",
+            "kind": "human",
+            "privileged": true
+          },
+          {
+            "employee_id": "E-02",
+            "enabled": true,
+            "id": "A-02",
+            "kind": "human",
+            "privileged": true
+          },
+          {
+            "employee_id": "E-03",
+            "enabled": false,
+            "id": "A-03",
+            "kind": "human",
+            "privileged": true
+          },
+          {
+            "employee_id": null,
+            "enabled": true,
+            "id": "A-04",
+            "kind": "service",
+            "privileged": true
+          }
+        ],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "iam"
+      }
+    }
+  },
+  {
+    "as_of": "2026-12-31T12:00:00Z",
+    "description": "Approval was recorded after execution.",
+    "id": "F14",
+    "period_end": "2026-12-31T00:00:00Z",
+    "period_start": "2026-12-01T00:00:00Z",
+    "scope": "ledger-production",
+    "sources": {
+      "changes": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-changes",
+        "complete": true,
+        "digest": "12206fe24f1987c3393e578e80107af42b92f05a64c8f60401bf9567bbe379f1",
+        "expected_count": 1,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [
+          {
+            "approved_at": "2026-12-12T10:01:00Z",
+            "approver": "E-02",
+            "author": "E-01",
+            "executed_at": "2026-12-12T10:00:00Z",
+            "id": "C-01"
+          }
+        ],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "changes"
+      },
+      "exceptions": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-exceptions",
+        "complete": true,
+        "digest": "a17290ab92311d2d7f802a59c54c7fa2762f3de75cf4b396caf24822e68e181d",
+        "expected_count": 0,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "exceptions"
+      },
+      "hr": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-hr",
+        "complete": true,
+        "digest": "a348701364d35d204ecab1a51d670234a775c2cfdb330fb1f447de4e519ae5b6",
+        "expected_count": 3,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [
+          {
+            "employee_id": "E-01",
+            "id": "H-01",
+            "status": "active"
+          },
+          {
+            "employee_id": "E-02",
+            "id": "H-02",
+            "status": "active"
+          },
+          {
+            "employee_id": "E-03",
+            "id": "H-03",
+            "status": "terminated"
+          }
+        ],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "hr"
+      },
+      "iam": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-iam",
+        "complete": true,
+        "digest": "9f2cf8e40ddb350803168dbf8f18e2c3657ebe43245c613a2e13405e7e57ab06",
+        "expected_count": 4,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [
+          {
+            "employee_id": "E-01",
+            "enabled": true,
+            "id": "A-01",
+            "kind": "human",
+            "privileged": true
+          },
+          {
+            "employee_id": "E-02",
+            "enabled": true,
+            "id": "A-02",
+            "kind": "human",
+            "privileged": true
+          },
+          {
+            "employee_id": "E-03",
+            "enabled": false,
+            "id": "A-03",
+            "kind": "human",
+            "privileged": true
+          },
+          {
+            "employee_id": null,
+            "enabled": true,
+            "id": "A-04",
+            "kind": "service",
+            "privileged": true
+          }
+        ],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "iam"
+      }
+    }
+  },
+  {
+    "as_of": "2026-12-31T12:00:00Z",
+    "description": "Active privileged account lacks any HR owner.",
+    "id": "F15",
+    "period_end": "2026-12-31T00:00:00Z",
+    "period_start": "2026-12-01T00:00:00Z",
+    "scope": "ledger-production",
+    "sources": {
+      "changes": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-changes",
+        "complete": true,
+        "digest": "51f133c743f3d9e125282b720d2fa16f1427dfb69a9c570b0068ab4a41e8efa1",
+        "expected_count": 1,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [
+          {
+            "approved_at": "2026-12-12T09:00:00Z",
+            "approver": "E-02",
+            "author": "E-01",
+            "executed_at": "2026-12-12T10:00:00Z",
+            "id": "C-01"
+          }
+        ],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "changes"
+      },
+      "exceptions": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-exceptions",
+        "complete": true,
+        "digest": "a17290ab92311d2d7f802a59c54c7fa2762f3de75cf4b396caf24822e68e181d",
+        "expected_count": 0,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "exceptions"
+      },
+      "hr": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-hr",
+        "complete": true,
+        "digest": "a348701364d35d204ecab1a51d670234a775c2cfdb330fb1f447de4e519ae5b6",
+        "expected_count": 3,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [
+          {
+            "employee_id": "E-01",
+            "id": "H-01",
+            "status": "active"
+          },
+          {
+            "employee_id": "E-02",
+            "id": "H-02",
+            "status": "active"
+          },
+          {
+            "employee_id": "E-03",
+            "id": "H-03",
+            "status": "terminated"
+          }
+        ],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "hr"
+      },
+      "iam": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-iam",
+        "complete": true,
+        "digest": "99e1406d3c1198a3f6fc1e2106ecab04c44c43d77639f060e7aacb2466d5d95d",
+        "expected_count": 4,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [
+          {
+            "employee_id": "E-99",
+            "enabled": true,
+            "id": "A-01",
+            "kind": "human",
+            "privileged": true
+          },
+          {
+            "employee_id": "E-02",
+            "enabled": true,
+            "id": "A-02",
+            "kind": "human",
+            "privileged": true
+          },
+          {
+            "employee_id": "E-03",
+            "enabled": false,
+            "id": "A-03",
+            "kind": "human",
+            "privileged": true
+          },
+          {
+            "employee_id": null,
+            "enabled": true,
+            "id": "A-04",
+            "kind": "service",
+            "privileged": true
+          }
+        ],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "iam"
+      }
+    }
+  },
+  {
+    "as_of": "2026-12-31T12:00:00Z",
+    "description": "Apparently fresh, complete evidence declares a larger population than supplied.",
+    "id": "F16",
+    "period_end": "2026-12-31T00:00:00Z",
+    "period_start": "2026-12-01T00:00:00Z",
+    "scope": "ledger-production",
+    "sources": {
+      "changes": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-changes",
+        "complete": true,
+        "digest": "50c9795f1b84041496ac50450b0cc85673cce3289211a56e20954c66bd831528",
+        "expected_count": 2,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [
+          {
+            "approved_at": "2026-12-12T09:00:00Z",
+            "approver": "E-02",
+            "author": "E-01",
+            "executed_at": "2026-12-12T10:00:00Z",
+            "id": "C-01"
+          }
+        ],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "changes"
+      },
+      "exceptions": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-exceptions",
+        "complete": true,
+        "digest": "a17290ab92311d2d7f802a59c54c7fa2762f3de75cf4b396caf24822e68e181d",
+        "expected_count": 0,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "exceptions"
+      },
+      "hr": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-hr",
+        "complete": true,
+        "digest": "a348701364d35d204ecab1a51d670234a775c2cfdb330fb1f447de4e519ae5b6",
+        "expected_count": 3,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [
+          {
+            "employee_id": "E-01",
+            "id": "H-01",
+            "status": "active"
+          },
+          {
+            "employee_id": "E-02",
+            "id": "H-02",
+            "status": "active"
+          },
+          {
+            "employee_id": "E-03",
+            "id": "H-03",
+            "status": "terminated"
+          }
+        ],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "hr"
+      },
+      "iam": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-iam",
+        "complete": true,
+        "digest": "9f2cf8e40ddb350803168dbf8f18e2c3657ebe43245c613a2e13405e7e57ab06",
+        "expected_count": 4,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [
+          {
+            "employee_id": "E-01",
+            "enabled": true,
+            "id": "A-01",
+            "kind": "human",
+            "privileged": true
+          },
+          {
+            "employee_id": "E-02",
+            "enabled": true,
+            "id": "A-02",
+            "kind": "human",
+            "privileged": true
+          },
+          {
+            "employee_id": "E-03",
+            "enabled": false,
+            "id": "A-03",
+            "kind": "human",
+            "privileged": true
+          },
+          {
+            "employee_id": null,
+            "enabled": true,
+            "id": "A-04",
+            "kind": "service",
+            "privileged": true
+          }
+        ],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "iam"
+      }
+    }
+  },
+  {
+    "as_of": "2026-12-31T12:00:00Z",
+    "description": "Stale snapshot even though the period and seal are correct.",
+    "id": "F17",
+    "period_end": "2026-12-31T00:00:00Z",
+    "period_start": "2026-12-01T00:00:00Z",
+    "scope": "ledger-production",
+    "sources": {
+      "changes": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-changes",
+        "complete": true,
+        "digest": "51f133c743f3d9e125282b720d2fa16f1427dfb69a9c570b0068ab4a41e8efa1",
+        "expected_count": 1,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [
+          {
+            "approved_at": "2026-12-12T09:00:00Z",
+            "approver": "E-02",
+            "author": "E-01",
+            "executed_at": "2026-12-12T10:00:00Z",
+            "id": "C-01"
+          }
+        ],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "changes"
+      },
+      "exceptions": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-exceptions",
+        "complete": true,
+        "digest": "a17290ab92311d2d7f802a59c54c7fa2762f3de75cf4b396caf24822e68e181d",
+        "expected_count": 0,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "exceptions"
+      },
+      "hr": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-hr",
+        "complete": true,
+        "digest": "a348701364d35d204ecab1a51d670234a775c2cfdb330fb1f447de4e519ae5b6",
+        "expected_count": 3,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [
+          {
+            "employee_id": "E-01",
+            "id": "H-01",
+            "status": "active"
+          },
+          {
+            "employee_id": "E-02",
+            "id": "H-02",
+            "status": "active"
+          },
+          {
+            "employee_id": "E-03",
+            "id": "H-03",
+            "status": "terminated"
+          }
+        ],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "hr"
+      },
+      "iam": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-iam",
+        "complete": true,
+        "digest": "ba59bbf358d45023b012e71404ade633432b24f54159f09fc299a15296dd2bde",
+        "expected_count": 4,
+        "observed_at": "2026-12-27T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [
+          {
+            "employee_id": "E-01",
+            "enabled": true,
+            "id": "A-01",
+            "kind": "human",
+            "privileged": true
+          },
+          {
+            "employee_id": "E-02",
+            "enabled": true,
+            "id": "A-02",
+            "kind": "human",
+            "privileged": true
+          },
+          {
+            "employee_id": "E-03",
+            "enabled": false,
+            "id": "A-03",
+            "kind": "human",
+            "privileged": true
+          },
+          {
+            "employee_id": null,
+            "enabled": true,
+            "id": "A-04",
+            "kind": "service",
+            "privileged": true
+          }
+        ],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "iam"
+      }
+    }
+  },
+  {
+    "as_of": "2026-12-31T12:00:00Z",
+    "description": "Adapter v2: HR producer renamed identifier and employment state.",
+    "id": "F18",
+    "period_end": "2026-12-31T00:00:00Z",
+    "period_start": "2026-12-01T00:00:00Z",
+    "scope": "ledger-production",
+    "sources": {
+      "changes": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-changes",
+        "complete": true,
+        "digest": "51f133c743f3d9e125282b720d2fa16f1427dfb69a9c570b0068ab4a41e8efa1",
+        "expected_count": 1,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [
+          {
+            "approved_at": "2026-12-12T09:00:00Z",
+            "approver": "E-02",
+            "author": "E-01",
+            "executed_at": "2026-12-12T10:00:00Z",
+            "id": "C-01"
+          }
+        ],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "changes"
+      },
+      "exceptions": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-exceptions",
+        "complete": true,
+        "digest": "a17290ab92311d2d7f802a59c54c7fa2762f3de75cf4b396caf24822e68e181d",
+        "expected_count": 0,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "exceptions"
+      },
+      "hr": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-hr",
+        "complete": true,
+        "digest": "c7fc18e3c375e11ce2343cfa41c805847101f354d9c47679974f67e4b686597c",
+        "expected_count": 3,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [
+          {
+            "employment_state": "active",
+            "id": "H-01",
+            "person_key": "E-01"
+          },
+          {
+            "employment_state": "active",
+            "id": "H-02",
+            "person_key": "E-02"
+          },
+          {
+            "employment_state": "terminated",
+            "id": "H-03",
+            "person_key": "E-03"
+          }
+        ],
+        "schema_version": 2,
+        "scope": "ledger-production",
+        "source": "hr"
+      },
+      "iam": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-iam",
+        "complete": true,
+        "digest": "9f2cf8e40ddb350803168dbf8f18e2c3657ebe43245c613a2e13405e7e57ab06",
+        "expected_count": 4,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [
+          {
+            "employee_id": "E-01",
+            "enabled": true,
+            "id": "A-01",
+            "kind": "human",
+            "privileged": true
+          },
+          {
+            "employee_id": "E-02",
+            "enabled": true,
+            "id": "A-02",
+            "kind": "human",
+            "privileged": true
+          },
+          {
+            "employee_id": "E-03",
+            "enabled": false,
+            "id": "A-03",
+            "kind": "human",
+            "privileged": true
+          },
+          {
+            "employee_id": null,
+            "enabled": true,
+            "id": "A-04",
+            "kind": "service",
+            "privileged": true
+          }
+        ],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "iam"
+      }
+    }
+  },
+  {
+    "as_of": "2026-12-31T12:00:00Z",
+    "description": "Unsupported producer schema cannot pass.",
+    "id": "F19",
+    "period_end": "2026-12-31T00:00:00Z",
+    "period_start": "2026-12-01T00:00:00Z",
+    "scope": "ledger-production",
+    "sources": {
+      "changes": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-changes",
+        "complete": true,
+        "digest": "51f133c743f3d9e125282b720d2fa16f1427dfb69a9c570b0068ab4a41e8efa1",
+        "expected_count": 1,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [
+          {
+            "approved_at": "2026-12-12T09:00:00Z",
+            "approver": "E-02",
+            "author": "E-01",
+            "executed_at": "2026-12-12T10:00:00Z",
+            "id": "C-01"
+          }
+        ],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "changes"
+      },
+      "exceptions": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-exceptions",
+        "complete": true,
+        "digest": "a17290ab92311d2d7f802a59c54c7fa2762f3de75cf4b396caf24822e68e181d",
+        "expected_count": 0,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "exceptions"
+      },
+      "hr": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-hr",
+        "complete": true,
+        "digest": "e922e6de6e89ac2c242e729696a6f7e2b15bd99f3e1a87dc19543a117917153d",
+        "expected_count": 3,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [
+          {
+            "employee_id": "E-01",
+            "id": "H-01",
+            "status": "active"
+          },
+          {
+            "employee_id": "E-02",
+            "id": "H-02",
+            "status": "active"
+          },
+          {
+            "employee_id": "E-03",
+            "id": "H-03",
+            "status": "terminated"
+          }
+        ],
+        "schema_version": 99,
+        "scope": "ledger-production",
+        "source": "hr"
+      },
+      "iam": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-iam",
+        "complete": true,
+        "digest": "9f2cf8e40ddb350803168dbf8f18e2c3657ebe43245c613a2e13405e7e57ab06",
+        "expected_count": 4,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [
+          {
+            "employee_id": "E-01",
+            "enabled": true,
+            "id": "A-01",
+            "kind": "human",
+            "privileged": true
+          },
+          {
+            "employee_id": "E-02",
+            "enabled": true,
+            "id": "A-02",
+            "kind": "human",
+            "privileged": true
+          },
+          {
+            "employee_id": "E-03",
+            "enabled": false,
+            "id": "A-03",
+            "kind": "human",
+            "privileged": true
+          },
+          {
+            "employee_id": null,
+            "enabled": true,
+            "id": "A-04",
+            "kind": "service",
+            "privileged": true
+          }
+        ],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "iam"
+      }
+    }
+  },
+  {
+    "as_of": "2026-12-31T12:00:00Z",
+    "description": "Complete empty eligible population and complete empty change log: no ordinary pass inferred.",
+    "id": "F20",
+    "period_end": "2026-12-31T00:00:00Z",
+    "period_start": "2026-12-01T00:00:00Z",
+    "scope": "ledger-production",
+    "sources": {
+      "changes": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-changes",
+        "complete": true,
+        "digest": "449072e36e089537614fb8c715dfca09499f137c421c9f1dd0d1c99ad4549316",
+        "expected_count": 0,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "changes"
+      },
+      "exceptions": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-exceptions",
+        "complete": true,
+        "digest": "a17290ab92311d2d7f802a59c54c7fa2762f3de75cf4b396caf24822e68e181d",
+        "expected_count": 0,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "exceptions"
+      },
+      "hr": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-hr",
+        "complete": true,
+        "digest": "a348701364d35d204ecab1a51d670234a775c2cfdb330fb1f447de4e519ae5b6",
+        "expected_count": 3,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [
+          {
+            "employee_id": "E-01",
+            "id": "H-01",
+            "status": "active"
+          },
+          {
+            "employee_id": "E-02",
+            "id": "H-02",
+            "status": "active"
+          },
+          {
+            "employee_id": "E-03",
+            "id": "H-03",
+            "status": "terminated"
+          }
+        ],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "hr"
+      },
+      "iam": {
+        "collected_at": "2026-12-31T12:00:00Z",
+        "collector": "fixture-iam",
+        "complete": true,
+        "digest": "a8f1a5f717caa0ed9d98f3a391faef571a8e5543dc29377f523c902a33aba8de",
+        "expected_count": 0,
+        "observed_at": "2026-12-31T01:00:00Z",
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "records": [],
+        "schema_version": 1,
+        "scope": "ledger-production",
+        "source": "iam"
+      }
+    }
+  }
+]

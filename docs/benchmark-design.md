@@ -4,7 +4,7 @@
 
 Can a domain expert with AI-assisted implementation create and sustain a narrow, domain-owned GRC capability that produces more useful evidence and risk decisions at a defensible total cost than available managed or self-hosted alternatives?
 
-This is a preregistration-style proposal, not completed research. Product capabilities and prices have not been measured. Do not treat simulation as evidence of a real production control.
+This is the original preregistration-style proposal. A first local fixture experiment has since been executed; see [benchmark results](benchmark-results.md) and [market benchmark evidence](market-benchmark-evidence.md). Deployed commercial and packaged self-hosted product performance and full operating costs have not been measured. Do not treat simulation as evidence of a real production control.
 
 ## Comparators
 
