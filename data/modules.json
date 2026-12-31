@@ -1,0 +1,16 @@
+[
+ {"id":"AXIOM","layer":"core","purpose":"Versioned control assertions, owners, scope, test references and framework-neutral semantics."},
+ {"id":"NEXUS","layer":"core","purpose":"Canonical identities, resources, observed state, source adapters, provenance, temporal joins and collection coverage."},
+ {"id":"SENTINEL","layer":"core","purpose":"Versioned detective tests and preventive policy decisions, schedules, execution receipts and exceptions."},
+ {"id":"WARRANT","layer":"core","purpose":"Evidence registry, claim-specific sufficiency, freshness, review, provenance, audit requests and bounded reuse."},
+ {"id":"CONFLUENCE","layer":"domain","purpose":"Obligation mappings, scoped framework profiles, criteria versions and partial coverage."},
+ {"id":"ENTITLEMENT","layer":"domain","purpose":"Identity lifecycle and effective-authority reviews, signoff, orphan and privileged account decisions."},
+ {"id":"DRIFT","layer":"domain","purpose":"Desired-versus-observed configuration reconciliation and documentation conflict detection."},
+ {"id":"EXPOSURE","layer":"domain","purpose":"Vulnerability, hardening and other finding lifecycle, remediation and validated closure."},
+ {"id":"COVENANT","layer":"domain","purpose":"Contract commitments, applicable requirements, flow-down and approval constraints."},
+ {"id":"ATTEST","layer":"domain","purpose":"Questionnaire and AI-assisted interpretation, grounded drafts, evaluation, abstention and human adjudication."},
+ {"id":"COUNTERPARTY","layer":"domain","purpose":"Vendor relationship intake, tiering, evidence, issue treatment, decisions and reassessment."},
+ {"id":"INQUISITION","layer":"domain","purpose":"Quantitative loss-scenario analysis, uncertain factor inputs, alternatives and decision support."},
+ {"id":"PROSPECTUS","layer":"domain","purpose":"Public disclosure and external intelligence evidence, uncertainty and underwriting-style questions."},
+ {"id":"WARRANTED RISK","layer":"domain","purpose":"Risk treatment proposals, accountability, conditional acceptance, expiry and review."}
+]

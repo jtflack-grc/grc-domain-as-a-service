@@ -24,8 +24,7 @@ A public research and architecture project by John Flack, FAIR-CCRP, exploring t
 | [Portfolio reuse](docs/portfolio-reuse.md) | Existing public work that may be reused or adapted |
 | [Domain as a Service](docs/domain-as-a-service.md) | Thesis, alternatives, historical analogy and counterarguments |
 | [Benchmark design](docs/benchmark-design.md) | An experiment that could disprove the thesis |
-| [Editorial brief](docs/editorial-brief.md) | Long-form opinion-piece argument, evidence and open questions |
-| [Research companions](docs/research-companions.md) | Additional leads, webinars, and the SaaS debate |
+| [Research companions](docs/research-companions.md) | Additional research leads and webinars |
 
 The canonical corpus is [projects.json](data/projects.json); [CSV](data/projects.csv) is available for analysis and [summary.json](data/summary.json) for downstream reporting. [Module definitions](data/modules.json) are analyst-defined and nonexclusive.
 
