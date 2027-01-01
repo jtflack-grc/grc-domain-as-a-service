@@ -42,3 +42,11 @@ assert.equal(get("analytic-rows").children.length,4);
 for(const v of data.sensitivity.variants){get("sensitivity-select").change(v.id);assert.ok(get("sensitivity-result").text.includes(v.recommendation.replaceAll("_"," ")));}
 assert.match(get("field-readiness").text,/NOT RUN/);
 console.log("Explorer assurance: 15 defensive challenges, 4 analytic checks, 5 sensitivity scenarios, field readiness.");
+for(const id of ["F01","F04","F06","F05"]){
+  get("guide-"+id.toLowerCase()).listeners.click();
+  assert.equal(get("case-select").value,id);
+  assert.match(get("case-scope").text,new RegExp(id));
+  const c=data.cases.find(c=>c.id===id);
+  assert.ok(get("risk").text.includes(c.decision.recommendation.replaceAll("_"," ")));
+}
+console.log("Welcome guide: four linked cases update the selector and risk trace.");

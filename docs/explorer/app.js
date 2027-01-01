@@ -63,6 +63,11 @@ function drawCase(id){
   }
 }
 select("case-select",D.cases.map(c=>[c.id,c.id+" · "+c.description]),"F04",drawCase);
+// Welcome links select the existing fixture before following the native #trace anchor.
+for(const id of ["F01","F04","F06","F05"]){
+  $("guide-"+id.toLowerCase()).addEventListener("click",()=>{$("case-select").value=id;drawCase(id)});
+}
+
 for(const e of D.review.events){
   const el=node("div",null,"timeline-item");put(el,row(badge(e.disposition),node("span",e.as_of.slice(0,10),"meta")),p(e.reason),p("Original condition: "+e.observed_condition,"meta"));$("timeline").append(el)
 }

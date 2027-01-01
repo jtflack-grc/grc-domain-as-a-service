@@ -4,26 +4,58 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
 <title>Assurance Explorer | GRC Domain as a Service</title>
-<link rel="stylesheet" href="styles.css?v=dc2251b6">
-<script defer src="data.js?v=fabcaca2"></script><script defer src="app.js?v=63c92324"></script>
+<link rel="stylesheet" href="styles.css?v=14c5ba3d">
+<script defer src="data.js?v=fabcaca2"></script><script defer src="app.js?v=d78dbf3a"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
 <header class="masthead">
   <div class="brand"><a href="https://jtflack-grc.github.io/portfolio/"><img class="brand-logo" src="i-on-grc-logo.svg" width="450" height="130" alt="i on GRC"></a><span class="brand-divider"></span><span>Domain as a Service</span></div>
-  <nav aria-label="Explorer sections"><a href="#trace">Trace</a><a href="#review">Review</a><a href="#assurance">Assurance</a><a href="#comparators">Compare</a><a href="#scale">Scale</a><a href="#ibmi">IBM i</a><a href="#method">Method</a></nav>
+  <nav aria-label="Explorer sections"><a href="#welcome">Start here</a><a href="#trace">Trace</a><a href="#review">Review</a><a href="#assurance">Assurance</a><a href="#comparators">Compare</a><a href="#scale">Scale</a><a href="#ibmi">IBM i</a><a href="#method">Method</a></nav>
   <a class="repo-link" href="https://github.com/jtflack-grc/grc-domain-as-a-service">Repository ↗</a>
 </header>
 <main id="main">
-<section class="hero">
-  <div class="eyebrow"><span class="signal"></span> RESEARCH LAB · SYNTHETIC EVIDENCE</div>
-  <h1>Assurance, from<br>observation to <em>decision.</em></h1>
-  <p>Thirty assignments, one connected domain. Explore how evidence changes a control conclusion, how that conclusion changes a risk recommendation, and where the evidence cannot support a claim.</p>
-  <div class="hero-foot"><span>December 2026 research corpus</span><span>Offline replay · No production data</span></div>
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-intro">
+    <div class="eyebrow"><span class="signal"></span> GRC DOMAIN AS A SERVICE · RESEARCH LAB</div>
+    <h1 id="hero-title">Assurance, from observation to <em>decision.</em></h1>
+    <p>Governance, risk and compliance (GRC) is often spread across separate tools, spreadsheets and audit requests. What if the same underlying data, controls and evidence could support all of them?</p>
+    <div class="hero-actions"><a class="primary-action" href="#welcome">Start the guided walkthrough <span aria-hidden="true">↓</span></a><a class="quiet-action" href="#trace">Jump to the explorer <span aria-hidden="true">↗</span></a></div>
+  </div>
+  <aside class="research-brief" aria-labelledby="brief-title">
+    <h2 id="brief-title">Why this exists</h2>
+    <p>In December 2026, the GRC Engineering Club published 30 job-inspired portfolio assignments. Rather than build 30 isolated demos, this independent project examined the common requirements.</p>
+    <div class="brief-fact"><strong>4 shared services · 10 modules</strong><p>Proposed architecture: common control definitions, normalized data, test execution and evidence review feed domain-specific workflows.</p></div>
+    <p><strong>The research question:</strong> can an organization own its GRC logic and evidence while using managed software where it adds value?</p>
+    <a class="small-link" href="https://github.com/jtflack-grc/grc-domain-as-a-service/blob/main/docs/assignment-register.md">Explore all 30 assignments ↗</a>
+  </aside>
+  <div class="hero-foot"><span>Independent research · December 2026 corpus</span><span>Offline replay · Synthetic evidence</span></div>
+</section>
+<section class="welcome panel" id="welcome" aria-labelledby="welcome-title" tabindex="-1">
+  <div class="welcome-top">
+    <div><div class="eyebrow">Start here</div><h2 id="welcome-title">One fictional service. Four cases to try.</h2><p>The lab models a financial ledger service. It checks whether privileged accounts belong to active employees and whether changes are independently approved. Each case replays the source records, evaluates controls, and makes an illustrative financial risk recommendation for human review.</p></div>
+    <div class="welcome-context"><strong>What has been built</strong><p>One working assurance-to-risk slice of the larger architecture, not all 30 applications or a production GRC platform.</p><strong>What remains open</strong><p>Equivalent live product trials, independent review and complete ongoing costs. No vendor winner has been established.</p></div>
+  </div>
+  <div class="welcome-flow" aria-label="How the explorer works">
+    <span><strong>Observe</strong><small>Source records</small></span><span class="flow-arrow" aria-hidden="true">→</span>
+    <span><strong>Test</strong><small>Control outcomes</small></span><span class="flow-arrow" aria-hidden="true">→</span>
+    <span><strong>Verify</strong><small>Evidence &amp; receipts</small></span><span class="flow-arrow" aria-hidden="true">→</span>
+    <span><strong>Decide</strong><small>Risk &amp; treatment</small></span>
+  </div>
+  <div class="guide-grid" aria-label="Guided fixture cases">
+    <a class="guide-card" href="#trace" id="guide-f01"><span class="guide-status guide-pass">F01 · BASELINE</span><strong>Controls work</strong><span>See what a supported pass looks like.</span><span class="guide-action">Open case <span aria-hidden="true">→</span></span></a>
+    <a class="guide-card" href="#trace" id="guide-f04"><span class="guide-status guide-fail">F04 · FAILURE</span><strong>Both controls fail</strong><span>Follow the change in risk recommendation.</span><span class="guide-action">Open case <span aria-hidden="true">→</span></span></a>
+    <a class="guide-card" href="#trace" id="guide-f06"><span class="guide-status guide-unknown">F06 · UNCERTAINTY</span><strong>Evidence is incomplete</strong><span>See why an unknown is not a pass.</span><span class="guide-action">Open case <span aria-hidden="true">→</span></span></a>
+    <a class="guide-card" href="#trace" id="guide-f05"><span class="guide-status guide-pass">F05 · RETEST</span><strong>Controls are restored</strong><span>Inspect the later synthetic retest.</span><span class="guide-action">Open case <span aria-hidden="true">→</span></span></a>
+  </div>
+  <details class="welcome-details"><summary>New to assurance? Key terms and research boundaries</summary>
+     <dl class="welcome-terms"><div><dt>Control</dt><dd>A specific requirement for how a system should operate.</dd></div><div><dt>Fixture</dt><dd>Fictional but structured input designed to test a particular condition.</dd></div><div><dt>Receipt</dt><dd>A replayable record of a control result, its scope, inputs and version. A hash alone does not prove authenticity.</dd></div><div><dt>Evidence adequacy</dt><dd>Whether the observation supports that specific claim for the right system, period and population.</dd></div><div><dt>Risk recommendation</dt><dd>A proposed decision based on hypothetical frequency, loss, cost and appetite assumptions, not actual risk acceptance.</dd></div><div><dt>Framework mapping</dt><dd>Links between original fictional obligations and tested controls; not licensed standard text or a certification conclusion.</dd></div></dl>
+     <div class="welcome-links"><a href="https://github.com/jtflack-grc/grc-domain-as-a-service/blob/main/docs/architecture.md">Proposed ecosystem architecture ↗</a><a href="https://github.com/jtflack-grc/grc-domain-as-a-service/blob/main/docs/market-benchmark-evidence.md">Market evidence &amp; comparison limits ↗</a><a href="#comparators">What was actually tested ↓</a></div>
+  </details>
 </section>
 <div class="metrics" id="metrics" aria-label="Research results"></div>
-<section class="section" id="trace">
-<div class="section-head"><div><div class="eyebrow">01 / Assurance trace</div><h2>Follow the evidence</h2></div><div class="select-wrap"><label for="case-select">Fixture case</label><select id="case-select"></select></div></div>
+<section class="section" id="trace" tabindex="-1">
+<div class="section-head"><div><div class="eyebrow">01 / Assurance trace</div><h2>Follow the evidence</h2><a href="#welcome" class="small-link">← Back to guided cases</a></div><div class="select-wrap"><label for="case-select">Fixture case</label><select id="case-select"></select></div></div>
 <div class="case-banner"><div><div class="eyebrow" id="case-scope"></div><h3 id="case-description"></h3></div><div id="case-period" class="meta"></div></div>
 <div class="trace-grid">
  <article class="panel"><div class="panel-head"><span class="stage">01</span><h3>Source observations</h3></div><p class="sub">Declared integrity, scope, period, freshness and coverage.</p><div id="observations"></div></article>
