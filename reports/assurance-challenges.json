@@ -1,0 +1,129 @@
+{
+  "all_match": true,
+  "cases": [
+    {
+      "challenge": "Re-sealed result contradicts the trusted raw fixture",
+      "expected": "UNKNOWN",
+      "id": "A01",
+      "match": true,
+      "observed": "UNKNOWN"
+    },
+    {
+      "challenge": "Risk evaluation receives another case's receipts",
+      "expected": "REJECTED",
+      "id": "A02",
+      "match": true,
+      "observed": "REJECTED"
+    },
+    {
+      "challenge": "Risk evaluation receives only one required control",
+      "expected": "REJECTED",
+      "id": "A03",
+      "match": true,
+      "observed": "REJECTED"
+    },
+    {
+      "challenge": "Risk evaluation receives repeated receipt",
+      "expected": "REJECTED",
+      "id": "A04",
+      "match": true,
+      "observed": "REJECTED"
+    },
+    {
+      "challenge": "Re-sealed result contradicts raw fixture at decision layer",
+      "expected": "REJECTED",
+      "id": "A05",
+      "match": true,
+      "observed": "REJECTED"
+    },
+    {
+      "challenge": "Approval timestamp before execution within one millisecond",
+      "expected": [
+        "PASS",
+        "PASS"
+      ],
+      "id": "A06",
+      "match": true,
+      "observed": [
+        "PASS",
+        "PASS"
+      ]
+    },
+    {
+      "challenge": "Approval timestamp equal to execution within one millisecond",
+      "expected": [
+        "FAIL",
+        "FAIL"
+      ],
+      "id": "A07",
+      "match": true,
+      "observed": [
+        "FAIL",
+        "FAIL"
+      ]
+    },
+    {
+      "challenge": "Approval timestamp after execution within one millisecond",
+      "expected": [
+        "FAIL",
+        "FAIL"
+      ],
+      "id": "A08",
+      "match": true,
+      "observed": [
+        "FAIL",
+        "FAIL"
+      ]
+    },
+    {
+      "challenge": "Boolean source schema is not integer version 1",
+      "expected": "UNKNOWN",
+      "id": "A09",
+      "match": true,
+      "observed": "UNKNOWN"
+    },
+    {
+      "challenge": "Access identifier cannot silently execute change predicate",
+      "expected": "REJECTED",
+      "id": "A10",
+      "match": true,
+      "observed": "REJECTED"
+    },
+    {
+      "challenge": "Non-finite annual treatment cost",
+      "expected": "REJECTED",
+      "id": "A11",
+      "match": true,
+      "observed": "REJECTED"
+    },
+    {
+      "challenge": "Invalid finding context cannot obtain synthetic review",
+      "expected": "REJECTED",
+      "id": "A12",
+      "match": true,
+      "observed": "REJECTED"
+    },
+    {
+      "challenge": "Duplicate eligible receipts cannot be chosen arbitrarily",
+      "expected": "UNKNOWN",
+      "id": "A13",
+      "match": true,
+      "observed": "UNKNOWN"
+    },
+    {
+      "challenge": "Missing source does not become PASS",
+      "expected": "UNKNOWN",
+      "id": "A14",
+      "match": true,
+      "observed": "UNKNOWN"
+    },
+    {
+      "challenge": "Closure requires raw retest and catalogue, not a receipt alone",
+      "expected": "REJECTED",
+      "id": "A15",
+      "match": true,
+      "observed": "REJECTED"
+    }
+  ],
+  "label": "Authored synthetic defensive regression challenges; not penetration testing or independently authenticated evidence"
+}

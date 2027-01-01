@@ -1,0 +1,122 @@
+{
+  "all_analytic_checks_match": true,
+  "analytic_checks": [
+    {
+      "analytic_mean": 80666.67,
+      "relative_error": 0.012136,
+      "simulated_mean": 79687.67,
+      "state": "effective",
+      "within_5_percent": true
+    },
+    {
+      "analytic_mean": 198000.0,
+      "relative_error": 0.001456,
+      "simulated_mean": 197711.67,
+      "state": "exception",
+      "within_5_percent": true
+    },
+    {
+      "analytic_mean": 403333.33,
+      "relative_error": 0.014344,
+      "simulated_mean": 409118.82,
+      "state": "degraded",
+      "within_5_percent": true
+    },
+    {
+      "analytic_mean": 333666.67,
+      "relative_error": 0.013617,
+      "simulated_mean": 338210.34,
+      "state": "uncertain",
+      "within_5_percent": true
+    }
+  ],
+  "assumption": "Independent annual frequency, per-event loss and state-specific susceptibility distributions; common random numbers across states.",
+  "label": "Illustrative assumptions, no calibration or investment recommendation; seed variation is not a model-uncertainty interval",
+  "seed_repeats": [
+    {
+      "exceedance": 0.532583,
+      "recommendation": "RECOMMEND_TREATMENT",
+      "seed": 20261231,
+      "simulated_degraded_mean": 409118.82
+    },
+    {
+      "exceedance": 0.522333,
+      "recommendation": "RECOMMEND_TREATMENT",
+      "seed": 20270101,
+      "simulated_degraded_mean": 405287.32
+    },
+    {
+      "exceedance": 0.527833,
+      "recommendation": "RECOMMEND_TREATMENT",
+      "seed": 20270102,
+      "simulated_degraded_mean": 403361.64
+    }
+  ],
+  "variants": [
+    {
+      "annualized_cost": 35000,
+      "appetite": 0.15,
+      "changed_assumption": "Baseline authored assumptions",
+      "current_exceedance": 0.532583,
+      "current_mean": 409118.82,
+      "expected_avoided_loss": 329431.15,
+      "id": "S01",
+      "net_benefit": 294431.15,
+      "post_treatment_exceedance": 0.12425,
+      "post_treatment_mean": 79687.67,
+      "recommendation": "RECOMMEND_TREATMENT"
+    },
+    {
+      "annualized_cost": 400000,
+      "appetite": 0.15,
+      "changed_assumption": "Annual treatment cost = USD 400,000",
+      "current_exceedance": 0.532583,
+      "current_mean": 409118.82,
+      "expected_avoided_loss": 329431.15,
+      "id": "S02",
+      "net_benefit": -70568.85,
+      "post_treatment_exceedance": 0.12425,
+      "post_treatment_mean": 79687.67,
+      "recommendation": "ESCALATE_TREATMENT_OPTIONS"
+    },
+    {
+      "annualized_cost": 35000,
+      "appetite": 0.1,
+      "changed_assumption": "Maximum exceedance probability = 10%",
+      "current_exceedance": 0.532583,
+      "current_mean": 409118.82,
+      "expected_avoided_loss": 329431.15,
+      "id": "S03",
+      "net_benefit": 294431.15,
+      "post_treatment_exceedance": 0.12425,
+      "post_treatment_mean": 79687.67,
+      "recommendation": "ESCALATE_TREATMENT_OPTIONS"
+    },
+    {
+      "annualized_cost": 35000,
+      "appetite": 0.15,
+      "changed_assumption": "Less effective assumed treatment: conditional loss [10%,16%,22%]",
+      "current_exceedance": 0.532583,
+      "current_mean": 409118.82,
+      "expected_avoided_loss": 235839.82,
+      "id": "S04",
+      "net_benefit": 200839.82,
+      "post_treatment_exceedance": 0.259417,
+      "post_treatment_mean": 173279.0,
+      "recommendation": "ESCALATE_TREATMENT_OPTIONS"
+    },
+    {
+      "annualized_cost": 35000,
+      "appetite": 0.15,
+      "changed_assumption": "Lower assumed threat-event rate range [0.1,0.3,0.7]",
+      "current_exceedance": 0.064833,
+      "current_mean": 41853.04,
+      "expected_avoided_loss": 33557.68,
+      "id": "S05",
+      "net_benefit": -1442.32,
+      "post_treatment_exceedance": 0.012917,
+      "post_treatment_mean": 8295.36,
+      "recommendation": "ESCALATE_TREATMENT_OPTIONS"
+    }
+  ]
+}

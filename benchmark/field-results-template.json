@@ -7,5 +7,5 @@
   "maintenance_fields":{"id":"M01 through M05","expected":null,"observed":null,"pass":null,"human_minutes":null,"machine_seconds":null,"provider_or_maintainer_actions":null,"proof_reference":null},
   "day_30_operations":null,
   "day_90_operations":null,
-  "costs":{"currency":null,"setup_hours":null,"loaded_labor_rate":null,"annual_license":null,"annual_infrastructure":null,"annual_review_hours":null,"annual_maintenance_hours":null,"other_recurring_cost":null,"exit_cost":null,"price_source":null,"scope_gaps":null}
+  "costs":{"currency":null,"setup_hours":null,"loaded_labor_rate":null,"annual_license":null,"annual_infrastructure":null,"annual_operator_hours":null,"annual_review_hours":null,"annual_maintenance_hours":null,"other_recurring_cost":null,"exit_cost":null,"price_source":null,"scope_gaps":null}
 }

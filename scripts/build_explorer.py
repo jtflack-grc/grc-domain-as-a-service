@@ -48,7 +48,10 @@ def build():
     return {"cases":cases,"claim_statements":claims,"controls":inp["catalog"]["controls"],
         "contract_digest":contracts["contract_digest"],"bundle_digest":run["bundle_digest"],
         "benchmark":benchmark["comparators"],"scale":scale,"ibmi":ibmi["results"],
-        "ibmi_control":ibmi["control"],"review":review,"reuse":reuse,"nova":nova}
+        "ibmi_control":ibmi["control"],"review":review,"reuse":reuse,"nova":nova,
+        "challenges":read(ROOT/"reports/assurance-challenges.json"),
+        "sensitivity":read(ROOT/"reports/risk-sensitivity.json"),
+        "field":read(ROOT/"reports/field-readiness.json")}
 
 def main():
     p=argparse.ArgumentParser();p.add_argument("--check",action="store_true");a=p.parse_args()

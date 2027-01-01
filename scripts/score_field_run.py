@@ -9,6 +9,7 @@ from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 from grc_slice.experiment import inputs,score,read
 from grc_slice.core import seal
+from grc_slice.field import quality_gate,total_cost
 
 def evaluate(record,data):
     if record.get("status")!="EXECUTED":
@@ -18,6 +19,8 @@ def evaluate(record,data):
         raise ValueError("Trial must declare authorization and the exact workload digest")
     if not all(isinstance(meta.get(k),str) and meta[k].strip() for k in ("product","edition","version","ownership_mode","configuration_reference","scope","independent_reviewer")):
         raise ValueError("Missing comparison metadata")
+    if meta["scope"]!=data["model"]["scope"]:raise ValueError("Trial scope must match pinned scenario")
+    feedback=[];unsupported_passes=0;review_disagreements=0
     converted=[]
     for c in record["cases"]:
         claims=c["controls"]
@@ -28,6 +31,12 @@ def evaluate(record,data):
         sufficient=c.get("sufficiency_by_control",{})
         if set(sufficient)!={"AC-001","CM-001"} or not all(v in ("ADEQUATE","INSUFFICIENT") for v in sufficient.values()):
             raise ValueError("Record reviewer evidence sufficiency separately from product status")
+        if type(c.get("review_disagreement")) is not bool or c.get("risk_model_reference")!=seal(data["model"]):
+            raise ValueError("Record independent reviewer disagreement and risk model reference for every case")
+        review_disagreements+=c["review_disagreement"]
+        for control,status in claims.items():
+            if status=="PASS" and sufficient[control]!="ADEQUATE":
+                unsupported_passes+=1;feedback.append({"case":c["id"],"control":control,"issue":"PASS_WITH_INSUFFICIENT_REVIEWED_EVIDENCE"})
         converted.append({"case":c["id"],"receipts":[{"control_id":k,"result":v} for k,v in claims.items()],
                           "decision":{"assumed_state":c["risk_state"],"recommendation":c["risk_recommendation"]}})
     result=score(converted,data["expected"])
@@ -40,7 +49,10 @@ def evaluate(record,data):
         raise ValueError("Invalid maintenance record IDs")
     for r in drills:
         if type(r.get("pass")) is not bool or not r.get("proof_reference"):raise ValueError("Maintenance drill requires observed outcome and proof")
-    return {"status":"DECLARED_EXECUTED_NOT_INDEPENDENTLY_VERIFIED_BY_SCRIPT","product":meta["product"],"edition":meta["edition"],
+    gate=quality_gate(result,unsupported_passes,review_disagreements,drills)
+    return {"quality_gate_passed":gate,"unsupported_passes":unsupported_passes,"review_disagreements":review_disagreements,
+            "quality_feedback":feedback,"cost_model":total_cost(record.get("costs",{}),gate),
+            "status":"DECLARED_EXECUTED_NOT_INDEPENDENTLY_VERIFIED_BY_SCRIPT","product":meta["product"],"edition":meta["edition"],
             "score":result,"maintenance":{"recorded":len(drills),"passed":sum(x["pass"] for x in drills)},
             "human_minutes":sum_or_unknown(record["cases"],"human_minutes"),
             "independent_review_minutes":sum_or_unknown(record["cases"],"independent_review_minutes"),

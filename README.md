@@ -14,9 +14,9 @@ A public research and architecture project by John Flack, FAIR-CCRP, exploring t
 
 ## Explore the lab
 
-**[Interactive assurance explorer](https://jtflack-grc.github.io/grc-domain-as-a-service/explorer/)** · [Extended results and replication](docs/extension-results.md)
+**[Interactive assurance explorer](https://jtflack-grc.github.io/grc-domain-as-a-service/explorer/)** · [Extended results and replication](docs/extension-results.md) · [Assurance and research pass](docs/assurance-research-pass.md)
 
-The extension adds versioned obligation contracts, simulated human adjudication with expiry and retest, conservative request consolidation, a 25,000-subject population experiment, and an IBM i effective-authority fixture. Third-party product field trials remain unrun. The explorer is available through GitHub Pages and can also be opened locally from `docs/explorer/index.html`.
+The extension adds versioned obligation contracts, simulated human adjudication with expiry and retest, conservative request consolidation, a 25,000-subject population experiment, and an IBM i effective-authority fixture. A further assurance pass adds 15 defensive regression challenges, analytical cross-checks for four risk states, interactive decision sensitivity and a stricter field-trial quality gate. Third-party product field trials remain unrun. The explorer is available through GitHub Pages and can also be opened locally from `docs/explorer/index.html`.
 
 ## Executable research slice
 
@@ -26,6 +26,7 @@ The extension adds versioned obligation contracts, simulated human adjudication 
 |---|---|
 | [Experiment results](docs/benchmark-results.md) | End-to-end results, risk scenario, portability and comparison boundaries |
 | [Market benchmark evidence](docs/market-benchmark-evidence.md) | Paired published hosting fees, customer studies and commissioned economic models |
+| [Assurance and research pass](docs/assurance-research-pass.md) | Verified receipt replay, risk arithmetic and sensitivity, field-trial readiness and framework boundaries |
 | [Field trial protocol](benchmark/field-protocol.md) | Equivalent inputs, quality gates, effort and lifetime-cost measurement |
 | [Free Eramba and framework trial](docs/eramba-free-framework-comparison.md) | Zero-cost comparator, content licensing, ten original cross-profile claims and import drafts |
 | [Sample proof packet](reports/sample-proof.json) | Portable degraded → later synthetic retest, receipts and proposed closure |

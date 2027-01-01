@@ -19,7 +19,7 @@ def valid_text(value):
     return isinstance(value, str) and bool(value.strip())
 
 def validate_catalog(catalog):
-    if catalog.get("schema_version") != 1 or not valid_text(catalog.get("catalog_version")):
+    if type(catalog.get("schema_version")) is not int or catalog.get("schema_version") != 1 or not valid_text(catalog.get("catalog_version")):
         raise ValueError("Unsupported catalog schema")
     rules = {"active_privileged_owner": ["hr", "iam"], "independent_approval": ["changes", "exceptions"]}
     ids = set()
@@ -29,7 +29,7 @@ def validate_catalog(catalog):
         if c["id"] in ids or not all(valid_text(c.get(k)) for k in ("id","scope","owner","assertion","test")):
             raise ValueError("Invalid/duplicate control")
         ids.add(c["id"])
-        if rules.get(c["test"]) != c["required_sources"]:
+        if {"AC-001":"active_privileged_owner","CM-001":"independent_approval"}.get(c["id"]) != c["test"] or rules.get(c["test"]) != c["required_sources"]:
             raise ValueError("Unknown rule or missing source contract")
         if type(c["version"]) is not int or c["version"] < 1 or type(c["max_age_hours"]) is not int or c["max_age_hours"] <= 0:
             raise ValueError("Invalid version or freshness")
@@ -38,7 +38,7 @@ def validate_catalog(catalog):
 
 def normalize(name, schema, records):
     """Source adapters validate shape; malformed rows never become false passes."""
-    if schema not in ({1,2} if name=="hr" else {1}):
+    if type(schema) is not int or schema not in ({1,2} if name=="hr" else {1}):
         raise ValueError("unsupported source schema")
     result=[]
     for row in records:
@@ -123,23 +123,44 @@ def changes(rows, scope):
     status=next(s for s in ("FAIL","EXCEPTION","PASS") if any(x["outcome"]==s for x in results))
     return status,results,"Evaluated every observed in-period change"
 
-def evaluate_case(case, catalog, evaluator=None):
-    validate_catalog(catalog)
+def evaluate_control(case, control, catalog_version, catalog_digest, evaluator=None):
+    """Evaluate a single bound implementation against the supplied raw fixture."""
     if utc(case["period_start"])>=utc(case["period_end"]) or utc(case["period_end"])>utc(case["as_of"]):
         raise ValueError("Invalid assessment interval")
-    controls=[]
-    for c in catalog["controls"]:
-        evidence=[adjudicate(case,c,n) for n in c["required_sources"]]
-        rows={e["source"]:e["normalized_rows"] for e in evidence}
-        if any(e["status"]!="ADEQUATE" for e in evidence):
-            status,subjects,reason="UNKNOWN",[],"Required evidence insufficient"
-        else:
-            rule=c["test"]
-            status,subjects,reason=(evaluator(rule,rows,c["scope"]) if evaluator else access(rows) if rule=="active_privileged_owner" else changes(rows,c["scope"]))
-        proof={"case_id":case["id"],"control_id":c["id"],"control_version":c["version"],"catalog_version":catalog["catalog_version"],
-               "catalog_digest":seal(catalog),"control_digest":seal(c),
-               "scope":c["scope"],"period_start":case["period_start"],"period_end":case["period_end"],"as_of":case["as_of"],
-               "result":status,"reason":reason,"subjects":subjects,"evidence":evidence,
-               "review_status":"AWAITING_INDEPENDENT_REVIEW","authority":"advisory; synthetic evidence only"}
-        controls.append(dict(proof,receipt_id=seal(proof)))
-    return controls
+    c=control
+    evidence=[adjudicate(case,c,n) for n in c["required_sources"]]
+    rows={e["source"]:e["normalized_rows"] for e in evidence}
+    if any(e["status"]!="ADEQUATE" for e in evidence):
+        status,subjects,reason="UNKNOWN",[],"Required evidence insufficient"
+    else:
+        rule=c["test"]
+        if rule not in ("active_privileged_owner","independent_approval"):
+            raise ValueError("Unknown rule")
+        status,subjects,reason=(evaluator(rule,rows,c["scope"]) if evaluator else access(rows) if rule=="active_privileged_owner" else changes(rows,c["scope"]))
+    proof={"case_id":case["id"],"control_id":c["id"],"control_version":c["version"],"catalog_version":catalog_version,
+           "catalog_digest":catalog_digest,"control_digest":seal(c),
+           "scope":c["scope"],"period_start":case["period_start"],"period_end":case["period_end"],"as_of":case["as_of"],
+           "result":status,"reason":reason,"subjects":subjects,"evidence":evidence,
+           "review_status":"AWAITING_INDEPENDENT_REVIEW","authority":"advisory; synthetic evidence only"}
+    return dict(proof,receipt_id=seal(proof))
+
+
+def verify_control_receipt(case,control,receipt):
+    """Replay original fixtures, not external claims. Digest is consistency, not authenticity.
+
+    Catalogue metadata is taken from the candidate; callers must independently
+    pin a catalogue if its identity (rather than the implementation) matters.
+    Accept either documented local deterministic rule backend.
+    """
+    try:
+        from .sql_reference import sql_rule
+        return any(receipt==evaluate_control(case,control,receipt["catalog_version"],receipt["catalog_digest"],engine)
+                   for engine in (None,sql_rule))
+    except (KeyError,TypeError,ValueError,AttributeError,OverflowError):
+        return False
+
+
+def evaluate_case(case, catalog, evaluator=None):
+    validate_catalog(catalog)
+    digest=seal(catalog)
+    return [evaluate_control(case,c,catalog["catalog_version"],digest,evaluator) for c in catalog["controls"]]

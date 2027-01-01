@@ -25,7 +25,7 @@ def assess(case,catalog,model,backend="python"):
                   "owner":next(c["owner"] for c in catalog["controls"] if c["id"]==receipt["control_id"]),
                   "reason":receipt["reason"]}
             findings.append(item)
-    return {"case":case["id"],"description":case["description"],"receipts":receipts,"findings":findings,"decision":decision(case,receipts,model)}
+    return {"case":case["id"],"description":case["description"],"receipts":receipts,"findings":findings,"decision":decision(case,receipts,model,catalog)}
 def bundle(data,backend="python"):
     # Full immutable-by-convention inputs and receipts in portable JSON.
     # Hashes catch a changed bundle, not forgery by someone able to reseal it.
@@ -42,7 +42,7 @@ def bundle(data,backend="python"):
         for f in old["findings"]:
             prior=next(x for x in old["receipts"] if x["control_id"]==f["control_id"])
             later=next(x for x in new["receipts"] if x["control_id"]==f["control_id"])
-            eligible=prior["scope"]==later["scope"] and prior["control_version"]==later["control_version"] and utc(later["period_start"])>=utc(prior["period_end"]) and later["result"]=="PASS"
+            eligible=prior["scope"]==later["scope"] and prior["control_version"]==later["control_version"] and prior["control_digest"]==later["control_digest"] and utc(later["period_start"])>=utc(prior["period_end"]) and later["result"]=="PASS"
             transitions.append({"finding_key":f["finding_key"],"prior_receipt":prior["receipt_id"],"retest_receipt":later["receipt_id"],
                 "disposition":"PROPOSE_CLOSURE_PENDING_REVIEW" if eligible else "KEEP_OPEN",
                 "approval":"NOT_GRANTED"})

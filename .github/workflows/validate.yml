@@ -26,6 +26,9 @@ jobs:
           python -m grc_slice.reuse
           python -m grc_slice.scale
           python -m grc_slice.ibmi
+          python -m grc_slice.challenge
+          python -m grc_slice.sensitivity
+          python -m grc_slice.field
           python scripts/build_explorer.py --check
           node tests/explorer_smoke.js
-          git diff --exit-code -- fixtures/assurance_contracts.json reports/matched-benchmark.json reports/contract-evaluation.json reports/human-review.json reports/request-reuse.json reports/scale-results.json reports/ibmi-assurance.json
+          git diff --exit-code -- fixtures/assurance_contracts.json reports/matched-benchmark.json reports/contract-evaluation.json reports/human-review.json reports/request-reuse.json reports/scale-results.json reports/ibmi-assurance.json reports/assurance-challenges.json reports/risk-sensitivity.json reports/field-readiness.json

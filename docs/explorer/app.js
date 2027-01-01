@@ -99,3 +99,16 @@ select("ibmi-select",D.ibmi.map(r=>[r.case,r.case+" · "+r.description]),"I07",i
  riskPanel(clear("ibmi-risk"),r.decision);
 });
 $("contract-hash").textContent=D.contract_digest;$("bundle-hash").textContent=D.bundle_digest;
+const challenges=D.challenges.cases;
+put($("challenge-summary"),node("div",challenges.filter(c=>c.match).length+"/"+challenges.length,"reuse-val"),p("Matched authored defensive expectations; not adversarial certification or independent testing.","sub"));
+const showOutcome=v=>Array.isArray(v)?v.join(" / "):String(v);
+for(const c of challenges){const tr=node("tr");cell(tr,node("strong",c.id),p(c.challenge));cell(tr,node("span",showOutcome(c.expected)),p(showOutcome(c.observed)),badge(c.match?"PASS":"FAIL"));$("challenge-rows").append(tr)}
+const analytic=D.sensitivity.analytic_checks;
+put($("analytic-summary"),node("div",analytic.filter(c=>c.within_5_percent).length+"/"+analytic.length,"reuse-val"),p("Maximum relative difference: "+pct(Math.max(...analytic.map(c=>c.relative_error)))+" · diagnostic tolerance 5%.","sub"));
+for(const c of analytic){const tr=node("tr");cell(tr,node("strong",str(c.state)));cell(tr,node("span",money(c.simulated_mean)));cell(tr,node("span",money(c.analytic_mean)));cell(tr,node("span",pct(c.relative_error)));$("analytic-rows").append(tr)}
+select("sensitivity-select",D.sensitivity.variants.map(v=>[v.id,v.id+" · "+v.changed_assumption]),"S01",id=>{
+ const v=D.sensitivity.variants.find(x=>x.id===id),e=clear("sensitivity-result"),g=node("div",null,"sensitivity-grid");
+ put(g,metric(money(v.current_mean),"Current illustrative mean annual loss"),metric(money(v.post_treatment_mean),"Assumed post-treatment mean"),metric(money(v.net_benefit),"Expected avoided loss less annual treatment cost"),metric(pct(v.current_exceedance),"Current exceedance"),metric(pct(v.post_treatment_exceedance),"Post-treatment exceedance"),metric(pct(v.appetite),"Maximum exceedance probability"));
+ put(e,g,node("div",str(v.recommendation),"decision"),p("All inputs are fictional. Recommendation is a rule-driven prompt for human review, not risk acceptance.","meta"));
+});
+put($("field-readiness"),row(node("strong","External field trial"),badge(D.field.external_product_results)),p(D.field.tasks+" opaque tasks · "+D.field.required_control_outcomes+" outcomes · "+D.field.required_risk_recommendations+" recommendations · "+D.field.maintenance_drills+" maintenance drills."),p("Unexecuted: operator time, independent review and comparative cost remain unmeasured.","meta"));

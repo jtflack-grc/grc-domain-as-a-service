@@ -104,3 +104,7 @@ This model suggests a **reusable measurement unit**: minutes of operator work pe
 The public figures establish that incumbents have real claims of value and that self-hosting is not automatically cheaper. They supply hypotheses and denominators, not our conclusion.
 
 Next use the [field protocol](../benchmark/field-protocol.md) to gather actual cross-platform and reviewer-level observations. The experiment must remain capable of finding that a bought solution is better.
+
+### Published terms clarification
+
+The €7,500 three-year difference above repeats annual undiscounted list fees; it is **not** a matched three-year contract quote. The [vendor order page](https://www.eramba.org/order) also publishes a discounted multi-year hosted option (verify actual plan, dates and self-hosted term before calculating a paired price difference). Do not assume the on-premises discount schedule matches hosted. Record the same term, support rights, tax/currency treatment and renewal assumptions when available; any paid training belongs in upfront cost if actually incurred. Community cloud availability is advertised separately as forthcoming; an available hosted Community deployment has not been verified. The no-cost trial tests a narrower Community workload, not Enterprise parity.

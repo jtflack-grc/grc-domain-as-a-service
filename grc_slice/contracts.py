@@ -4,7 +4,7 @@ Inspired by common-control engineering patterns, including NovaTrust's B1 design
 No external frameworks or licensed text are embedded. This is not compliance advice.
 """
 from copy import deepcopy
-from .core import seal, utc
+from .core import seal, utc, verify_control_receipt
 from .experiment import ROOT, inputs, assess, read, write
 
 TABLES = ("sources", "requirements", "applicability", "objectives", "mappings",
@@ -229,7 +229,8 @@ def evaluate(model, case, receipts):
                             and r["control_version"]==imp["control_version"] and r["control_digest"]==imp["control_digest"]
                             and r["scope"]==req["scope"] and r["case_id"]==case["id"]
                             and r["as_of"]==case["as_of"] and [r["period_start"],r["period_end"]]==period and receipt_ok(r)
-                            and [e["source"] for e in r["evidence"]]==proc["required_sources"]]
+                            and [e["source"] for e in r["evidence"]]==proc["required_sources"]
+                            and verify_control_receipt(case,imp["control_definition"],r)]
                         if len(rs)==1:
                             r=rs[0];linked=r["receipt_id"];status=r["result"];reason=r["reason"]
                 if linked is None:

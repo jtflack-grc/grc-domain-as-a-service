@@ -57,7 +57,7 @@ The optional peer reproduction requires the verified source snapshot and jsonsch
 python -m grc_slice.nova_reference /path/to/pinned/novatrust
 ```
 
-The checked-in [scale timing snapshot](../reports/scale-runtime.json) records one instrumented local run per configuration, not repeatable timing guarantees. At 25,000 subjects, elapsed times were approximately 2.4–3.6 seconds; traced Python peaks were about 24–36 MiB. Times cover evaluation only, not fixture generation, external ingestion, I/O or people; traced allocations exclude SQLite native memory. To repeat locally, run `python -m grc_slice.scale --measure` and rebuild the explorer. This timing report is intentionally not regenerated in deterministic CI.
+The checked-in [scale timing snapshot](../reports/scale-runtime.json) records one instrumented local run per configuration, not repeatable timing guarantees. The recorded elapsed times and traced Python peaks are available in the snapshot; measurements depend on the code revision and runner. Times cover evaluation only, not fixture generation, external ingestion, I/O or people; traced allocations exclude SQLite native memory. To repeat locally, run `python -m grc_slice.scale --measure` and rebuild the explorer. This timing report is intentionally not regenerated in deterministic CI.
 
 ## Authoritative artifacts
 

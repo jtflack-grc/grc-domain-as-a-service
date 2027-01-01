@@ -37,3 +37,8 @@ for(const c of data.ibmi){
 assert.equal(get("nova-cases").children.length,5);
 assert.equal(get("timeline").children.length,4);
 console.log("Explorer DOM contract: 20 assurance cases, 4 population selections, 8 IBM i cases, 5 peer rows, 4 review events.");
+assert.equal(get("challenge-rows").children.length,15);
+assert.equal(get("analytic-rows").children.length,4);
+for(const v of data.sensitivity.variants){get("sensitivity-select").change(v.id);assert.ok(get("sensitivity-result").text.includes(v.recommendation.replaceAll("_"," ")));}
+assert.match(get("field-readiness").text,/NOT RUN/);
+console.log("Explorer assurance: 15 defensive challenges, 4 analytic checks, 5 sensitivity scenarios, field readiness.");

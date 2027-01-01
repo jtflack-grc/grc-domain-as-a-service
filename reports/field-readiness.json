@@ -1,0 +1,14 @@
+{
+  "annual_recurring_cost": null,
+  "dataset_digest": "91d0fe58c13d2fc4c3897a94445faa7902a19eaf14ee818c937a01f673333ee2",
+  "external_product_results": "NOT_RUN",
+  "field_tco": null,
+  "label": "Planned external comparator, not executed. Opaque labels reduce casual priming only.",
+  "maintenance_drills": 5,
+  "operator_minutes": null,
+  "operator_packet_digest": "657ab3dcbdf0841a5c1e94cdf97ea711225aafb835785f1ad7bf98f88e1428fb",
+  "required_control_outcomes": 40,
+  "required_risk_recommendations": 20,
+  "reviewer_packet_digest": "9d8ecab782af7b29524a4270770bb8133ac6d2c7198eb6ff73e1eb593ab36bd1",
+  "tasks": 20
+}
