@@ -14,13 +14,13 @@ A public research and architecture project by John Flack, FAIR-CCRP, exploring t
 
 ## Explore the lab
 
-**[Interactive assurance explorer (source)](docs/explorer/index.html)** · [Extended results and replication](docs/extension-results.md)
+**[Interactive assurance explorer](https://jtflack-grc.github.io/grc-domain-as-a-service/explorer/)** · [Extended results and replication](docs/extension-results.md)
 
-The extension adds versioned obligation contracts, simulated human adjudication with expiry and retest, conservative request consolidation, a 25,000-subject population experiment, and an IBM i effective-authority fixture. A pinned NovaTrust source subset was executed as a narrowly scoped peer reference; broader third-party product trials remain unrun. Clone the repository and open the explorer locally, or configure GitHub Pages to serve `main /docs`.
+The extension adds versioned obligation contracts, simulated human adjudication with expiry and retest, conservative request consolidation, a 25,000-subject population experiment, and an IBM i effective-authority fixture. Third-party product field trials remain unrun. The explorer is available through GitHub Pages and can also be opened locally from `docs/explorer/index.html`.
 
 ## Executable research slice
 
-**Steps 2–3 implemented and tested; step 4 partially executed.** A fixture-only assurance-to-risk workflow connects two versioned controls to source coverage, claim-specific evidence, test receipts, findings, a bounded loss scenario and a human-review treatment recommendation. Twenty synthetic cases, 40 control outcomes, 20 scenario decisions and five accelerated maintenance drills are reproducible. Both Python and a local SQL predicate reference matched the author-defined fixture oracle; no external GRC tenant has been tested. The separate peer reference and population experiments are documented in the extension.
+**Steps 2–3 implemented and tested; step 4 partially executed.** A fixture-only assurance-to-risk workflow connects two versioned controls to source coverage, claim-specific evidence, test receipts, findings, a bounded loss scenario and a human-review treatment recommendation. Twenty synthetic cases, 40 control outcomes, 20 scenario decisions and five accelerated maintenance drills are reproducible. Both Python and a local SQL predicate reference matched the author-defined fixture oracle; no external GRC tenant has been tested. The population experiments and supporting research methods are documented in the extension.
 
 | Artifact | Purpose |
 |---|---|
