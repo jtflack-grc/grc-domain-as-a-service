@@ -12,4 +12,6 @@ Separate from the numbered corpus: these inform potential experiments and capabi
 | MR04 | Existing self-host alternatives | CISO Assistant and Eramba show self-hosted GRC predates this debate. Compare licensing, maturity, deployment, updates, cost and semantic ownership. |
 | MR05 | AI software engineering productivity | METR study and DORA report counter any assumption that giving a domain expert a model eliminates organizational and maintenance costs. |
 
+| MR06 | NovaTrust (Richard Dor) | Independent connected assurance program built from the same GHM corpus. Pinned source subset executed and explicitly scoped; see [extended results](extension-results.md). |
+
 The research agenda remains conditional. No employer data, private tenant, CUI, paid assessment, live cloud deployment or extra event participation is needed for the initial public artifact.

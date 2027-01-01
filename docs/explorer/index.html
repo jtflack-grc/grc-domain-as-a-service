@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Assurance Explorer | GRC Domain as a Service</title>
+<link rel="stylesheet" href="styles.css">
+<script defer src="data.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="masthead">
+  <div class="brand"><a href="https://jtflack-grc.github.io/portfolio/">i on <strong>GRC</strong></a><span class="brand-divider"></span><span>Domain as a Service</span></div>
+  <nav aria-label="Explorer sections"><a href="#trace">Trace</a><a href="#review">Review</a><a href="#comparators">Compare</a><a href="#scale">Scale</a><a href="#ibmi">IBM i</a><a href="#method">Method</a></nav>
+  <a class="repo-link" href="https://github.com/jtflack-grc/grc-domain-as-a-service">Repository ↗</a>
+</header>
+<main id="main">
+<section class="hero">
+  <div class="eyebrow"><span class="signal"></span> RESEARCH LAB · SYNTHETIC EVIDENCE</div>
+  <h1>Assurance, from<br>observation to <em>decision.</em></h1>
+  <p>Thirty assignments, one connected domain. Explore how evidence changes a control conclusion, how that conclusion changes a risk recommendation, and where the evidence cannot support a claim.</p>
+  <div class="hero-foot"><span>December 2026 research corpus</span><span>Offline replay · No production data</span></div>
+</section>
+<div class="metrics" id="metrics" aria-label="Research results"></div>
+<section class="section" id="trace">
+<div class="section-head"><div><div class="eyebrow">01 / Assurance trace</div><h2>Follow the evidence</h2></div><div class="select-wrap"><label for="case-select">Fixture case</label><select id="case-select"></select></div></div>
+<div class="case-banner"><div><div class="eyebrow" id="case-scope"></div><h3 id="case-description"></h3></div><div id="case-period" class="meta"></div></div>
+<div class="trace-grid">
+ <article class="panel"><div class="panel-head"><span class="stage">01</span><h3>Source observations</h3></div><p class="sub">Declared integrity, scope, period, freshness and coverage.</p><div id="observations"></div></article>
+ <article class="panel"><div class="panel-head"><span class="stage">02</span><h3>Control execution</h3></div><p class="sub">Each result is bound to a versioned control and a receipt.</p><div id="controls"></div></article>
+ <article class="panel decision-panel"><div class="panel-head"><span class="stage">03</span><h3>Risk recommendation</h3></div><p class="sub">Illustrative annual loss distribution. Human review required.</p><div id="risk"></div></article>
+</div>
+<div class="panel claim-panel"><div class="section-head"><div><h3>Obligation coverage, not checklist equivalence</h3><p class="sub">Original fictional profiles only. A partial crosswalk or wrong scope cannot become a pass.</p></div><div class="metric-inline" id="claim-count"></div></div><div class="table-wrap"><table><thead><tr><th>Obligation &amp; scope</th><th>Result</th><th>Mapping / receipt</th></tr></thead><tbody id="claims"></tbody></table></div><p class="meta">The contract retains separate source editions, requirements, applicability, objectives, mappings, implementations and procedures.</p></div>
+</section>
+<section class="section" id="review"><div class="section-head"><div><div class="eyebrow">02 / Decision governance</div><h2>Review is not a green light</h2></div></div><div class="split">
+<article class="panel"><h3>Finding lifecycle</h3><p class="sub">A temporary simulated exception cannot erase the original failure.</p><div id="timeline"></div></article>
+<article class="panel"><h3>Collect once, only when justified</h3><p class="sub">Collection planning is scoped to reviewed mapping, owner, period, audience and freshness.</p><div id="reuse"></div></article>
+</div></section>
+<section class="section" id="comparators"><div class="section-head"><div><div class="eyebrow">03 / Comparative experiment</div><h2>What we actually executed</h2></div></div>
+<div class="panel"><div class="table-wrap"><table><thead><tr><th>Approach</th><th>Execution status</th><th>Observation</th></tr></thead><tbody id="comparison"></tbody></table></div><p class="meta">No ranking, comparative TCO, independent ground truth, or production operating-effectiveness conclusion.</p></div>
+<div class="panel reference-panel"><div class="section-head"><div><h3>NovaTrust · pinned source reference</h3><p class="sub">Credit: Richard Dor. Two common enabled-subject cases, two abstention diagnostics, and one deliberately excluded semantic difference.</p></div><a class="small-link" href="https://github.com/richard-dor/novatrust/tree/53e823188f0a1a065bc5873d12ac50678776d9c0">Pinned source ↗</a></div><div class="table-wrap"><table><thead><tr><th>Case</th><th>Expected</th><th>Domain-owned</th><th>NovaTrust</th></tr></thead><tbody id="nova-cases"></tbody></table></div><p id="nova-note" class="meta"></p></div>
+</section>
+<section class="section" id="scale"><div class="section-head"><div><div class="eyebrow">04 / Population experiment</div><h2>Does the logic still hold?</h2></div><div class="select-wrap"><label for="population">Population</label><select id="population"></select></div></div><div class="panel"><div id="scale-summary" class="scale-summary"></div><div class="table-wrap"><table><thead><tr><th>Variant / engine</th><th>AC-001</th><th>CM-001</th><th>Elapsed*</th></tr></thead><tbody id="scale-rows"></tbody></table></div><p class="meta">*One traced local execution per row; times exclude external collection and human review. Python-traced memory is not total process or SQLite memory. No vendor performance comparison.</p></div></section>
+<section class="section" id="ibmi"><div class="section-head"><div><div class="eyebrow">05 / Domain specialization</div><h2>Beyond cloud controls: IBM i</h2></div><div class="select-wrap"><label for="ibmi-select">Authority fixture</label><select id="ibmi-select"></select></div></div><div class="split"><article class="panel"><h3>Effective authority</h3><p class="sub" id="ibmi-description"></p><div id="ibmi-control"></div></article><article class="panel"><h3>Decision consequence</h3><p class="sub">Same decision structure. Separate fictional risk scope and borrowed, uncalibrated assumptions.</p><div id="ibmi-risk"></div></article></div><p class="meta">These are normalized, synthetic authority-path observations. No native IBM i effective-authority resolver, command execution, production or customer data.</p></section>
+<section class="section" id="method"><div class="eyebrow">06 / Reproduce and challenge</div><h2>Evidence, not assertion.</h2><div class="split"><article class="panel"><h3>Replication</h3><p>Run the Python suite, regenerate the contract, review, reuse, scale and IBM i reports, then rebuild this explorer. The generated data is checked in CI.</p><a class="small-link" href="https://github.com/jtflack-grc/grc-domain-as-a-service/blob/main/docs/extension-results.md">Research extension &amp; replication ↗</a></article><article class="panel"><h3>Boundaries</h3><p>All local workloads are authored fixtures. Hashes demonstrate consistency, not provenance or authenticity. Framework proxies are not licensed standard content or audit conclusions. No actual approvals or risk acceptance, no Eramba or managed SaaS tenant measured.</p><a class="small-link" href="https://github.com/jtflack-grc/grc-domain-as-a-service/blob/main/benchmark/field-protocol.md">Field trial protocol ↗</a></article></div><details class="panel"><summary>Replay identifiers</summary><p class="meta">Contract digest</p><code id="contract-hash"></code><p class="meta">Bundle digest</p><code id="bundle-hash"></code></details></section>
+</main>
+<footer><span>John Flack, FAIR-CCRP · Independent research</span><a href="https://jtflack-grc.github.io/portfolio/">Portfolio ↗</a></footer>
+<noscript>This read-only explorer requires JavaScript. The reports are also available in the repository.</noscript>
+</body></html>

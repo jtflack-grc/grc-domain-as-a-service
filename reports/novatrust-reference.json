@@ -1,0 +1,116 @@
+{
+  "all_scored_matched": true,
+  "cases": [
+    {
+      "cohort": "common_enabled_subject",
+      "domain_owned": "PASS",
+      "domain_receipt": "86818668cce81edf1db1f60d5e79d1eefbf0fff55faf84e6029637359470d356",
+      "employee_active": true,
+      "enabled": true,
+      "evidence": "current",
+      "expected": "PASS",
+      "id": "N01",
+      "match_expected": true,
+      "novatrust": "PASS",
+      "novatrust_reason": "received"
+    },
+    {
+      "cohort": "common_enabled_subject",
+      "domain_owned": "FAIL",
+      "domain_receipt": "ae665c8d53a91a23926ab2c5fbcdce246021b55e9202264a78637b0f8416e77e",
+      "employee_active": false,
+      "enabled": true,
+      "evidence": "current",
+      "expected": "FAIL",
+      "id": "N02",
+      "match_expected": true,
+      "novatrust": "FAIL",
+      "novatrust_reason": "received"
+    },
+    {
+      "cohort": "abstention_diagnostic",
+      "domain_owned": "UNKNOWN",
+      "domain_receipt": "d0a71fc455a9dda507a60c3c7daa009d5aedbac26a1a3b2e48aedc99d8bbd941",
+      "employee_active": false,
+      "enabled": null,
+      "evidence": "missing",
+      "expected": "UNKNOWN",
+      "id": "N03",
+      "match_expected": true,
+      "novatrust": "UNKNOWN",
+      "novatrust_reason": "missing"
+    },
+    {
+      "cohort": "abstention_diagnostic",
+      "domain_owned": "UNKNOWN",
+      "domain_receipt": "b96022c76d64250fed42655143dee69c3cac17956f609c02111c144e9a68861a",
+      "employee_active": true,
+      "enabled": true,
+      "evidence": "stale_both",
+      "expected": "UNKNOWN",
+      "id": "N04",
+      "match_expected": true,
+      "novatrust": "UNKNOWN",
+      "novatrust_reason": "stale"
+    },
+    {
+      "cohort": "non_equivalent_control_population",
+      "domain_owned": "UNKNOWN",
+      "domain_receipt": "af04d6cec2f1b103381e1c900617c25d20afc04f4a637a5995f2b059da1d532f",
+      "employee_active": false,
+      "enabled": false,
+      "evidence": "current",
+      "expected": null,
+      "id": "N05",
+      "match_expected": null,
+      "novatrust": "PASS",
+      "novatrust_reason": "received"
+    }
+  ],
+  "common_enabled_subjects": 2,
+  "diagnostics": 2,
+  "human_effort": null,
+  "label": "EXECUTED PINNED SOURCE SUBSET; no full-platform equivalence, efficiency or TCO claim",
+  "non_equivalent": 1,
+  "novatrust_baseline": {
+    "FAIL": 3,
+    "PASS": 6,
+    "UNKNOWN": 1
+  },
+  "novatrust_retest": {
+    "FAIL": 2,
+    "PASS": 7,
+    "UNKNOWN": 1
+  },
+  "platform_comparison": "NOT_RUN",
+  "source_manifest": {
+    "commit": "53e823188f0a1a065bc5873d12ac50678776d9c0",
+    "files": {
+      "LICENSE": {
+        "git_blob": "f7a518147aafb0f31e36e33fe4832b195469496e",
+        "sha256": "66f5463047574085583c63ffe5742615b98cb4c8bf7d6636427052eff845af61"
+      },
+      "src/novatrust/__init__.py": {
+        "git_blob": "8860034f035e03303169e9ced4e01f311a0f7bd1",
+        "sha256": "7bcb4272d615b30da4677a371f06821b4987743f17a52216675b8cfb71fa8ab1"
+      },
+      "src/novatrust/contracts.py": {
+        "git_blob": "a25c73ae95d6cfd183fc0d3ac72a89053ba0d047",
+        "sha256": "117b00dbd7f115bb3ad32a389020eced1461435a4ea06a4e3638b764d54b63fb"
+      },
+      "src/novatrust/core.py": {
+        "git_blob": "f2b89db6725040159296e13a68f5dbf44771e078",
+        "sha256": "ff2cd62fd97670513691318076c0ea6c373990c6b13e643b3ff4e4c5569345ad"
+      },
+      "src/novatrust/data/catalog.json": {
+        "git_blob": "e4275c2d67daa7c93e5038e0cc21c54e3d0384a2",
+        "sha256": "42d0b401c0bb44d98d89ee488cb9d45058077da038f78f457dc6275882929e68"
+      },
+      "src/novatrust/data/orion.json": {
+        "git_blob": "9494dcb2db1075c27bdbbb0775bb9fd57b6fbb9d",
+        "sha256": "6f43e11bbb64faad91ed679939b2aa37c3485827ba018bd6688e35259029042c"
+      }
+    },
+    "repo": "richard-dor/novatrust"
+  }
+}

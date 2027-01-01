@@ -1,0 +1,316 @@
+{
+  "avoided_duplicate_asks": 3,
+  "changed_audience_collections": 8,
+  "changed_contract_collections": 10,
+  "contract_digest": "fce7736a3f8df5c23e3f34ed0c715f7b91e11fcb6a088536e3d468dc03db470a",
+  "groups": [
+    {
+      "collection_id": "a7d44d341f9d7b806c4b089c6503271a20aa5dfdccadde28ef44157d3374e956",
+      "context": {
+        "artifact": "privileged owner receipt",
+        "audience": "audit-team",
+        "contract_digest": "fce7736a3f8df5c23e3f34ed0c715f7b91e11fcb6a088536e3d468dc03db470a",
+        "control_ref": "AC-001@1",
+        "freshness_hours": 48,
+        "owner": "Identity",
+        "period": [
+          "2026-12-01",
+          "2026-12-31"
+        ],
+        "scope": "ledger-production"
+      },
+      "requests": [
+        "Q01",
+        "Q02",
+        "Q03"
+      ],
+      "reviewed": true
+    },
+    {
+      "collection_id": "9fc7657c2a0e0a970c626fba0f7faf7f5657308e08e50be09608221e59fd3061",
+      "context": {
+        "artifact": "change approval receipt",
+        "audience": "audit-team",
+        "contract_digest": "fce7736a3f8df5c23e3f34ed0c715f7b91e11fcb6a088536e3d468dc03db470a",
+        "control_ref": "CM-001@1",
+        "freshness_hours": 48,
+        "owner": "Change",
+        "period": [
+          "2026-12-01",
+          "2026-12-31"
+        ],
+        "scope": "ledger-production"
+      },
+      "requests": [
+        "Q04",
+        "Q05"
+      ],
+      "reviewed": true
+    },
+    {
+      "collection_id": "9fc5d996204a2203b2a58178dd5309f4705a4058cb456e92fe5bfdb3cc0de65d",
+      "context": {
+        "artifact": "change approval receipt",
+        "audience": "restricted-assessor",
+        "contract_digest": "fce7736a3f8df5c23e3f34ed0c715f7b91e11fcb6a088536e3d468dc03db470a",
+        "control_ref": "CM-001@1",
+        "freshness_hours": 48,
+        "owner": "Change",
+        "period": [
+          "2026-12-01",
+          "2026-12-31"
+        ],
+        "scope": "ledger-production"
+      },
+      "requests": [
+        "Q06"
+      ],
+      "reviewed": true
+    },
+    {
+      "collection_id": "eb99db761047f6220b383842237a7f2d0940b4b385cfad8f540497ff86f017c5",
+      "context": {
+        "artifact": "privileged owner receipt",
+        "audience": "audit-team",
+        "contract_digest": "fce7736a3f8df5c23e3f34ed0c715f7b91e11fcb6a088536e3d468dc03db470a",
+        "control_ref": "AC-001@1",
+        "freshness_hours": 48,
+        "owner": "Identity",
+        "period": [
+          "2026-11-01",
+          "2026-11-30"
+        ],
+        "scope": "ledger-production"
+      },
+      "requests": [
+        "Q07"
+      ],
+      "reviewed": true
+    },
+    {
+      "collection_id": "7cd30fb6162ee47cf3c870c59cba55c996403ba5b97e55c13aa02e1809c09da7",
+      "context": {
+        "artifact": "privileged owner receipt",
+        "audience": "audit-team",
+        "contract_digest": "fce7736a3f8df5c23e3f34ed0c715f7b91e11fcb6a088536e3d468dc03db470a",
+        "control_ref": "AC-001@1",
+        "freshness_hours": 48,
+        "owner": "Identity",
+        "period": [
+          "2026-12-01",
+          "2026-12-31"
+        ],
+        "scope": "ai-triage-production"
+      },
+      "requests": [
+        "Q08"
+      ],
+      "reviewed": true
+    },
+    {
+      "collection_id": "4b2089f4ddf262299eafad147a1c660b819ea22f4f3a7e021b6ee8ddb88d63bb",
+      "context": {
+        "artifact": "privileged owner receipt",
+        "audience": "audit-team",
+        "contract_digest": "fce7736a3f8df5c23e3f34ed0c715f7b91e11fcb6a088536e3d468dc03db470a",
+        "control_ref": "AC-001@1",
+        "freshness_hours": 48,
+        "owner": "Identity",
+        "period": [
+          "2026-12-01",
+          "2026-12-31"
+        ],
+        "scope": "ledger-production"
+      },
+      "requests": [
+        "Q09"
+      ],
+      "reviewed": false
+    },
+    {
+      "collection_id": "8ac4da8850ac22555a7cf479f9875a2f9bdae9522d3f924de48dc82320d8f101",
+      "context": {
+        "artifact": "privileged owner receipt",
+        "audience": "audit-team",
+        "contract_digest": "fce7736a3f8df5c23e3f34ed0c715f7b91e11fcb6a088536e3d468dc03db470a",
+        "control_ref": "AC-001@1",
+        "freshness_hours": 24,
+        "owner": "Identity",
+        "period": [
+          "2026-12-01",
+          "2026-12-31"
+        ],
+        "scope": "ledger-production"
+      },
+      "requests": [
+        "Q10"
+      ],
+      "reviewed": true
+    }
+  ],
+  "label": "SYNTHETIC collection planning; no evidence acceptance or labor savings measured",
+  "planned_collections": 7,
+  "requests": [
+    {
+      "artifact": "privileged owner receipt",
+      "audience": "audit-team",
+      "control_ref": "AC-001@1",
+      "freshness_hours": 48,
+      "id": "Q01",
+      "mapping_review": "reviewed",
+      "owner": "Identity",
+      "period": [
+        "2026-12-01",
+        "2026-12-31"
+      ],
+      "profile": "PROFILE-A",
+      "reviewed_context": "a7d44d341f9d7b806c4b089c6503271a20aa5dfdccadde28ef44157d3374e956",
+      "scope": "ledger-production"
+    },
+    {
+      "artifact": "privileged owner receipt",
+      "audience": "audit-team",
+      "control_ref": "AC-001@1",
+      "freshness_hours": 48,
+      "id": "Q02",
+      "mapping_review": "reviewed",
+      "owner": "Identity",
+      "period": [
+        "2026-12-01",
+        "2026-12-31"
+      ],
+      "profile": "PROFILE-B",
+      "reviewed_context": "a7d44d341f9d7b806c4b089c6503271a20aa5dfdccadde28ef44157d3374e956",
+      "scope": "ledger-production"
+    },
+    {
+      "artifact": "privileged owner receipt",
+      "audience": "audit-team",
+      "control_ref": "AC-001@1",
+      "freshness_hours": 48,
+      "id": "Q03",
+      "mapping_review": "reviewed",
+      "owner": "Identity",
+      "period": [
+        "2026-12-01",
+        "2026-12-31"
+      ],
+      "profile": "PROFILE-C",
+      "reviewed_context": "a7d44d341f9d7b806c4b089c6503271a20aa5dfdccadde28ef44157d3374e956",
+      "scope": "ledger-production"
+    },
+    {
+      "artifact": "change approval receipt",
+      "audience": "audit-team",
+      "control_ref": "CM-001@1",
+      "freshness_hours": 48,
+      "id": "Q04",
+      "mapping_review": "reviewed",
+      "owner": "Change",
+      "period": [
+        "2026-12-01",
+        "2026-12-31"
+      ],
+      "profile": "PROFILE-A",
+      "reviewed_context": "9fc7657c2a0e0a970c626fba0f7faf7f5657308e08e50be09608221e59fd3061",
+      "scope": "ledger-production"
+    },
+    {
+      "artifact": "change approval receipt",
+      "audience": "audit-team",
+      "control_ref": "CM-001@1",
+      "freshness_hours": 48,
+      "id": "Q05",
+      "mapping_review": "reviewed",
+      "owner": "Change",
+      "period": [
+        "2026-12-01",
+        "2026-12-31"
+      ],
+      "profile": "PROFILE-B",
+      "reviewed_context": "9fc7657c2a0e0a970c626fba0f7faf7f5657308e08e50be09608221e59fd3061",
+      "scope": "ledger-production"
+    },
+    {
+      "artifact": "change approval receipt",
+      "audience": "restricted-assessor",
+      "control_ref": "CM-001@1",
+      "freshness_hours": 48,
+      "id": "Q06",
+      "mapping_review": "reviewed",
+      "owner": "Change",
+      "period": [
+        "2026-12-01",
+        "2026-12-31"
+      ],
+      "profile": "PROFILE-C",
+      "reviewed_context": "9fc5d996204a2203b2a58178dd5309f4705a4058cb456e92fe5bfdb3cc0de65d",
+      "scope": "ledger-production"
+    },
+    {
+      "artifact": "privileged owner receipt",
+      "audience": "audit-team",
+      "control_ref": "AC-001@1",
+      "freshness_hours": 48,
+      "id": "Q07",
+      "mapping_review": "reviewed",
+      "owner": "Identity",
+      "period": [
+        "2026-11-01",
+        "2026-11-30"
+      ],
+      "profile": "PROFILE-C",
+      "reviewed_context": "eb99db761047f6220b383842237a7f2d0940b4b385cfad8f540497ff86f017c5",
+      "scope": "ledger-production"
+    },
+    {
+      "artifact": "privileged owner receipt",
+      "audience": "audit-team",
+      "control_ref": "AC-001@1",
+      "freshness_hours": 48,
+      "id": "Q08",
+      "mapping_review": "reviewed",
+      "owner": "Identity",
+      "period": [
+        "2026-12-01",
+        "2026-12-31"
+      ],
+      "profile": "PROFILE-A",
+      "reviewed_context": "7cd30fb6162ee47cf3c870c59cba55c996403ba5b97e55c13aa02e1809c09da7",
+      "scope": "ai-triage-production"
+    },
+    {
+      "artifact": "privileged owner receipt",
+      "audience": "audit-team",
+      "control_ref": "AC-001@1",
+      "freshness_hours": 48,
+      "id": "Q09",
+      "mapping_review": "candidate",
+      "owner": "Identity",
+      "period": [
+        "2026-12-01",
+        "2026-12-31"
+      ],
+      "profile": "PROFILE-B",
+      "reviewed_context": null,
+      "scope": "ledger-production"
+    },
+    {
+      "artifact": "privileged owner receipt",
+      "audience": "audit-team",
+      "control_ref": "AC-001@1",
+      "freshness_hours": 24,
+      "id": "Q10",
+      "mapping_review": "reviewed",
+      "owner": "Identity",
+      "period": [
+        "2026-12-01",
+        "2026-12-31"
+      ],
+      "profile": "PROFILE-C",
+      "reviewed_context": "8ac4da8850ac22555a7cf479f9875a2f9bdae9522d3f924de48dc82320d8f101",
+      "scope": "ledger-production"
+    }
+  ],
+  "source_requests": 10
+}

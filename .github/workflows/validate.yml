@@ -1,0 +1,31 @@
+name: Validate research artifacts
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.12'
+      - name: Replay and test
+        run: |
+          python -m unittest discover -s tests -v
+          python scripts/analyze.py --check
+          python -m grc_slice benchmark
+          python -m grc_slice.contracts
+          python -m grc_slice.review
+          python -m grc_slice.reuse
+          python -m grc_slice.scale
+          python -m grc_slice.ibmi
+          python scripts/build_explorer.py --check
+          node tests/explorer_smoke.js
+          git diff --exit-code -- fixtures/assurance_contracts.json reports/matched-benchmark.json reports/contract-evaluation.json reports/human-review.json reports/request-reuse.json reports/scale-results.json reports/ibmi-assurance.json

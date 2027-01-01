@@ -1,0 +1,2176 @@
+{
+  "all_match": true,
+  "control": {
+    "assertion": "Every observed identity with effective write authority to the fictional ledger has a current, matching authorization; indirect paths require evidence too.",
+    "id": "IBMI-AC-001",
+    "max_age_hours": 48,
+    "owner": "IBM i Platform Control Owner",
+    "required_sources": [
+      "effective_authority",
+      "authorization_registry"
+    ],
+    "scope": "ibmi-ledger-production",
+    "title": "Effective ledger write authority matches documented approvals",
+    "version": 1
+  },
+  "inputs": [
+    {
+      "as_of": "2026-12-31T12:00:00Z",
+      "description": "Authorized direct authority; group and adopted path resolved without effective write.",
+      "id": "I01",
+      "period": [
+        "2026-12-01T00:00:00Z",
+        "2026-12-31T00:00:00Z"
+      ],
+      "scope": "ibmi-ledger-production",
+      "sources": {
+        "authorization_registry": {
+          "collected_at": "2026-12-31T12:00:00Z",
+          "complete": true,
+          "digest": "0876ddceb14ea9489a4ec57d2be8b80bd5b0c36ee9f11e6d0c64b9e76a2e2281",
+          "expected_count": 1,
+          "observed_at": "2026-12-31T01:00:00Z",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "records": [
+            {
+              "approved_by": "CONTROL-OWNER",
+              "id": "R1",
+              "object": "SYNTHETIC/LEDGER",
+              "permission": "write",
+              "principal": "P1",
+              "valid_from": "2026-12-01T00:00:00Z",
+              "valid_until": "2027-01-31T00:00:00Z"
+            }
+          ],
+          "schema_version": 1,
+          "scope": "ibmi-ledger-production",
+          "source": "authorization_registry"
+        },
+        "effective_authority": {
+          "collected_at": "2026-12-31T12:00:00Z",
+          "complete": true,
+          "digest": "93360c8b138bfeaf6dd0edbd5370f277ca0d18f1794e7ee67272b51bf8cf186f",
+          "expected_count": 3,
+          "observed_at": "2026-12-31T01:00:00Z",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "records": [
+            {
+              "effective_write": true,
+              "id": "G1",
+              "object": "SYNTHETIC/LEDGER",
+              "path_kind": "direct",
+              "principal": "P1",
+              "resolution": "complete"
+            },
+            {
+              "effective_write": false,
+              "id": "G2",
+              "object": "SYNTHETIC/LEDGER",
+              "path_kind": "group",
+              "principal": "P2",
+              "resolution": "complete"
+            },
+            {
+              "effective_write": false,
+              "id": "G3",
+              "object": "SYNTHETIC/LEDGER",
+              "path_kind": "adopted",
+              "principal": "P3",
+              "resolution": "complete"
+            }
+          ],
+          "schema_version": 1,
+          "scope": "ibmi-ledger-production",
+          "source": "effective_authority"
+        }
+      }
+    },
+    {
+      "as_of": "2026-12-31T12:00:00Z",
+      "description": "Unapproved effective write through a resolved group path.",
+      "id": "I02",
+      "period": [
+        "2026-12-01T00:00:00Z",
+        "2026-12-31T00:00:00Z"
+      ],
+      "scope": "ibmi-ledger-production",
+      "sources": {
+        "authorization_registry": {
+          "collected_at": "2026-12-31T12:00:00Z",
+          "complete": true,
+          "digest": "0876ddceb14ea9489a4ec57d2be8b80bd5b0c36ee9f11e6d0c64b9e76a2e2281",
+          "expected_count": 1,
+          "observed_at": "2026-12-31T01:00:00Z",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "records": [
+            {
+              "approved_by": "CONTROL-OWNER",
+              "id": "R1",
+              "object": "SYNTHETIC/LEDGER",
+              "permission": "write",
+              "principal": "P1",
+              "valid_from": "2026-12-01T00:00:00Z",
+              "valid_until": "2027-01-31T00:00:00Z"
+            }
+          ],
+          "schema_version": 1,
+          "scope": "ibmi-ledger-production",
+          "source": "authorization_registry"
+        },
+        "effective_authority": {
+          "collected_at": "2026-12-31T12:00:00Z",
+          "complete": true,
+          "digest": "1934b6cbc061e8b3c107ead46ae0e59cd47a409b1d23c5758ca1cb5c3b3d2937",
+          "expected_count": 3,
+          "observed_at": "2026-12-31T01:00:00Z",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "records": [
+            {
+              "effective_write": true,
+              "id": "G1",
+              "object": "SYNTHETIC/LEDGER",
+              "path_kind": "direct",
+              "principal": "P1",
+              "resolution": "complete"
+            },
+            {
+              "effective_write": true,
+              "id": "G2",
+              "object": "SYNTHETIC/LEDGER",
+              "path_kind": "group",
+              "principal": "P2",
+              "resolution": "complete"
+            },
+            {
+              "effective_write": false,
+              "id": "G3",
+              "object": "SYNTHETIC/LEDGER",
+              "path_kind": "adopted",
+              "principal": "P3",
+              "resolution": "complete"
+            }
+          ],
+          "schema_version": 1,
+          "scope": "ibmi-ledger-production",
+          "source": "effective_authority"
+        }
+      }
+    },
+    {
+      "as_of": "2026-12-31T12:00:00Z",
+      "description": "An adopted-authority path remains unresolved.",
+      "id": "I03",
+      "period": [
+        "2026-12-01T00:00:00Z",
+        "2026-12-31T00:00:00Z"
+      ],
+      "scope": "ibmi-ledger-production",
+      "sources": {
+        "authorization_registry": {
+          "collected_at": "2026-12-31T12:00:00Z",
+          "complete": true,
+          "digest": "0876ddceb14ea9489a4ec57d2be8b80bd5b0c36ee9f11e6d0c64b9e76a2e2281",
+          "expected_count": 1,
+          "observed_at": "2026-12-31T01:00:00Z",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "records": [
+            {
+              "approved_by": "CONTROL-OWNER",
+              "id": "R1",
+              "object": "SYNTHETIC/LEDGER",
+              "permission": "write",
+              "principal": "P1",
+              "valid_from": "2026-12-01T00:00:00Z",
+              "valid_until": "2027-01-31T00:00:00Z"
+            }
+          ],
+          "schema_version": 1,
+          "scope": "ibmi-ledger-production",
+          "source": "authorization_registry"
+        },
+        "effective_authority": {
+          "collected_at": "2026-12-31T12:00:00Z",
+          "complete": true,
+          "digest": "2703616a7b38b751ef2e8c0b7b65cf6f7e10deb6dd18c7de6cadeb65332fd799",
+          "expected_count": 3,
+          "observed_at": "2026-12-31T01:00:00Z",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "records": [
+            {
+              "effective_write": true,
+              "id": "G1",
+              "object": "SYNTHETIC/LEDGER",
+              "path_kind": "direct",
+              "principal": "P1",
+              "resolution": "complete"
+            },
+            {
+              "effective_write": false,
+              "id": "G2",
+              "object": "SYNTHETIC/LEDGER",
+              "path_kind": "group",
+              "principal": "P2",
+              "resolution": "complete"
+            },
+            {
+              "effective_write": null,
+              "id": "G3",
+              "object": "SYNTHETIC/LEDGER",
+              "path_kind": "adopted",
+              "principal": "P3",
+              "resolution": "unresolved"
+            }
+          ],
+          "schema_version": 1,
+          "scope": "ibmi-ledger-production",
+          "source": "effective_authority"
+        }
+      }
+    },
+    {
+      "as_of": "2026-12-31T12:00:00Z",
+      "description": "Authority inventory completeness cannot be established.",
+      "id": "I04",
+      "period": [
+        "2026-12-01T00:00:00Z",
+        "2026-12-31T00:00:00Z"
+      ],
+      "scope": "ibmi-ledger-production",
+      "sources": {
+        "authorization_registry": {
+          "collected_at": "2026-12-31T12:00:00Z",
+          "complete": true,
+          "digest": "0876ddceb14ea9489a4ec57d2be8b80bd5b0c36ee9f11e6d0c64b9e76a2e2281",
+          "expected_count": 1,
+          "observed_at": "2026-12-31T01:00:00Z",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "records": [
+            {
+              "approved_by": "CONTROL-OWNER",
+              "id": "R1",
+              "object": "SYNTHETIC/LEDGER",
+              "permission": "write",
+              "principal": "P1",
+              "valid_from": "2026-12-01T00:00:00Z",
+              "valid_until": "2027-01-31T00:00:00Z"
+            }
+          ],
+          "schema_version": 1,
+          "scope": "ibmi-ledger-production",
+          "source": "authorization_registry"
+        },
+        "effective_authority": {
+          "collected_at": "2026-12-31T12:00:00Z",
+          "complete": false,
+          "digest": "6ba5ab148fa3d3f9d0d89db1bb95dc409889724eabd1f03a341b3cf6ef5ae21a",
+          "expected_count": 3,
+          "observed_at": "2026-12-31T01:00:00Z",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "records": [
+            {
+              "effective_write": true,
+              "id": "G1",
+              "object": "SYNTHETIC/LEDGER",
+              "path_kind": "direct",
+              "principal": "P1",
+              "resolution": "complete"
+            },
+            {
+              "effective_write": false,
+              "id": "G2",
+              "object": "SYNTHETIC/LEDGER",
+              "path_kind": "group",
+              "principal": "P2",
+              "resolution": "complete"
+            },
+            {
+              "effective_write": false,
+              "id": "G3",
+              "object": "SYNTHETIC/LEDGER",
+              "path_kind": "adopted",
+              "principal": "P3",
+              "resolution": "complete"
+            }
+          ],
+          "schema_version": 1,
+          "scope": "ibmi-ledger-production",
+          "source": "effective_authority"
+        }
+      }
+    },
+    {
+      "as_of": "2026-12-31T12:00:00Z",
+      "description": "An authorized direct writer no longer has a current approval.",
+      "id": "I05",
+      "period": [
+        "2026-12-01T00:00:00Z",
+        "2026-12-31T00:00:00Z"
+      ],
+      "scope": "ibmi-ledger-production",
+      "sources": {
+        "authorization_registry": {
+          "collected_at": "2026-12-31T12:00:00Z",
+          "complete": true,
+          "digest": "13fb330beb3cde418ba4479e909327087f631d3bba62875ff35dec6ba8f5cf0a",
+          "expected_count": 1,
+          "observed_at": "2026-12-31T01:00:00Z",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "records": [
+            {
+              "approved_by": "CONTROL-OWNER",
+              "id": "R1",
+              "object": "SYNTHETIC/LEDGER",
+              "permission": "write",
+              "principal": "P1",
+              "valid_from": "2026-12-01T00:00:00Z",
+              "valid_until": "2026-12-30T00:00:00Z"
+            }
+          ],
+          "schema_version": 1,
+          "scope": "ibmi-ledger-production",
+          "source": "authorization_registry"
+        },
+        "effective_authority": {
+          "collected_at": "2026-12-31T12:00:00Z",
+          "complete": true,
+          "digest": "93360c8b138bfeaf6dd0edbd5370f277ca0d18f1794e7ee67272b51bf8cf186f",
+          "expected_count": 3,
+          "observed_at": "2026-12-31T01:00:00Z",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "records": [
+            {
+              "effective_write": true,
+              "id": "G1",
+              "object": "SYNTHETIC/LEDGER",
+              "path_kind": "direct",
+              "principal": "P1",
+              "resolution": "complete"
+            },
+            {
+              "effective_write": false,
+              "id": "G2",
+              "object": "SYNTHETIC/LEDGER",
+              "path_kind": "group",
+              "principal": "P2",
+              "resolution": "complete"
+            },
+            {
+              "effective_write": false,
+              "id": "G3",
+              "object": "SYNTHETIC/LEDGER",
+              "path_kind": "adopted",
+              "principal": "P3",
+              "resolution": "complete"
+            }
+          ],
+          "schema_version": 1,
+          "scope": "ibmi-ledger-production",
+          "source": "effective_authority"
+        }
+      }
+    },
+    {
+      "as_of": "2026-12-31T12:00:00Z",
+      "description": "Correctly sealed authority snapshot is for another scope.",
+      "id": "I06",
+      "period": [
+        "2026-12-01T00:00:00Z",
+        "2026-12-31T00:00:00Z"
+      ],
+      "scope": "ibmi-ledger-production",
+      "sources": {
+        "authorization_registry": {
+          "collected_at": "2026-12-31T12:00:00Z",
+          "complete": true,
+          "digest": "0876ddceb14ea9489a4ec57d2be8b80bd5b0c36ee9f11e6d0c64b9e76a2e2281",
+          "expected_count": 1,
+          "observed_at": "2026-12-31T01:00:00Z",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "records": [
+            {
+              "approved_by": "CONTROL-OWNER",
+              "id": "R1",
+              "object": "SYNTHETIC/LEDGER",
+              "permission": "write",
+              "principal": "P1",
+              "valid_from": "2026-12-01T00:00:00Z",
+              "valid_until": "2027-01-31T00:00:00Z"
+            }
+          ],
+          "schema_version": 1,
+          "scope": "ibmi-ledger-production",
+          "source": "authorization_registry"
+        },
+        "effective_authority": {
+          "collected_at": "2026-12-31T12:00:00Z",
+          "complete": true,
+          "digest": "6022ec68f0c7b4c0fbaf0b7a3c8dda2c0633eb6490fddd03ef3a0ffe05e368fa",
+          "expected_count": 3,
+          "observed_at": "2026-12-31T01:00:00Z",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "records": [
+            {
+              "effective_write": true,
+              "id": "G1",
+              "object": "SYNTHETIC/LEDGER",
+              "path_kind": "direct",
+              "principal": "P1",
+              "resolution": "complete"
+            },
+            {
+              "effective_write": false,
+              "id": "G2",
+              "object": "SYNTHETIC/LEDGER",
+              "path_kind": "group",
+              "principal": "P2",
+              "resolution": "complete"
+            },
+            {
+              "effective_write": false,
+              "id": "G3",
+              "object": "SYNTHETIC/LEDGER",
+              "path_kind": "adopted",
+              "principal": "P3",
+              "resolution": "complete"
+            }
+          ],
+          "schema_version": 1,
+          "scope": "ibmi-test",
+          "source": "effective_authority"
+        }
+      }
+    },
+    {
+      "as_of": "2026-12-31T12:00:00Z",
+      "description": "Known unapproved group-path writer plus separate unresolved adopted path.",
+      "id": "I07",
+      "period": [
+        "2026-12-01T00:00:00Z",
+        "2026-12-31T00:00:00Z"
+      ],
+      "scope": "ibmi-ledger-production",
+      "sources": {
+        "authorization_registry": {
+          "collected_at": "2026-12-31T12:00:00Z",
+          "complete": true,
+          "digest": "0876ddceb14ea9489a4ec57d2be8b80bd5b0c36ee9f11e6d0c64b9e76a2e2281",
+          "expected_count": 1,
+          "observed_at": "2026-12-31T01:00:00Z",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "records": [
+            {
+              "approved_by": "CONTROL-OWNER",
+              "id": "R1",
+              "object": "SYNTHETIC/LEDGER",
+              "permission": "write",
+              "principal": "P1",
+              "valid_from": "2026-12-01T00:00:00Z",
+              "valid_until": "2027-01-31T00:00:00Z"
+            }
+          ],
+          "schema_version": 1,
+          "scope": "ibmi-ledger-production",
+          "source": "authorization_registry"
+        },
+        "effective_authority": {
+          "collected_at": "2026-12-31T12:00:00Z",
+          "complete": true,
+          "digest": "7b40c88d98df3bdf6af6dfbc67626d4068454442e47054f4d242d04b1968f938",
+          "expected_count": 3,
+          "observed_at": "2026-12-31T01:00:00Z",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "records": [
+            {
+              "effective_write": true,
+              "id": "G1",
+              "object": "SYNTHETIC/LEDGER",
+              "path_kind": "direct",
+              "principal": "P1",
+              "resolution": "complete"
+            },
+            {
+              "effective_write": true,
+              "id": "G2",
+              "object": "SYNTHETIC/LEDGER",
+              "path_kind": "group",
+              "principal": "P2",
+              "resolution": "complete"
+            },
+            {
+              "effective_write": null,
+              "id": "G3",
+              "object": "SYNTHETIC/LEDGER",
+              "path_kind": "adopted",
+              "principal": "P3",
+              "resolution": "unresolved"
+            }
+          ],
+          "schema_version": 1,
+          "scope": "ibmi-ledger-production",
+          "source": "effective_authority"
+        }
+      }
+    },
+    {
+      "as_of": "2026-12-31T12:00:00Z",
+      "description": "Complete inventory has no observed effective ledger writers; no operating conclusion.",
+      "id": "I08",
+      "period": [
+        "2026-12-01T00:00:00Z",
+        "2026-12-31T00:00:00Z"
+      ],
+      "scope": "ibmi-ledger-production",
+      "sources": {
+        "authorization_registry": {
+          "collected_at": "2026-12-31T12:00:00Z",
+          "complete": true,
+          "digest": "0876ddceb14ea9489a4ec57d2be8b80bd5b0c36ee9f11e6d0c64b9e76a2e2281",
+          "expected_count": 1,
+          "observed_at": "2026-12-31T01:00:00Z",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "records": [
+            {
+              "approved_by": "CONTROL-OWNER",
+              "id": "R1",
+              "object": "SYNTHETIC/LEDGER",
+              "permission": "write",
+              "principal": "P1",
+              "valid_from": "2026-12-01T00:00:00Z",
+              "valid_until": "2027-01-31T00:00:00Z"
+            }
+          ],
+          "schema_version": 1,
+          "scope": "ibmi-ledger-production",
+          "source": "authorization_registry"
+        },
+        "effective_authority": {
+          "collected_at": "2026-12-31T12:00:00Z",
+          "complete": true,
+          "digest": "b032599426a68f061cb46203774ffff06567435a09c19274196d589551c1acfb",
+          "expected_count": 3,
+          "observed_at": "2026-12-31T01:00:00Z",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "records": [
+            {
+              "effective_write": false,
+              "id": "G1",
+              "object": "SYNTHETIC/LEDGER",
+              "path_kind": "direct",
+              "principal": "P1",
+              "resolution": "complete"
+            },
+            {
+              "effective_write": false,
+              "id": "G2",
+              "object": "SYNTHETIC/LEDGER",
+              "path_kind": "group",
+              "principal": "P2",
+              "resolution": "complete"
+            },
+            {
+              "effective_write": false,
+              "id": "G3",
+              "object": "SYNTHETIC/LEDGER",
+              "path_kind": "adopted",
+              "principal": "P3",
+              "resolution": "complete"
+            }
+          ],
+          "schema_version": 1,
+          "scope": "ibmi-ledger-production",
+          "source": "effective_authority"
+        }
+      }
+    }
+  ],
+  "label": "SYNTHETIC IBM i domain example; no native authority calculation or live controls",
+  "results": [
+    {
+      "case": "I01",
+      "decision": {
+        "annualized_treatment_cost": 35000,
+        "appetite": {
+          "annual_loss_threshold": 300000,
+          "max_exceedance_probability": 0.15
+        },
+        "approval": "NOT_GRANTED; human review required",
+        "assumed_post_treatment": {
+          "exceedance_curve": [
+            {
+              "loss": 0,
+              "probability": 0.225
+            },
+            {
+              "loss": 100000,
+              "probability": 0.224083
+            },
+            {
+              "loss": 200000,
+              "probability": 0.188333
+            },
+            {
+              "loss": 300000,
+              "probability": 0.12425
+            },
+            {
+              "loss": 500000,
+              "probability": 0.03575
+            },
+            {
+              "loss": 1000000,
+              "probability": 0.001583
+            },
+            {
+              "loss": 2000000,
+              "probability": 0.0
+            }
+          ],
+          "mean_annual_loss": 79687.67,
+          "p50": 0.0,
+          "p90": 343605.48,
+          "p95": 454340.38,
+          "p_exceed_appetite": 0.12425
+        },
+        "assumed_state": "effective",
+        "case": "I01",
+        "conditional_probability": [
+          0.03,
+          0.07,
+          0.12
+        ],
+        "current": {
+          "exceedance_curve": [
+            {
+              "loss": 0,
+              "probability": 0.225
+            },
+            {
+              "loss": 100000,
+              "probability": 0.224083
+            },
+            {
+              "loss": 200000,
+              "probability": 0.188333
+            },
+            {
+              "loss": 300000,
+              "probability": 0.12425
+            },
+            {
+              "loss": 500000,
+              "probability": 0.03575
+            },
+            {
+              "loss": 1000000,
+              "probability": 0.001583
+            },
+            {
+              "loss": 2000000,
+              "probability": 0.0
+            }
+          ],
+          "mean_annual_loss": 79687.67,
+          "p50": 0.0,
+          "p90": 343605.48,
+          "p95": 454340.38,
+          "p_exceed_appetite": 0.12425
+        },
+        "current_exceeds_appetite": false,
+        "decision_id": "de0a1a511272ff848bb1f5a36e9b3291fa29aca048ed9e980c84bab23488878a",
+        "expected_loss_avoided": 0.0,
+        "illustrative_net_annual_benefit": -35000.0,
+        "known_failed_controls": [],
+        "limitations": "Illustrative borrowed loss assumption ranges; no measured IBM i loss, privilege effectiveness, or calibration.",
+        "receipt_ids": [
+          "5611f83d53544961d94d7013d18defe66ca65656c02f0ae1ae418047c7d2737a"
+        ],
+        "recommendation": "MONITOR",
+        "risk_id": "RS-IBMI-001",
+        "risk_model_digest": "b3d08a55a98f9ba45aac8b6ae906820aeeac3116bd2170d644e8552e797d2ac3",
+        "risk_model_version": 1,
+        "scenario": "Unapproved effective authority permits a financially significant ledger modification on a fictional IBM i service.",
+        "unresolved_controls": []
+      },
+      "description": "Authorized direct authority; group and adopted path resolved without effective write.",
+      "expected": "PASS",
+      "match": true,
+      "receipt": {
+        "as_of": "2026-12-31T12:00:00Z",
+        "case_id": "I01",
+        "control_digest": "583ed3fa2eb7977f7dc56bb7028d09e7d2c87adb78c12fe7aadac92b156427a2",
+        "control_id": "IBMI-AC-001",
+        "control_version": 1,
+        "evidence": [
+          {
+            "criteria": {
+              "context": true,
+              "coverage": true,
+              "freshness": true,
+              "integrity": true,
+              "shape": true
+            },
+            "digest": "93360c8b138bfeaf6dd0edbd5370f277ca0d18f1794e7ee67272b51bf8cf186f",
+            "records": [
+              {
+                "effective_write": true,
+                "id": "G1",
+                "object": "SYNTHETIC/LEDGER",
+                "path_kind": "direct",
+                "principal": "P1",
+                "resolution": "complete"
+              },
+              {
+                "effective_write": false,
+                "id": "G2",
+                "object": "SYNTHETIC/LEDGER",
+                "path_kind": "group",
+                "principal": "P2",
+                "resolution": "complete"
+              },
+              {
+                "effective_write": false,
+                "id": "G3",
+                "object": "SYNTHETIC/LEDGER",
+                "path_kind": "adopted",
+                "principal": "P3",
+                "resolution": "complete"
+              }
+            ],
+            "source": "effective_authority",
+            "status": "ADEQUATE"
+          },
+          {
+            "criteria": {
+              "context": true,
+              "coverage": true,
+              "freshness": true,
+              "integrity": true,
+              "shape": true
+            },
+            "digest": "0876ddceb14ea9489a4ec57d2be8b80bd5b0c36ee9f11e6d0c64b9e76a2e2281",
+            "records": [
+              {
+                "approved_by": "CONTROL-OWNER",
+                "id": "R1",
+                "object": "SYNTHETIC/LEDGER",
+                "permission": "write",
+                "principal": "P1",
+                "valid_from": "2026-12-01T00:00:00Z",
+                "valid_until": "2027-01-31T00:00:00Z"
+              }
+            ],
+            "source": "authorization_registry",
+            "status": "ADEQUATE"
+          }
+        ],
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "reason": "Synthetic resolved-path inventory; not an IBM i effective authority computation",
+        "receipt_id": "5611f83d53544961d94d7013d18defe66ca65656c02f0ae1ae418047c7d2737a",
+        "result": "PASS",
+        "review_status": "AWAITING_INDEPENDENT_REVIEW",
+        "scope": "ibmi-ledger-production",
+        "subjects": [
+          {
+            "path": "direct",
+            "principal": "P1",
+            "reason": "Current matching authorization",
+            "result": "PASS",
+            "subject": "G1"
+          }
+        ]
+      }
+    },
+    {
+      "case": "I02",
+      "decision": {
+        "annualized_treatment_cost": 35000,
+        "appetite": {
+          "annual_loss_threshold": 300000,
+          "max_exceedance_probability": 0.15
+        },
+        "approval": "NOT_GRANTED; human review required",
+        "assumed_post_treatment": {
+          "exceedance_curve": [
+            {
+              "loss": 0,
+              "probability": 0.225
+            },
+            {
+              "loss": 100000,
+              "probability": 0.224083
+            },
+            {
+              "loss": 200000,
+              "probability": 0.188333
+            },
+            {
+              "loss": 300000,
+              "probability": 0.12425
+            },
+            {
+              "loss": 500000,
+              "probability": 0.03575
+            },
+            {
+              "loss": 1000000,
+              "probability": 0.001583
+            },
+            {
+              "loss": 2000000,
+              "probability": 0.0
+            }
+          ],
+          "mean_annual_loss": 79687.67,
+          "p50": 0.0,
+          "p90": 343605.48,
+          "p95": 454340.38,
+          "p_exceed_appetite": 0.12425
+        },
+        "assumed_state": "degraded",
+        "case": "I02",
+        "conditional_probability": [
+          0.2,
+          0.35,
+          0.55
+        ],
+        "current": {
+          "exceedance_curve": [
+            {
+              "loss": 0,
+              "probability": 0.709417
+            },
+            {
+              "loss": 100000,
+              "probability": 0.70775
+            },
+            {
+              "loss": 200000,
+              "probability": 0.646
+            },
+            {
+              "loss": 300000,
+              "probability": 0.532583
+            },
+            {
+              "loss": 500000,
+              "probability": 0.333
+            },
+            {
+              "loss": 1000000,
+              "probability": 0.092667
+            },
+            {
+              "loss": 2000000,
+              "probability": 0.00275
+            }
+          ],
+          "mean_annual_loss": 409118.82,
+          "p50": 331326.45,
+          "p90": 969552.92,
+          "p95": 1198851.35,
+          "p_exceed_appetite": 0.532583
+        },
+        "current_exceeds_appetite": true,
+        "decision_id": "92cbab025924b679f8de3e818237f6c9982dbb6383fe8ed2363392828c31914d",
+        "expected_loss_avoided": 329431.15,
+        "illustrative_net_annual_benefit": 294431.15,
+        "known_failed_controls": [
+          "IBMI-AC-001"
+        ],
+        "limitations": "Illustrative borrowed loss assumption ranges; no measured IBM i loss, privilege effectiveness, or calibration.",
+        "receipt_ids": [
+          "cb8bf134cd0fc940037f9204afaa217c948ca56421f0dc5c87df0e97a72d473d"
+        ],
+        "recommendation": "RECOMMEND_TREATMENT",
+        "risk_id": "RS-IBMI-001",
+        "risk_model_digest": "b3d08a55a98f9ba45aac8b6ae906820aeeac3116bd2170d644e8552e797d2ac3",
+        "risk_model_version": 1,
+        "scenario": "Unapproved effective authority permits a financially significant ledger modification on a fictional IBM i service.",
+        "unresolved_controls": []
+      },
+      "description": "Unapproved effective write through a resolved group path.",
+      "expected": "FAIL",
+      "match": true,
+      "receipt": {
+        "as_of": "2026-12-31T12:00:00Z",
+        "case_id": "I02",
+        "control_digest": "583ed3fa2eb7977f7dc56bb7028d09e7d2c87adb78c12fe7aadac92b156427a2",
+        "control_id": "IBMI-AC-001",
+        "control_version": 1,
+        "evidence": [
+          {
+            "criteria": {
+              "context": true,
+              "coverage": true,
+              "freshness": true,
+              "integrity": true,
+              "shape": true
+            },
+            "digest": "1934b6cbc061e8b3c107ead46ae0e59cd47a409b1d23c5758ca1cb5c3b3d2937",
+            "records": [
+              {
+                "effective_write": true,
+                "id": "G1",
+                "object": "SYNTHETIC/LEDGER",
+                "path_kind": "direct",
+                "principal": "P1",
+                "resolution": "complete"
+              },
+              {
+                "effective_write": true,
+                "id": "G2",
+                "object": "SYNTHETIC/LEDGER",
+                "path_kind": "group",
+                "principal": "P2",
+                "resolution": "complete"
+              },
+              {
+                "effective_write": false,
+                "id": "G3",
+                "object": "SYNTHETIC/LEDGER",
+                "path_kind": "adopted",
+                "principal": "P3",
+                "resolution": "complete"
+              }
+            ],
+            "source": "effective_authority",
+            "status": "ADEQUATE"
+          },
+          {
+            "criteria": {
+              "context": true,
+              "coverage": true,
+              "freshness": true,
+              "integrity": true,
+              "shape": true
+            },
+            "digest": "0876ddceb14ea9489a4ec57d2be8b80bd5b0c36ee9f11e6d0c64b9e76a2e2281",
+            "records": [
+              {
+                "approved_by": "CONTROL-OWNER",
+                "id": "R1",
+                "object": "SYNTHETIC/LEDGER",
+                "permission": "write",
+                "principal": "P1",
+                "valid_from": "2026-12-01T00:00:00Z",
+                "valid_until": "2027-01-31T00:00:00Z"
+              }
+            ],
+            "source": "authorization_registry",
+            "status": "ADEQUATE"
+          }
+        ],
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "reason": "Synthetic resolved-path inventory; not an IBM i effective authority computation",
+        "receipt_id": "cb8bf134cd0fc940037f9204afaa217c948ca56421f0dc5c87df0e97a72d473d",
+        "result": "FAIL",
+        "review_status": "AWAITING_INDEPENDENT_REVIEW",
+        "scope": "ibmi-ledger-production",
+        "subjects": [
+          {
+            "path": "direct",
+            "principal": "P1",
+            "reason": "Current matching authorization",
+            "result": "PASS",
+            "subject": "G1"
+          },
+          {
+            "path": "group",
+            "principal": "P2",
+            "reason": "No current matching independent authorization",
+            "result": "FAIL",
+            "subject": "G2"
+          }
+        ]
+      }
+    },
+    {
+      "case": "I03",
+      "decision": {
+        "annualized_treatment_cost": 35000,
+        "appetite": {
+          "annual_loss_threshold": 300000,
+          "max_exceedance_probability": 0.15
+        },
+        "approval": "NOT_GRANTED; human review required",
+        "assumed_post_treatment": {
+          "exceedance_curve": [
+            {
+              "loss": 0,
+              "probability": 0.225
+            },
+            {
+              "loss": 100000,
+              "probability": 0.224083
+            },
+            {
+              "loss": 200000,
+              "probability": 0.188333
+            },
+            {
+              "loss": 300000,
+              "probability": 0.12425
+            },
+            {
+              "loss": 500000,
+              "probability": 0.03575
+            },
+            {
+              "loss": 1000000,
+              "probability": 0.001583
+            },
+            {
+              "loss": 2000000,
+              "probability": 0.0
+            }
+          ],
+          "mean_annual_loss": 79687.67,
+          "p50": 0.0,
+          "p90": 343605.48,
+          "p95": 454340.38,
+          "p_exceed_appetite": 0.12425
+        },
+        "assumed_state": "uncertain",
+        "case": "I03",
+        "conditional_probability": [
+          0.06,
+          0.25,
+          0.6
+        ],
+        "current": {
+          "exceedance_curve": [
+            {
+              "loss": 0,
+              "probability": 0.626
+            },
+            {
+              "loss": 100000,
+              "probability": 0.62425
+            },
+            {
+              "loss": 200000,
+              "probability": 0.566167
+            },
+            {
+              "loss": 300000,
+              "probability": 0.453167
+            },
+            {
+              "loss": 500000,
+              "probability": 0.26325
+            },
+            {
+              "loss": 1000000,
+              "probability": 0.066583
+            },
+            {
+              "loss": 2000000,
+              "probability": 0.00175
+            }
+          ],
+          "mean_annual_loss": 338210.34,
+          "p50": 259405.8,
+          "p90": 868691.42,
+          "p95": 1080104.54,
+          "p_exceed_appetite": 0.453167
+        },
+        "current_exceeds_appetite": true,
+        "decision_id": "ad13fb9ea1c70501fa95a7b8a3a5f38b62b9ea803f9fb843e7ddbf38bfd53690",
+        "expected_loss_avoided": 258522.67,
+        "illustrative_net_annual_benefit": 223522.67,
+        "known_failed_controls": [],
+        "limitations": "Illustrative borrowed loss assumption ranges; no measured IBM i loss, privilege effectiveness, or calibration.",
+        "receipt_ids": [
+          "5d1dddf745c8c87a478de83d80d792140736a9b6e08877ad183c3eb19f9e4fc1"
+        ],
+        "recommendation": "INVESTIGATE",
+        "risk_id": "RS-IBMI-001",
+        "risk_model_digest": "b3d08a55a98f9ba45aac8b6ae906820aeeac3116bd2170d644e8552e797d2ac3",
+        "risk_model_version": 1,
+        "scenario": "Unapproved effective authority permits a financially significant ledger modification on a fictional IBM i service.",
+        "unresolved_controls": [
+          "IBMI-AC-001"
+        ]
+      },
+      "description": "An adopted-authority path remains unresolved.",
+      "expected": "UNKNOWN",
+      "match": true,
+      "receipt": {
+        "as_of": "2026-12-31T12:00:00Z",
+        "case_id": "I03",
+        "control_digest": "583ed3fa2eb7977f7dc56bb7028d09e7d2c87adb78c12fe7aadac92b156427a2",
+        "control_id": "IBMI-AC-001",
+        "control_version": 1,
+        "evidence": [
+          {
+            "criteria": {
+              "context": true,
+              "coverage": true,
+              "freshness": true,
+              "integrity": true,
+              "shape": true
+            },
+            "digest": "2703616a7b38b751ef2e8c0b7b65cf6f7e10deb6dd18c7de6cadeb65332fd799",
+            "records": [
+              {
+                "effective_write": true,
+                "id": "G1",
+                "object": "SYNTHETIC/LEDGER",
+                "path_kind": "direct",
+                "principal": "P1",
+                "resolution": "complete"
+              },
+              {
+                "effective_write": false,
+                "id": "G2",
+                "object": "SYNTHETIC/LEDGER",
+                "path_kind": "group",
+                "principal": "P2",
+                "resolution": "complete"
+              },
+              {
+                "effective_write": null,
+                "id": "G3",
+                "object": "SYNTHETIC/LEDGER",
+                "path_kind": "adopted",
+                "principal": "P3",
+                "resolution": "unresolved"
+              }
+            ],
+            "source": "effective_authority",
+            "status": "ADEQUATE"
+          },
+          {
+            "criteria": {
+              "context": true,
+              "coverage": true,
+              "freshness": true,
+              "integrity": true,
+              "shape": true
+            },
+            "digest": "0876ddceb14ea9489a4ec57d2be8b80bd5b0c36ee9f11e6d0c64b9e76a2e2281",
+            "records": [
+              {
+                "approved_by": "CONTROL-OWNER",
+                "id": "R1",
+                "object": "SYNTHETIC/LEDGER",
+                "permission": "write",
+                "principal": "P1",
+                "valid_from": "2026-12-01T00:00:00Z",
+                "valid_until": "2027-01-31T00:00:00Z"
+              }
+            ],
+            "source": "authorization_registry",
+            "status": "ADEQUATE"
+          }
+        ],
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "reason": "Synthetic resolved-path inventory; not an IBM i effective authority computation",
+        "receipt_id": "5d1dddf745c8c87a478de83d80d792140736a9b6e08877ad183c3eb19f9e4fc1",
+        "result": "UNKNOWN",
+        "review_status": "AWAITING_INDEPENDENT_REVIEW",
+        "scope": "ibmi-ledger-production",
+        "subjects": [
+          {
+            "path": "direct",
+            "principal": "P1",
+            "reason": "Current matching authorization",
+            "result": "PASS",
+            "subject": "G1"
+          },
+          {
+            "path": "adopted",
+            "principal": "P3",
+            "reason": "Effective authority not resolved",
+            "result": "UNKNOWN",
+            "subject": "G3"
+          }
+        ]
+      }
+    },
+    {
+      "case": "I04",
+      "decision": {
+        "annualized_treatment_cost": 35000,
+        "appetite": {
+          "annual_loss_threshold": 300000,
+          "max_exceedance_probability": 0.15
+        },
+        "approval": "NOT_GRANTED; human review required",
+        "assumed_post_treatment": {
+          "exceedance_curve": [
+            {
+              "loss": 0,
+              "probability": 0.225
+            },
+            {
+              "loss": 100000,
+              "probability": 0.224083
+            },
+            {
+              "loss": 200000,
+              "probability": 0.188333
+            },
+            {
+              "loss": 300000,
+              "probability": 0.12425
+            },
+            {
+              "loss": 500000,
+              "probability": 0.03575
+            },
+            {
+              "loss": 1000000,
+              "probability": 0.001583
+            },
+            {
+              "loss": 2000000,
+              "probability": 0.0
+            }
+          ],
+          "mean_annual_loss": 79687.67,
+          "p50": 0.0,
+          "p90": 343605.48,
+          "p95": 454340.38,
+          "p_exceed_appetite": 0.12425
+        },
+        "assumed_state": "uncertain",
+        "case": "I04",
+        "conditional_probability": [
+          0.06,
+          0.25,
+          0.6
+        ],
+        "current": {
+          "exceedance_curve": [
+            {
+              "loss": 0,
+              "probability": 0.626
+            },
+            {
+              "loss": 100000,
+              "probability": 0.62425
+            },
+            {
+              "loss": 200000,
+              "probability": 0.566167
+            },
+            {
+              "loss": 300000,
+              "probability": 0.453167
+            },
+            {
+              "loss": 500000,
+              "probability": 0.26325
+            },
+            {
+              "loss": 1000000,
+              "probability": 0.066583
+            },
+            {
+              "loss": 2000000,
+              "probability": 0.00175
+            }
+          ],
+          "mean_annual_loss": 338210.34,
+          "p50": 259405.8,
+          "p90": 868691.42,
+          "p95": 1080104.54,
+          "p_exceed_appetite": 0.453167
+        },
+        "current_exceeds_appetite": true,
+        "decision_id": "34b8d8c6726effa4cb3f4e05f556983d14f6a3ae4b46f4001b2bc0b64d0b8723",
+        "expected_loss_avoided": 258522.67,
+        "illustrative_net_annual_benefit": 223522.67,
+        "known_failed_controls": [],
+        "limitations": "Illustrative borrowed loss assumption ranges; no measured IBM i loss, privilege effectiveness, or calibration.",
+        "receipt_ids": [
+          "394ea44f252ea0ac148175196c38bce71930e77f4e4ed101afa126a917ed996f"
+        ],
+        "recommendation": "INVESTIGATE",
+        "risk_id": "RS-IBMI-001",
+        "risk_model_digest": "b3d08a55a98f9ba45aac8b6ae906820aeeac3116bd2170d644e8552e797d2ac3",
+        "risk_model_version": 1,
+        "scenario": "Unapproved effective authority permits a financially significant ledger modification on a fictional IBM i service.",
+        "unresolved_controls": [
+          "IBMI-AC-001"
+        ]
+      },
+      "description": "Authority inventory completeness cannot be established.",
+      "expected": "UNKNOWN",
+      "match": true,
+      "receipt": {
+        "as_of": "2026-12-31T12:00:00Z",
+        "case_id": "I04",
+        "control_digest": "583ed3fa2eb7977f7dc56bb7028d09e7d2c87adb78c12fe7aadac92b156427a2",
+        "control_id": "IBMI-AC-001",
+        "control_version": 1,
+        "evidence": [
+          {
+            "criteria": {
+              "context": true,
+              "coverage": false,
+              "freshness": true,
+              "integrity": true,
+              "shape": true
+            },
+            "digest": "6ba5ab148fa3d3f9d0d89db1bb95dc409889724eabd1f03a341b3cf6ef5ae21a",
+            "records": [],
+            "source": "effective_authority",
+            "status": "INSUFFICIENT"
+          },
+          {
+            "criteria": {
+              "context": true,
+              "coverage": true,
+              "freshness": true,
+              "integrity": true,
+              "shape": true
+            },
+            "digest": "0876ddceb14ea9489a4ec57d2be8b80bd5b0c36ee9f11e6d0c64b9e76a2e2281",
+            "records": [
+              {
+                "approved_by": "CONTROL-OWNER",
+                "id": "R1",
+                "object": "SYNTHETIC/LEDGER",
+                "permission": "write",
+                "principal": "P1",
+                "valid_from": "2026-12-01T00:00:00Z",
+                "valid_until": "2027-01-31T00:00:00Z"
+              }
+            ],
+            "source": "authorization_registry",
+            "status": "ADEQUATE"
+          }
+        ],
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "reason": "Synthetic resolved-path inventory; not an IBM i effective authority computation",
+        "receipt_id": "394ea44f252ea0ac148175196c38bce71930e77f4e4ed101afa126a917ed996f",
+        "result": "UNKNOWN",
+        "review_status": "AWAITING_INDEPENDENT_REVIEW",
+        "scope": "ibmi-ledger-production",
+        "subjects": []
+      }
+    },
+    {
+      "case": "I05",
+      "decision": {
+        "annualized_treatment_cost": 35000,
+        "appetite": {
+          "annual_loss_threshold": 300000,
+          "max_exceedance_probability": 0.15
+        },
+        "approval": "NOT_GRANTED; human review required",
+        "assumed_post_treatment": {
+          "exceedance_curve": [
+            {
+              "loss": 0,
+              "probability": 0.225
+            },
+            {
+              "loss": 100000,
+              "probability": 0.224083
+            },
+            {
+              "loss": 200000,
+              "probability": 0.188333
+            },
+            {
+              "loss": 300000,
+              "probability": 0.12425
+            },
+            {
+              "loss": 500000,
+              "probability": 0.03575
+            },
+            {
+              "loss": 1000000,
+              "probability": 0.001583
+            },
+            {
+              "loss": 2000000,
+              "probability": 0.0
+            }
+          ],
+          "mean_annual_loss": 79687.67,
+          "p50": 0.0,
+          "p90": 343605.48,
+          "p95": 454340.38,
+          "p_exceed_appetite": 0.12425
+        },
+        "assumed_state": "degraded",
+        "case": "I05",
+        "conditional_probability": [
+          0.2,
+          0.35,
+          0.55
+        ],
+        "current": {
+          "exceedance_curve": [
+            {
+              "loss": 0,
+              "probability": 0.709417
+            },
+            {
+              "loss": 100000,
+              "probability": 0.70775
+            },
+            {
+              "loss": 200000,
+              "probability": 0.646
+            },
+            {
+              "loss": 300000,
+              "probability": 0.532583
+            },
+            {
+              "loss": 500000,
+              "probability": 0.333
+            },
+            {
+              "loss": 1000000,
+              "probability": 0.092667
+            },
+            {
+              "loss": 2000000,
+              "probability": 0.00275
+            }
+          ],
+          "mean_annual_loss": 409118.82,
+          "p50": 331326.45,
+          "p90": 969552.92,
+          "p95": 1198851.35,
+          "p_exceed_appetite": 0.532583
+        },
+        "current_exceeds_appetite": true,
+        "decision_id": "4c2e57baa8985f910f9581f6670e085abd6671530cb3b2a3a717f5c03eeb3ea2",
+        "expected_loss_avoided": 329431.15,
+        "illustrative_net_annual_benefit": 294431.15,
+        "known_failed_controls": [
+          "IBMI-AC-001"
+        ],
+        "limitations": "Illustrative borrowed loss assumption ranges; no measured IBM i loss, privilege effectiveness, or calibration.",
+        "receipt_ids": [
+          "244106b36dfd1033d5926e703414e6e5126976af4d7aa4c4955beaff5fb8ffcf"
+        ],
+        "recommendation": "RECOMMEND_TREATMENT",
+        "risk_id": "RS-IBMI-001",
+        "risk_model_digest": "b3d08a55a98f9ba45aac8b6ae906820aeeac3116bd2170d644e8552e797d2ac3",
+        "risk_model_version": 1,
+        "scenario": "Unapproved effective authority permits a financially significant ledger modification on a fictional IBM i service.",
+        "unresolved_controls": []
+      },
+      "description": "An authorized direct writer no longer has a current approval.",
+      "expected": "FAIL",
+      "match": true,
+      "receipt": {
+        "as_of": "2026-12-31T12:00:00Z",
+        "case_id": "I05",
+        "control_digest": "583ed3fa2eb7977f7dc56bb7028d09e7d2c87adb78c12fe7aadac92b156427a2",
+        "control_id": "IBMI-AC-001",
+        "control_version": 1,
+        "evidence": [
+          {
+            "criteria": {
+              "context": true,
+              "coverage": true,
+              "freshness": true,
+              "integrity": true,
+              "shape": true
+            },
+            "digest": "93360c8b138bfeaf6dd0edbd5370f277ca0d18f1794e7ee67272b51bf8cf186f",
+            "records": [
+              {
+                "effective_write": true,
+                "id": "G1",
+                "object": "SYNTHETIC/LEDGER",
+                "path_kind": "direct",
+                "principal": "P1",
+                "resolution": "complete"
+              },
+              {
+                "effective_write": false,
+                "id": "G2",
+                "object": "SYNTHETIC/LEDGER",
+                "path_kind": "group",
+                "principal": "P2",
+                "resolution": "complete"
+              },
+              {
+                "effective_write": false,
+                "id": "G3",
+                "object": "SYNTHETIC/LEDGER",
+                "path_kind": "adopted",
+                "principal": "P3",
+                "resolution": "complete"
+              }
+            ],
+            "source": "effective_authority",
+            "status": "ADEQUATE"
+          },
+          {
+            "criteria": {
+              "context": true,
+              "coverage": true,
+              "freshness": true,
+              "integrity": true,
+              "shape": true
+            },
+            "digest": "13fb330beb3cde418ba4479e909327087f631d3bba62875ff35dec6ba8f5cf0a",
+            "records": [
+              {
+                "approved_by": "CONTROL-OWNER",
+                "id": "R1",
+                "object": "SYNTHETIC/LEDGER",
+                "permission": "write",
+                "principal": "P1",
+                "valid_from": "2026-12-01T00:00:00Z",
+                "valid_until": "2026-12-30T00:00:00Z"
+              }
+            ],
+            "source": "authorization_registry",
+            "status": "ADEQUATE"
+          }
+        ],
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "reason": "Synthetic resolved-path inventory; not an IBM i effective authority computation",
+        "receipt_id": "244106b36dfd1033d5926e703414e6e5126976af4d7aa4c4955beaff5fb8ffcf",
+        "result": "FAIL",
+        "review_status": "AWAITING_INDEPENDENT_REVIEW",
+        "scope": "ibmi-ledger-production",
+        "subjects": [
+          {
+            "path": "direct",
+            "principal": "P1",
+            "reason": "No current matching independent authorization",
+            "result": "FAIL",
+            "subject": "G1"
+          }
+        ]
+      }
+    },
+    {
+      "case": "I06",
+      "decision": {
+        "annualized_treatment_cost": 35000,
+        "appetite": {
+          "annual_loss_threshold": 300000,
+          "max_exceedance_probability": 0.15
+        },
+        "approval": "NOT_GRANTED; human review required",
+        "assumed_post_treatment": {
+          "exceedance_curve": [
+            {
+              "loss": 0,
+              "probability": 0.225
+            },
+            {
+              "loss": 100000,
+              "probability": 0.224083
+            },
+            {
+              "loss": 200000,
+              "probability": 0.188333
+            },
+            {
+              "loss": 300000,
+              "probability": 0.12425
+            },
+            {
+              "loss": 500000,
+              "probability": 0.03575
+            },
+            {
+              "loss": 1000000,
+              "probability": 0.001583
+            },
+            {
+              "loss": 2000000,
+              "probability": 0.0
+            }
+          ],
+          "mean_annual_loss": 79687.67,
+          "p50": 0.0,
+          "p90": 343605.48,
+          "p95": 454340.38,
+          "p_exceed_appetite": 0.12425
+        },
+        "assumed_state": "uncertain",
+        "case": "I06",
+        "conditional_probability": [
+          0.06,
+          0.25,
+          0.6
+        ],
+        "current": {
+          "exceedance_curve": [
+            {
+              "loss": 0,
+              "probability": 0.626
+            },
+            {
+              "loss": 100000,
+              "probability": 0.62425
+            },
+            {
+              "loss": 200000,
+              "probability": 0.566167
+            },
+            {
+              "loss": 300000,
+              "probability": 0.453167
+            },
+            {
+              "loss": 500000,
+              "probability": 0.26325
+            },
+            {
+              "loss": 1000000,
+              "probability": 0.066583
+            },
+            {
+              "loss": 2000000,
+              "probability": 0.00175
+            }
+          ],
+          "mean_annual_loss": 338210.34,
+          "p50": 259405.8,
+          "p90": 868691.42,
+          "p95": 1080104.54,
+          "p_exceed_appetite": 0.453167
+        },
+        "current_exceeds_appetite": true,
+        "decision_id": "36cb99ef4b9922d33ba9f79c4579e76080a5493d7dc0bc98b1f94eb2120f51ca",
+        "expected_loss_avoided": 258522.67,
+        "illustrative_net_annual_benefit": 223522.67,
+        "known_failed_controls": [],
+        "limitations": "Illustrative borrowed loss assumption ranges; no measured IBM i loss, privilege effectiveness, or calibration.",
+        "receipt_ids": [
+          "3242f317a79c3495329bee5631da57473958a465b2ec11580fbcd644d59610da"
+        ],
+        "recommendation": "INVESTIGATE",
+        "risk_id": "RS-IBMI-001",
+        "risk_model_digest": "b3d08a55a98f9ba45aac8b6ae906820aeeac3116bd2170d644e8552e797d2ac3",
+        "risk_model_version": 1,
+        "scenario": "Unapproved effective authority permits a financially significant ledger modification on a fictional IBM i service.",
+        "unresolved_controls": [
+          "IBMI-AC-001"
+        ]
+      },
+      "description": "Correctly sealed authority snapshot is for another scope.",
+      "expected": "UNKNOWN",
+      "match": true,
+      "receipt": {
+        "as_of": "2026-12-31T12:00:00Z",
+        "case_id": "I06",
+        "control_digest": "583ed3fa2eb7977f7dc56bb7028d09e7d2c87adb78c12fe7aadac92b156427a2",
+        "control_id": "IBMI-AC-001",
+        "control_version": 1,
+        "evidence": [
+          {
+            "criteria": {
+              "context": false,
+              "coverage": true,
+              "freshness": true,
+              "integrity": true,
+              "shape": true
+            },
+            "digest": "6022ec68f0c7b4c0fbaf0b7a3c8dda2c0633eb6490fddd03ef3a0ffe05e368fa",
+            "records": [],
+            "source": "effective_authority",
+            "status": "INSUFFICIENT"
+          },
+          {
+            "criteria": {
+              "context": true,
+              "coverage": true,
+              "freshness": true,
+              "integrity": true,
+              "shape": true
+            },
+            "digest": "0876ddceb14ea9489a4ec57d2be8b80bd5b0c36ee9f11e6d0c64b9e76a2e2281",
+            "records": [
+              {
+                "approved_by": "CONTROL-OWNER",
+                "id": "R1",
+                "object": "SYNTHETIC/LEDGER",
+                "permission": "write",
+                "principal": "P1",
+                "valid_from": "2026-12-01T00:00:00Z",
+                "valid_until": "2027-01-31T00:00:00Z"
+              }
+            ],
+            "source": "authorization_registry",
+            "status": "ADEQUATE"
+          }
+        ],
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "reason": "Synthetic resolved-path inventory; not an IBM i effective authority computation",
+        "receipt_id": "3242f317a79c3495329bee5631da57473958a465b2ec11580fbcd644d59610da",
+        "result": "UNKNOWN",
+        "review_status": "AWAITING_INDEPENDENT_REVIEW",
+        "scope": "ibmi-ledger-production",
+        "subjects": []
+      }
+    },
+    {
+      "case": "I07",
+      "decision": {
+        "annualized_treatment_cost": 35000,
+        "appetite": {
+          "annual_loss_threshold": 300000,
+          "max_exceedance_probability": 0.15
+        },
+        "approval": "NOT_GRANTED; human review required",
+        "assumed_post_treatment": {
+          "exceedance_curve": [
+            {
+              "loss": 0,
+              "probability": 0.225
+            },
+            {
+              "loss": 100000,
+              "probability": 0.224083
+            },
+            {
+              "loss": 200000,
+              "probability": 0.188333
+            },
+            {
+              "loss": 300000,
+              "probability": 0.12425
+            },
+            {
+              "loss": 500000,
+              "probability": 0.03575
+            },
+            {
+              "loss": 1000000,
+              "probability": 0.001583
+            },
+            {
+              "loss": 2000000,
+              "probability": 0.0
+            }
+          ],
+          "mean_annual_loss": 79687.67,
+          "p50": 0.0,
+          "p90": 343605.48,
+          "p95": 454340.38,
+          "p_exceed_appetite": 0.12425
+        },
+        "assumed_state": "degraded",
+        "case": "I07",
+        "conditional_probability": [
+          0.2,
+          0.35,
+          0.55
+        ],
+        "current": {
+          "exceedance_curve": [
+            {
+              "loss": 0,
+              "probability": 0.709417
+            },
+            {
+              "loss": 100000,
+              "probability": 0.70775
+            },
+            {
+              "loss": 200000,
+              "probability": 0.646
+            },
+            {
+              "loss": 300000,
+              "probability": 0.532583
+            },
+            {
+              "loss": 500000,
+              "probability": 0.333
+            },
+            {
+              "loss": 1000000,
+              "probability": 0.092667
+            },
+            {
+              "loss": 2000000,
+              "probability": 0.00275
+            }
+          ],
+          "mean_annual_loss": 409118.82,
+          "p50": 331326.45,
+          "p90": 969552.92,
+          "p95": 1198851.35,
+          "p_exceed_appetite": 0.532583
+        },
+        "current_exceeds_appetite": true,
+        "decision_id": "95a2a4ec5073a6ecd1713f04e4fc81fee607e1a2a85ac083339acd221c894cbd",
+        "expected_loss_avoided": 329431.15,
+        "illustrative_net_annual_benefit": 294431.15,
+        "known_failed_controls": [
+          "IBMI-AC-001"
+        ],
+        "limitations": "Illustrative borrowed loss assumption ranges; no measured IBM i loss, privilege effectiveness, or calibration.",
+        "receipt_ids": [
+          "67efc30007b0939df8f7b8196f9fa60f13f631e18772fb2b12cdafeb426a9b54"
+        ],
+        "recommendation": "INVESTIGATE_AND_TREAT_KNOWN_FAILURE",
+        "risk_id": "RS-IBMI-001",
+        "risk_model_digest": "b3d08a55a98f9ba45aac8b6ae906820aeeac3116bd2170d644e8552e797d2ac3",
+        "risk_model_version": 1,
+        "scenario": "Unapproved effective authority permits a financially significant ledger modification on a fictional IBM i service.",
+        "unresolved_controls": [],
+        "unresolved_paths": [
+          "G3"
+        ]
+      },
+      "description": "Known unapproved group-path writer plus separate unresolved adopted path.",
+      "expected": "FAIL",
+      "match": true,
+      "receipt": {
+        "as_of": "2026-12-31T12:00:00Z",
+        "case_id": "I07",
+        "control_digest": "583ed3fa2eb7977f7dc56bb7028d09e7d2c87adb78c12fe7aadac92b156427a2",
+        "control_id": "IBMI-AC-001",
+        "control_version": 1,
+        "evidence": [
+          {
+            "criteria": {
+              "context": true,
+              "coverage": true,
+              "freshness": true,
+              "integrity": true,
+              "shape": true
+            },
+            "digest": "7b40c88d98df3bdf6af6dfbc67626d4068454442e47054f4d242d04b1968f938",
+            "records": [
+              {
+                "effective_write": true,
+                "id": "G1",
+                "object": "SYNTHETIC/LEDGER",
+                "path_kind": "direct",
+                "principal": "P1",
+                "resolution": "complete"
+              },
+              {
+                "effective_write": true,
+                "id": "G2",
+                "object": "SYNTHETIC/LEDGER",
+                "path_kind": "group",
+                "principal": "P2",
+                "resolution": "complete"
+              },
+              {
+                "effective_write": null,
+                "id": "G3",
+                "object": "SYNTHETIC/LEDGER",
+                "path_kind": "adopted",
+                "principal": "P3",
+                "resolution": "unresolved"
+              }
+            ],
+            "source": "effective_authority",
+            "status": "ADEQUATE"
+          },
+          {
+            "criteria": {
+              "context": true,
+              "coverage": true,
+              "freshness": true,
+              "integrity": true,
+              "shape": true
+            },
+            "digest": "0876ddceb14ea9489a4ec57d2be8b80bd5b0c36ee9f11e6d0c64b9e76a2e2281",
+            "records": [
+              {
+                "approved_by": "CONTROL-OWNER",
+                "id": "R1",
+                "object": "SYNTHETIC/LEDGER",
+                "permission": "write",
+                "principal": "P1",
+                "valid_from": "2026-12-01T00:00:00Z",
+                "valid_until": "2027-01-31T00:00:00Z"
+              }
+            ],
+            "source": "authorization_registry",
+            "status": "ADEQUATE"
+          }
+        ],
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "reason": "Synthetic resolved-path inventory; not an IBM i effective authority computation",
+        "receipt_id": "67efc30007b0939df8f7b8196f9fa60f13f631e18772fb2b12cdafeb426a9b54",
+        "result": "FAIL",
+        "review_status": "AWAITING_INDEPENDENT_REVIEW",
+        "scope": "ibmi-ledger-production",
+        "subjects": [
+          {
+            "path": "direct",
+            "principal": "P1",
+            "reason": "Current matching authorization",
+            "result": "PASS",
+            "subject": "G1"
+          },
+          {
+            "path": "group",
+            "principal": "P2",
+            "reason": "No current matching independent authorization",
+            "result": "FAIL",
+            "subject": "G2"
+          },
+          {
+            "path": "adopted",
+            "principal": "P3",
+            "reason": "Effective authority not resolved",
+            "result": "UNKNOWN",
+            "subject": "G3"
+          }
+        ]
+      }
+    },
+    {
+      "case": "I08",
+      "decision": {
+        "annualized_treatment_cost": 35000,
+        "appetite": {
+          "annual_loss_threshold": 300000,
+          "max_exceedance_probability": 0.15
+        },
+        "approval": "NOT_GRANTED; human review required",
+        "assumed_post_treatment": {
+          "exceedance_curve": [
+            {
+              "loss": 0,
+              "probability": 0.225
+            },
+            {
+              "loss": 100000,
+              "probability": 0.224083
+            },
+            {
+              "loss": 200000,
+              "probability": 0.188333
+            },
+            {
+              "loss": 300000,
+              "probability": 0.12425
+            },
+            {
+              "loss": 500000,
+              "probability": 0.03575
+            },
+            {
+              "loss": 1000000,
+              "probability": 0.001583
+            },
+            {
+              "loss": 2000000,
+              "probability": 0.0
+            }
+          ],
+          "mean_annual_loss": 79687.67,
+          "p50": 0.0,
+          "p90": 343605.48,
+          "p95": 454340.38,
+          "p_exceed_appetite": 0.12425
+        },
+        "assumed_state": "uncertain",
+        "case": "I08",
+        "conditional_probability": [
+          0.06,
+          0.25,
+          0.6
+        ],
+        "current": {
+          "exceedance_curve": [
+            {
+              "loss": 0,
+              "probability": 0.626
+            },
+            {
+              "loss": 100000,
+              "probability": 0.62425
+            },
+            {
+              "loss": 200000,
+              "probability": 0.566167
+            },
+            {
+              "loss": 300000,
+              "probability": 0.453167
+            },
+            {
+              "loss": 500000,
+              "probability": 0.26325
+            },
+            {
+              "loss": 1000000,
+              "probability": 0.066583
+            },
+            {
+              "loss": 2000000,
+              "probability": 0.00175
+            }
+          ],
+          "mean_annual_loss": 338210.34,
+          "p50": 259405.8,
+          "p90": 868691.42,
+          "p95": 1080104.54,
+          "p_exceed_appetite": 0.453167
+        },
+        "current_exceeds_appetite": true,
+        "decision_id": "55ef417119be588020d647c0182f2408e711e5a7fd1e93e9707ee3824b16a8ee",
+        "expected_loss_avoided": 258522.67,
+        "illustrative_net_annual_benefit": 223522.67,
+        "known_failed_controls": [],
+        "limitations": "Illustrative borrowed loss assumption ranges; no measured IBM i loss, privilege effectiveness, or calibration.",
+        "receipt_ids": [
+          "912d8b754490a3ff6866c8120f907bc1becee2d3ddc6e4db349dc0c839501b92"
+        ],
+        "recommendation": "INVESTIGATE",
+        "risk_id": "RS-IBMI-001",
+        "risk_model_digest": "b3d08a55a98f9ba45aac8b6ae906820aeeac3116bd2170d644e8552e797d2ac3",
+        "risk_model_version": 1,
+        "scenario": "Unapproved effective authority permits a financially significant ledger modification on a fictional IBM i service.",
+        "unresolved_controls": [
+          "IBMI-AC-001"
+        ]
+      },
+      "description": "Complete inventory has no observed effective ledger writers; no operating conclusion.",
+      "expected": "UNKNOWN",
+      "match": true,
+      "receipt": {
+        "as_of": "2026-12-31T12:00:00Z",
+        "case_id": "I08",
+        "control_digest": "583ed3fa2eb7977f7dc56bb7028d09e7d2c87adb78c12fe7aadac92b156427a2",
+        "control_id": "IBMI-AC-001",
+        "control_version": 1,
+        "evidence": [
+          {
+            "criteria": {
+              "context": true,
+              "coverage": true,
+              "freshness": true,
+              "integrity": true,
+              "shape": true
+            },
+            "digest": "b032599426a68f061cb46203774ffff06567435a09c19274196d589551c1acfb",
+            "records": [
+              {
+                "effective_write": false,
+                "id": "G1",
+                "object": "SYNTHETIC/LEDGER",
+                "path_kind": "direct",
+                "principal": "P1",
+                "resolution": "complete"
+              },
+              {
+                "effective_write": false,
+                "id": "G2",
+                "object": "SYNTHETIC/LEDGER",
+                "path_kind": "group",
+                "principal": "P2",
+                "resolution": "complete"
+              },
+              {
+                "effective_write": false,
+                "id": "G3",
+                "object": "SYNTHETIC/LEDGER",
+                "path_kind": "adopted",
+                "principal": "P3",
+                "resolution": "complete"
+              }
+            ],
+            "source": "effective_authority",
+            "status": "ADEQUATE"
+          },
+          {
+            "criteria": {
+              "context": true,
+              "coverage": true,
+              "freshness": true,
+              "integrity": true,
+              "shape": true
+            },
+            "digest": "0876ddceb14ea9489a4ec57d2be8b80bd5b0c36ee9f11e6d0c64b9e76a2e2281",
+            "records": [
+              {
+                "approved_by": "CONTROL-OWNER",
+                "id": "R1",
+                "object": "SYNTHETIC/LEDGER",
+                "permission": "write",
+                "principal": "P1",
+                "valid_from": "2026-12-01T00:00:00Z",
+                "valid_until": "2027-01-31T00:00:00Z"
+              }
+            ],
+            "source": "authorization_registry",
+            "status": "ADEQUATE"
+          }
+        ],
+        "period_end": "2026-12-31T00:00:00Z",
+        "period_start": "2026-12-01T00:00:00Z",
+        "reason": "Synthetic resolved-path inventory; not an IBM i effective authority computation",
+        "receipt_id": "912d8b754490a3ff6866c8120f907bc1becee2d3ddc6e4db349dc0c839501b92",
+        "result": "UNKNOWN",
+        "review_status": "AWAITING_INDEPENDENT_REVIEW",
+        "scope": "ibmi-ledger-production",
+        "subjects": []
+      }
+    }
+  ]
+}

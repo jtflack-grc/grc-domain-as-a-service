@@ -12,9 +12,15 @@ A public research and architecture project by John Flack, FAIR-CCRP, exploring t
 - Four shared services and ten domain modules can represent the entire corpus without creating thirty disconnected applications.
 - An independent, domain-owned approach deserves a fair comparison with managed SaaS and existing self-hosted alternatives. Lower development friction does not eliminate maintenance, security, governance or operational cost.
 
+## Explore the lab
+
+**[Interactive assurance explorer (source)](docs/explorer/index.html)** · [Extended results and replication](docs/extension-results.md)
+
+The extension adds versioned obligation contracts, simulated human adjudication with expiry and retest, conservative request consolidation, a 25,000-subject population experiment, and an IBM i effective-authority fixture. A pinned NovaTrust source subset was executed as a narrowly scoped peer reference; broader third-party product trials remain unrun. Clone the repository and open the explorer locally, or configure GitHub Pages to serve `main /docs`.
+
 ## Executable research slice
 
-**Steps 2–3 implemented and tested; step 4 partially executed.** A fixture-only assurance-to-risk workflow connects two versioned controls to source coverage, claim-specific evidence, test receipts, findings, a bounded loss scenario and a human-review treatment recommendation. Twenty synthetic cases, 40 control outcomes, 20 scenario decisions and five accelerated maintenance drills are reproducible. Both Python and a local SQL predicate reference matched the author-defined fixture oracle; no external GRC tenant has been tested.
+**Steps 2–3 implemented and tested; step 4 partially executed.** A fixture-only assurance-to-risk workflow connects two versioned controls to source coverage, claim-specific evidence, test receipts, findings, a bounded loss scenario and a human-review treatment recommendation. Twenty synthetic cases, 40 control outcomes, 20 scenario decisions and five accelerated maintenance drills are reproducible. Both Python and a local SQL predicate reference matched the author-defined fixture oracle; no external GRC tenant has been tested. The separate peer reference and population experiments are documented in the extension.
 
 | Artifact | Purpose |
 |---|---|
@@ -29,7 +35,7 @@ A public research and architecture project by John Flack, FAIR-CCRP, exploring t
 python -m grc_slice demo
 python -m grc_slice verify reports/demo-bundle.json
 python -m grc_slice benchmark
-python -m grc_slice frameworks
+python -m grc_slice.frameworks
 python -m unittest discover -s tests -v
 ```
 

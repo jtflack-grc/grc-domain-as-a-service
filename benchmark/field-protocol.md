@@ -7,7 +7,8 @@ This protocol is ready for authorized isolated product access. No registration, 
 1. **Managed**: Eramba Enterprise hosted (paired comparator), then optionally Vanta or Drata if the plan includes needed capabilities.
 2. **Packaged self-hosted**: Eramba Enterprise self-hosted (same edition as #1); CISO Assistant Community as a separately identified alternative.
    For a zero-cost narrower comparison, use [Eramba Community and the original obligation profiles](../docs/eramba-free-framework-comparison.md). Keep it separate from the Enterprise hosting pair.
-3. **Domain-owned**: this exact code version and workload. Independent SQL execution is a local rule cross-check, not comparator #2.
+3. **Peer reference**: NovaTrust pinned source subset. Two common enabled-subject cases and two abstention diagnostics were executed, with one deliberately excluded non-equivalent population. This does not replace the 20-case field trial or constitute a deployment. See [extended results](../docs/extension-results.md).
+4. **Domain-owned**: this exact code version and workload. Independent SQL execution is a local rule cross-check, not comparator #2.
 
 Record exact product, version/edition, trial limits, config effort, support arrangement, instance size, scope/missing features, license and operator identity/role. Use equivalent synthetic inputs; no production or confidential data. Avoid external platform actions if access has not been explicitly authorized.
 

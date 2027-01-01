@@ -1,0 +1,30 @@
+{
+  "repo": "richard-dor/novatrust",
+  "commit": "53e823188f0a1a065bc5873d12ac50678776d9c0",
+  "files": {
+    "LICENSE": {
+      "sha256": "66f5463047574085583c63ffe5742615b98cb4c8bf7d6636427052eff845af61",
+      "git_blob": "f7a518147aafb0f31e36e33fe4832b195469496e"
+    },
+    "src/novatrust/__init__.py": {
+      "sha256": "7bcb4272d615b30da4677a371f06821b4987743f17a52216675b8cfb71fa8ab1",
+      "git_blob": "8860034f035e03303169e9ced4e01f311a0f7bd1"
+    },
+    "src/novatrust/core.py": {
+      "sha256": "ff2cd62fd97670513691318076c0ea6c373990c6b13e643b3ff4e4c5569345ad",
+      "git_blob": "f2b89db6725040159296e13a68f5dbf44771e078"
+    },
+    "src/novatrust/data/catalog.json": {
+      "sha256": "42d0b401c0bb44d98d89ee488cb9d45058077da038f78f457dc6275882929e68",
+      "git_blob": "e4275c2d67daa7c93e5038e0cc21c54e3d0384a2"
+    },
+    "src/novatrust/contracts.py": {
+      "sha256": "117b00dbd7f115bb3ad32a389020eced1461435a4ea06a4e3638b764d54b63fb",
+      "git_blob": "a25c73ae95d6cfd183fc0d3ac72a89053ba0d047"
+    },
+    "src/novatrust/data/orion.json": {
+      "sha256": "6f43e11bbb64faad91ed679939b2aa37c3485827ba018bd6688e35259029042c",
+      "git_blob": "9494dcb2db1075c27bdbbb0775bb9fd57b6fbb9d"
+    }
+  }
+}

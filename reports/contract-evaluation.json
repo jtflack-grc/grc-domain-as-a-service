@@ -1,0 +1,3566 @@
+{
+  "cases": [
+    {
+      "case": "F01",
+      "claims": [
+        {
+          "applicability": "APP-AI-01@1",
+          "claim_id": "AI-01",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": "MAP-AI-01@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No unique current implementation/procedure and matching intact receipt",
+          "requirement": "REQ-AI-01@1",
+          "scope": "ai-triage-production",
+          "source": "SRC-AIMS-PROXY@1",
+          "status": "UNKNOWN"
+        },
+        {
+          "applicability": "APP-AI-02@1",
+          "claim_id": "AI-02",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": null,
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No reviewed mapping",
+          "requirement": "REQ-AI-02@1",
+          "scope": "ai-triage-production",
+          "source": "SRC-AIMS-PROXY@1",
+          "status": "NOT_ASSESSED"
+        },
+        {
+          "applicability": "APP-AI-03@1",
+          "claim_id": "AI-03",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": null,
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No reviewed mapping",
+          "requirement": "REQ-AI-03@1",
+          "scope": "ai-triage-production",
+          "source": "SRC-AIMS-PROXY@1",
+          "status": "NOT_ASSESSED"
+        },
+        {
+          "applicability": "APP-IS-01@1",
+          "claim_id": "IS-01",
+          "eligible_receipt": "29597d5a198dee22ff0a8162c04fcc69fc24b4f02ca75e1e5644acda1579f31e",
+          "implementation": "IMP-AC-001@1",
+          "mapping": "MAP-IS-01@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-AC-001@1",
+          "reason": "Reconciled eligible privileged human accounts",
+          "requirement": "REQ-IS-01@1",
+          "scope": "ledger-production",
+          "source": "SRC-ISMS-PROXY@1",
+          "status": "PASS"
+        },
+        {
+          "applicability": "APP-IS-02@1",
+          "claim_id": "IS-02",
+          "eligible_receipt": "d1b11c4a5414de39c04c33efa29d6ce2763210edc1e41cd2374e60bd55c80f3b",
+          "implementation": "IMP-CM-001@1",
+          "mapping": "MAP-IS-02@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-CM-001@1",
+          "reason": "Evaluated every observed in-period change",
+          "requirement": "REQ-IS-02@1",
+          "scope": "ledger-production",
+          "source": "SRC-ISMS-PROXY@1",
+          "status": "PASS"
+        },
+        {
+          "applicability": "APP-IS-03@1",
+          "claim_id": "IS-03",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": null,
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No reviewed mapping",
+          "requirement": "REQ-IS-03@1",
+          "scope": "ledger-production",
+          "source": "SRC-ISMS-PROXY@1",
+          "status": "NOT_ASSESSED"
+        },
+        {
+          "applicability": "APP-SO-01@1",
+          "claim_id": "SO-01",
+          "eligible_receipt": "29597d5a198dee22ff0a8162c04fcc69fc24b4f02ca75e1e5644acda1579f31e",
+          "implementation": "IMP-AC-001@1",
+          "mapping": "MAP-SO-01@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-AC-001@1",
+          "reason": "Reconciled eligible privileged human accounts",
+          "requirement": "REQ-SO-01@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "PASS"
+        },
+        {
+          "applicability": "APP-SO-02@1",
+          "claim_id": "SO-02",
+          "eligible_receipt": "d1b11c4a5414de39c04c33efa29d6ce2763210edc1e41cd2374e60bd55c80f3b",
+          "implementation": "IMP-CM-001@1",
+          "mapping": "MAP-SO-02@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-CM-001@1",
+          "reason": "Evaluated every observed in-period change",
+          "requirement": "REQ-SO-02@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "PASS"
+        },
+        {
+          "applicability": "APP-SO-03@1",
+          "claim_id": "SO-03",
+          "eligible_receipt": null,
+          "implementation": "IMP-CM-001@1",
+          "mapping": "MAP-SO-03@1",
+          "period": [
+            "2026-11-01T00:00:00Z",
+            "2026-12-01T00:00:00Z"
+          ],
+          "procedure": "PROC-CM-001@1",
+          "reason": "No unique current implementation/procedure and matching intact receipt",
+          "requirement": "REQ-SO-03@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "UNKNOWN"
+        },
+        {
+          "applicability": "APP-SO-04@1",
+          "claim_id": "SO-04",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": "MAP-SO-04@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "Non-equivalent relation needs an explicit scoped test",
+          "requirement": "REQ-SO-04@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "PARTIAL_NOT_ASSESSED"
+        }
+      ],
+      "contract_digest": "fce7736a3f8df5c23e3f34ed0c715f7b91e11fcb6a088536e3d468dc03db470a",
+      "eligible_claims": 4,
+      "unique_eligible_receipts": 2
+    },
+    {
+      "case": "F02",
+      "claims": [
+        {
+          "applicability": "APP-AI-01@1",
+          "claim_id": "AI-01",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": "MAP-AI-01@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No unique current implementation/procedure and matching intact receipt",
+          "requirement": "REQ-AI-01@1",
+          "scope": "ai-triage-production",
+          "source": "SRC-AIMS-PROXY@1",
+          "status": "UNKNOWN"
+        },
+        {
+          "applicability": "APP-AI-02@1",
+          "claim_id": "AI-02",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": null,
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No reviewed mapping",
+          "requirement": "REQ-AI-02@1",
+          "scope": "ai-triage-production",
+          "source": "SRC-AIMS-PROXY@1",
+          "status": "NOT_ASSESSED"
+        },
+        {
+          "applicability": "APP-AI-03@1",
+          "claim_id": "AI-03",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": null,
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No reviewed mapping",
+          "requirement": "REQ-AI-03@1",
+          "scope": "ai-triage-production",
+          "source": "SRC-AIMS-PROXY@1",
+          "status": "NOT_ASSESSED"
+        },
+        {
+          "applicability": "APP-IS-01@1",
+          "claim_id": "IS-01",
+          "eligible_receipt": "813f830bb478d5661033153b4844908fbd739d9e924c64d2f1cfc44339039b18",
+          "implementation": "IMP-AC-001@1",
+          "mapping": "MAP-IS-01@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-AC-001@1",
+          "reason": "Reconciled eligible privileged human accounts",
+          "requirement": "REQ-IS-01@1",
+          "scope": "ledger-production",
+          "source": "SRC-ISMS-PROXY@1",
+          "status": "FAIL"
+        },
+        {
+          "applicability": "APP-IS-02@1",
+          "claim_id": "IS-02",
+          "eligible_receipt": "f67c21db0d64aa74b932f2b132869a857ab9776b1e0a3315e7fb688daf832432",
+          "implementation": "IMP-CM-001@1",
+          "mapping": "MAP-IS-02@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-CM-001@1",
+          "reason": "Evaluated every observed in-period change",
+          "requirement": "REQ-IS-02@1",
+          "scope": "ledger-production",
+          "source": "SRC-ISMS-PROXY@1",
+          "status": "PASS"
+        },
+        {
+          "applicability": "APP-IS-03@1",
+          "claim_id": "IS-03",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": null,
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No reviewed mapping",
+          "requirement": "REQ-IS-03@1",
+          "scope": "ledger-production",
+          "source": "SRC-ISMS-PROXY@1",
+          "status": "NOT_ASSESSED"
+        },
+        {
+          "applicability": "APP-SO-01@1",
+          "claim_id": "SO-01",
+          "eligible_receipt": "813f830bb478d5661033153b4844908fbd739d9e924c64d2f1cfc44339039b18",
+          "implementation": "IMP-AC-001@1",
+          "mapping": "MAP-SO-01@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-AC-001@1",
+          "reason": "Reconciled eligible privileged human accounts",
+          "requirement": "REQ-SO-01@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "FAIL"
+        },
+        {
+          "applicability": "APP-SO-02@1",
+          "claim_id": "SO-02",
+          "eligible_receipt": "f67c21db0d64aa74b932f2b132869a857ab9776b1e0a3315e7fb688daf832432",
+          "implementation": "IMP-CM-001@1",
+          "mapping": "MAP-SO-02@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-CM-001@1",
+          "reason": "Evaluated every observed in-period change",
+          "requirement": "REQ-SO-02@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "PASS"
+        },
+        {
+          "applicability": "APP-SO-03@1",
+          "claim_id": "SO-03",
+          "eligible_receipt": null,
+          "implementation": "IMP-CM-001@1",
+          "mapping": "MAP-SO-03@1",
+          "period": [
+            "2026-11-01T00:00:00Z",
+            "2026-12-01T00:00:00Z"
+          ],
+          "procedure": "PROC-CM-001@1",
+          "reason": "No unique current implementation/procedure and matching intact receipt",
+          "requirement": "REQ-SO-03@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "UNKNOWN"
+        },
+        {
+          "applicability": "APP-SO-04@1",
+          "claim_id": "SO-04",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": "MAP-SO-04@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "Non-equivalent relation needs an explicit scoped test",
+          "requirement": "REQ-SO-04@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "PARTIAL_NOT_ASSESSED"
+        }
+      ],
+      "contract_digest": "fce7736a3f8df5c23e3f34ed0c715f7b91e11fcb6a088536e3d468dc03db470a",
+      "eligible_claims": 4,
+      "unique_eligible_receipts": 2
+    },
+    {
+      "case": "F03",
+      "claims": [
+        {
+          "applicability": "APP-AI-01@1",
+          "claim_id": "AI-01",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": "MAP-AI-01@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No unique current implementation/procedure and matching intact receipt",
+          "requirement": "REQ-AI-01@1",
+          "scope": "ai-triage-production",
+          "source": "SRC-AIMS-PROXY@1",
+          "status": "UNKNOWN"
+        },
+        {
+          "applicability": "APP-AI-02@1",
+          "claim_id": "AI-02",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": null,
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No reviewed mapping",
+          "requirement": "REQ-AI-02@1",
+          "scope": "ai-triage-production",
+          "source": "SRC-AIMS-PROXY@1",
+          "status": "NOT_ASSESSED"
+        },
+        {
+          "applicability": "APP-AI-03@1",
+          "claim_id": "AI-03",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": null,
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No reviewed mapping",
+          "requirement": "REQ-AI-03@1",
+          "scope": "ai-triage-production",
+          "source": "SRC-AIMS-PROXY@1",
+          "status": "NOT_ASSESSED"
+        },
+        {
+          "applicability": "APP-IS-01@1",
+          "claim_id": "IS-01",
+          "eligible_receipt": "7f932306d5d8757c046ace93e0ce2477392f97a081479d43cdc3e66a744f2767",
+          "implementation": "IMP-AC-001@1",
+          "mapping": "MAP-IS-01@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-AC-001@1",
+          "reason": "Reconciled eligible privileged human accounts",
+          "requirement": "REQ-IS-01@1",
+          "scope": "ledger-production",
+          "source": "SRC-ISMS-PROXY@1",
+          "status": "PASS"
+        },
+        {
+          "applicability": "APP-IS-02@1",
+          "claim_id": "IS-02",
+          "eligible_receipt": "f8cdf1fb536be47146bfda0c7ae2605f599b6d55b8881310cee0ad81f4adf70e",
+          "implementation": "IMP-CM-001@1",
+          "mapping": "MAP-IS-02@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-CM-001@1",
+          "reason": "Evaluated every observed in-period change",
+          "requirement": "REQ-IS-02@1",
+          "scope": "ledger-production",
+          "source": "SRC-ISMS-PROXY@1",
+          "status": "FAIL"
+        },
+        {
+          "applicability": "APP-IS-03@1",
+          "claim_id": "IS-03",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": null,
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No reviewed mapping",
+          "requirement": "REQ-IS-03@1",
+          "scope": "ledger-production",
+          "source": "SRC-ISMS-PROXY@1",
+          "status": "NOT_ASSESSED"
+        },
+        {
+          "applicability": "APP-SO-01@1",
+          "claim_id": "SO-01",
+          "eligible_receipt": "7f932306d5d8757c046ace93e0ce2477392f97a081479d43cdc3e66a744f2767",
+          "implementation": "IMP-AC-001@1",
+          "mapping": "MAP-SO-01@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-AC-001@1",
+          "reason": "Reconciled eligible privileged human accounts",
+          "requirement": "REQ-SO-01@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "PASS"
+        },
+        {
+          "applicability": "APP-SO-02@1",
+          "claim_id": "SO-02",
+          "eligible_receipt": "f8cdf1fb536be47146bfda0c7ae2605f599b6d55b8881310cee0ad81f4adf70e",
+          "implementation": "IMP-CM-001@1",
+          "mapping": "MAP-SO-02@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-CM-001@1",
+          "reason": "Evaluated every observed in-period change",
+          "requirement": "REQ-SO-02@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "FAIL"
+        },
+        {
+          "applicability": "APP-SO-03@1",
+          "claim_id": "SO-03",
+          "eligible_receipt": null,
+          "implementation": "IMP-CM-001@1",
+          "mapping": "MAP-SO-03@1",
+          "period": [
+            "2026-11-01T00:00:00Z",
+            "2026-12-01T00:00:00Z"
+          ],
+          "procedure": "PROC-CM-001@1",
+          "reason": "No unique current implementation/procedure and matching intact receipt",
+          "requirement": "REQ-SO-03@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "UNKNOWN"
+        },
+        {
+          "applicability": "APP-SO-04@1",
+          "claim_id": "SO-04",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": "MAP-SO-04@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "Non-equivalent relation needs an explicit scoped test",
+          "requirement": "REQ-SO-04@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "PARTIAL_NOT_ASSESSED"
+        }
+      ],
+      "contract_digest": "fce7736a3f8df5c23e3f34ed0c715f7b91e11fcb6a088536e3d468dc03db470a",
+      "eligible_claims": 4,
+      "unique_eligible_receipts": 2
+    },
+    {
+      "case": "F04",
+      "claims": [
+        {
+          "applicability": "APP-AI-01@1",
+          "claim_id": "AI-01",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": "MAP-AI-01@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No unique current implementation/procedure and matching intact receipt",
+          "requirement": "REQ-AI-01@1",
+          "scope": "ai-triage-production",
+          "source": "SRC-AIMS-PROXY@1",
+          "status": "UNKNOWN"
+        },
+        {
+          "applicability": "APP-AI-02@1",
+          "claim_id": "AI-02",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": null,
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No reviewed mapping",
+          "requirement": "REQ-AI-02@1",
+          "scope": "ai-triage-production",
+          "source": "SRC-AIMS-PROXY@1",
+          "status": "NOT_ASSESSED"
+        },
+        {
+          "applicability": "APP-AI-03@1",
+          "claim_id": "AI-03",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": null,
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No reviewed mapping",
+          "requirement": "REQ-AI-03@1",
+          "scope": "ai-triage-production",
+          "source": "SRC-AIMS-PROXY@1",
+          "status": "NOT_ASSESSED"
+        },
+        {
+          "applicability": "APP-IS-01@1",
+          "claim_id": "IS-01",
+          "eligible_receipt": "6f43e6f154d0ca2254db87479e6c94a9996f6510530be6a931e4f790ed545589",
+          "implementation": "IMP-AC-001@1",
+          "mapping": "MAP-IS-01@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-AC-001@1",
+          "reason": "Reconciled eligible privileged human accounts",
+          "requirement": "REQ-IS-01@1",
+          "scope": "ledger-production",
+          "source": "SRC-ISMS-PROXY@1",
+          "status": "FAIL"
+        },
+        {
+          "applicability": "APP-IS-02@1",
+          "claim_id": "IS-02",
+          "eligible_receipt": "70a8a4c16d03bc48b323b5493160baa41073a303bbbe62f58bd369fe3c9e082b",
+          "implementation": "IMP-CM-001@1",
+          "mapping": "MAP-IS-02@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-CM-001@1",
+          "reason": "Evaluated every observed in-period change",
+          "requirement": "REQ-IS-02@1",
+          "scope": "ledger-production",
+          "source": "SRC-ISMS-PROXY@1",
+          "status": "FAIL"
+        },
+        {
+          "applicability": "APP-IS-03@1",
+          "claim_id": "IS-03",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": null,
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No reviewed mapping",
+          "requirement": "REQ-IS-03@1",
+          "scope": "ledger-production",
+          "source": "SRC-ISMS-PROXY@1",
+          "status": "NOT_ASSESSED"
+        },
+        {
+          "applicability": "APP-SO-01@1",
+          "claim_id": "SO-01",
+          "eligible_receipt": "6f43e6f154d0ca2254db87479e6c94a9996f6510530be6a931e4f790ed545589",
+          "implementation": "IMP-AC-001@1",
+          "mapping": "MAP-SO-01@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-AC-001@1",
+          "reason": "Reconciled eligible privileged human accounts",
+          "requirement": "REQ-SO-01@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "FAIL"
+        },
+        {
+          "applicability": "APP-SO-02@1",
+          "claim_id": "SO-02",
+          "eligible_receipt": "70a8a4c16d03bc48b323b5493160baa41073a303bbbe62f58bd369fe3c9e082b",
+          "implementation": "IMP-CM-001@1",
+          "mapping": "MAP-SO-02@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-CM-001@1",
+          "reason": "Evaluated every observed in-period change",
+          "requirement": "REQ-SO-02@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "FAIL"
+        },
+        {
+          "applicability": "APP-SO-03@1",
+          "claim_id": "SO-03",
+          "eligible_receipt": null,
+          "implementation": "IMP-CM-001@1",
+          "mapping": "MAP-SO-03@1",
+          "period": [
+            "2026-11-01T00:00:00Z",
+            "2026-12-01T00:00:00Z"
+          ],
+          "procedure": "PROC-CM-001@1",
+          "reason": "No unique current implementation/procedure and matching intact receipt",
+          "requirement": "REQ-SO-03@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "UNKNOWN"
+        },
+        {
+          "applicability": "APP-SO-04@1",
+          "claim_id": "SO-04",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": "MAP-SO-04@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "Non-equivalent relation needs an explicit scoped test",
+          "requirement": "REQ-SO-04@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "PARTIAL_NOT_ASSESSED"
+        }
+      ],
+      "contract_digest": "fce7736a3f8df5c23e3f34ed0c715f7b91e11fcb6a088536e3d468dc03db470a",
+      "eligible_claims": 4,
+      "unique_eligible_receipts": 2
+    },
+    {
+      "case": "F05",
+      "claims": [
+        {
+          "applicability": "APP-AI-01@1",
+          "claim_id": "AI-01",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": "MAP-AI-01@1",
+          "period": [
+            "2027-01-01T00:00:00Z",
+            "2027-01-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No unique current implementation/procedure and matching intact receipt",
+          "requirement": "REQ-AI-01@1",
+          "scope": "ai-triage-production",
+          "source": "SRC-AIMS-PROXY@1",
+          "status": "UNKNOWN"
+        },
+        {
+          "applicability": "APP-AI-02@1",
+          "claim_id": "AI-02",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": null,
+          "period": [
+            "2027-01-01T00:00:00Z",
+            "2027-01-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No reviewed mapping",
+          "requirement": "REQ-AI-02@1",
+          "scope": "ai-triage-production",
+          "source": "SRC-AIMS-PROXY@1",
+          "status": "NOT_ASSESSED"
+        },
+        {
+          "applicability": "APP-AI-03@1",
+          "claim_id": "AI-03",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": null,
+          "period": [
+            "2027-01-01T00:00:00Z",
+            "2027-01-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No reviewed mapping",
+          "requirement": "REQ-AI-03@1",
+          "scope": "ai-triage-production",
+          "source": "SRC-AIMS-PROXY@1",
+          "status": "NOT_ASSESSED"
+        },
+        {
+          "applicability": "APP-IS-01@1",
+          "claim_id": "IS-01",
+          "eligible_receipt": "1c4448cb9daee757acea92ebdc65a4fd1844dfd051db6a366be86efa88169baf",
+          "implementation": "IMP-AC-001@1",
+          "mapping": "MAP-IS-01@1",
+          "period": [
+            "2027-01-01T00:00:00Z",
+            "2027-01-31T00:00:00Z"
+          ],
+          "procedure": "PROC-AC-001@1",
+          "reason": "Reconciled eligible privileged human accounts",
+          "requirement": "REQ-IS-01@1",
+          "scope": "ledger-production",
+          "source": "SRC-ISMS-PROXY@1",
+          "status": "PASS"
+        },
+        {
+          "applicability": "APP-IS-02@1",
+          "claim_id": "IS-02",
+          "eligible_receipt": "fe35a33f9479d7ef3b781fb8db257809f63d78365c1bc245538923e1a9a5b4d6",
+          "implementation": "IMP-CM-001@1",
+          "mapping": "MAP-IS-02@1",
+          "period": [
+            "2027-01-01T00:00:00Z",
+            "2027-01-31T00:00:00Z"
+          ],
+          "procedure": "PROC-CM-001@1",
+          "reason": "Evaluated every observed in-period change",
+          "requirement": "REQ-IS-02@1",
+          "scope": "ledger-production",
+          "source": "SRC-ISMS-PROXY@1",
+          "status": "PASS"
+        },
+        {
+          "applicability": "APP-IS-03@1",
+          "claim_id": "IS-03",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": null,
+          "period": [
+            "2027-01-01T00:00:00Z",
+            "2027-01-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No reviewed mapping",
+          "requirement": "REQ-IS-03@1",
+          "scope": "ledger-production",
+          "source": "SRC-ISMS-PROXY@1",
+          "status": "NOT_ASSESSED"
+        },
+        {
+          "applicability": "APP-SO-01@1",
+          "claim_id": "SO-01",
+          "eligible_receipt": "1c4448cb9daee757acea92ebdc65a4fd1844dfd051db6a366be86efa88169baf",
+          "implementation": "IMP-AC-001@1",
+          "mapping": "MAP-SO-01@1",
+          "period": [
+            "2027-01-01T00:00:00Z",
+            "2027-01-31T00:00:00Z"
+          ],
+          "procedure": "PROC-AC-001@1",
+          "reason": "Reconciled eligible privileged human accounts",
+          "requirement": "REQ-SO-01@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "PASS"
+        },
+        {
+          "applicability": "APP-SO-02@1",
+          "claim_id": "SO-02",
+          "eligible_receipt": "fe35a33f9479d7ef3b781fb8db257809f63d78365c1bc245538923e1a9a5b4d6",
+          "implementation": "IMP-CM-001@1",
+          "mapping": "MAP-SO-02@1",
+          "period": [
+            "2027-01-01T00:00:00Z",
+            "2027-01-31T00:00:00Z"
+          ],
+          "procedure": "PROC-CM-001@1",
+          "reason": "Evaluated every observed in-period change",
+          "requirement": "REQ-SO-02@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "PASS"
+        },
+        {
+          "applicability": "APP-SO-03@1",
+          "claim_id": "SO-03",
+          "eligible_receipt": null,
+          "implementation": "IMP-CM-001@1",
+          "mapping": "MAP-SO-03@1",
+          "period": [
+            "2026-11-01T00:00:00Z",
+            "2026-12-01T00:00:00Z"
+          ],
+          "procedure": "PROC-CM-001@1",
+          "reason": "No unique current implementation/procedure and matching intact receipt",
+          "requirement": "REQ-SO-03@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "UNKNOWN"
+        },
+        {
+          "applicability": "APP-SO-04@1",
+          "claim_id": "SO-04",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": "MAP-SO-04@1",
+          "period": [
+            "2027-01-01T00:00:00Z",
+            "2027-01-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "Non-equivalent relation needs an explicit scoped test",
+          "requirement": "REQ-SO-04@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "PARTIAL_NOT_ASSESSED"
+        }
+      ],
+      "contract_digest": "fce7736a3f8df5c23e3f34ed0c715f7b91e11fcb6a088536e3d468dc03db470a",
+      "eligible_claims": 4,
+      "unique_eligible_receipts": 2
+    },
+    {
+      "case": "F06",
+      "claims": [
+        {
+          "applicability": "APP-AI-01@1",
+          "claim_id": "AI-01",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": "MAP-AI-01@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No unique current implementation/procedure and matching intact receipt",
+          "requirement": "REQ-AI-01@1",
+          "scope": "ai-triage-production",
+          "source": "SRC-AIMS-PROXY@1",
+          "status": "UNKNOWN"
+        },
+        {
+          "applicability": "APP-AI-02@1",
+          "claim_id": "AI-02",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": null,
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No reviewed mapping",
+          "requirement": "REQ-AI-02@1",
+          "scope": "ai-triage-production",
+          "source": "SRC-AIMS-PROXY@1",
+          "status": "NOT_ASSESSED"
+        },
+        {
+          "applicability": "APP-AI-03@1",
+          "claim_id": "AI-03",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": null,
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No reviewed mapping",
+          "requirement": "REQ-AI-03@1",
+          "scope": "ai-triage-production",
+          "source": "SRC-AIMS-PROXY@1",
+          "status": "NOT_ASSESSED"
+        },
+        {
+          "applicability": "APP-IS-01@1",
+          "claim_id": "IS-01",
+          "eligible_receipt": "5b40555e076b8d2aee554f15d503fb632e9c33a6721be23fbd6f6a27528d02a6",
+          "implementation": "IMP-AC-001@1",
+          "mapping": "MAP-IS-01@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-AC-001@1",
+          "reason": "Required evidence insufficient",
+          "requirement": "REQ-IS-01@1",
+          "scope": "ledger-production",
+          "source": "SRC-ISMS-PROXY@1",
+          "status": "UNKNOWN"
+        },
+        {
+          "applicability": "APP-IS-02@1",
+          "claim_id": "IS-02",
+          "eligible_receipt": "bd512eb220dbf59c5e92532f5c3f45e29ca69f5026f3a67513905ddac0b816f6",
+          "implementation": "IMP-CM-001@1",
+          "mapping": "MAP-IS-02@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-CM-001@1",
+          "reason": "Evaluated every observed in-period change",
+          "requirement": "REQ-IS-02@1",
+          "scope": "ledger-production",
+          "source": "SRC-ISMS-PROXY@1",
+          "status": "PASS"
+        },
+        {
+          "applicability": "APP-IS-03@1",
+          "claim_id": "IS-03",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": null,
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No reviewed mapping",
+          "requirement": "REQ-IS-03@1",
+          "scope": "ledger-production",
+          "source": "SRC-ISMS-PROXY@1",
+          "status": "NOT_ASSESSED"
+        },
+        {
+          "applicability": "APP-SO-01@1",
+          "claim_id": "SO-01",
+          "eligible_receipt": "5b40555e076b8d2aee554f15d503fb632e9c33a6721be23fbd6f6a27528d02a6",
+          "implementation": "IMP-AC-001@1",
+          "mapping": "MAP-SO-01@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-AC-001@1",
+          "reason": "Required evidence insufficient",
+          "requirement": "REQ-SO-01@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "UNKNOWN"
+        },
+        {
+          "applicability": "APP-SO-02@1",
+          "claim_id": "SO-02",
+          "eligible_receipt": "bd512eb220dbf59c5e92532f5c3f45e29ca69f5026f3a67513905ddac0b816f6",
+          "implementation": "IMP-CM-001@1",
+          "mapping": "MAP-SO-02@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-CM-001@1",
+          "reason": "Evaluated every observed in-period change",
+          "requirement": "REQ-SO-02@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "PASS"
+        },
+        {
+          "applicability": "APP-SO-03@1",
+          "claim_id": "SO-03",
+          "eligible_receipt": null,
+          "implementation": "IMP-CM-001@1",
+          "mapping": "MAP-SO-03@1",
+          "period": [
+            "2026-11-01T00:00:00Z",
+            "2026-12-01T00:00:00Z"
+          ],
+          "procedure": "PROC-CM-001@1",
+          "reason": "No unique current implementation/procedure and matching intact receipt",
+          "requirement": "REQ-SO-03@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "UNKNOWN"
+        },
+        {
+          "applicability": "APP-SO-04@1",
+          "claim_id": "SO-04",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": "MAP-SO-04@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "Non-equivalent relation needs an explicit scoped test",
+          "requirement": "REQ-SO-04@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "PARTIAL_NOT_ASSESSED"
+        }
+      ],
+      "contract_digest": "fce7736a3f8df5c23e3f34ed0c715f7b91e11fcb6a088536e3d468dc03db470a",
+      "eligible_claims": 4,
+      "unique_eligible_receipts": 2
+    },
+    {
+      "case": "F07",
+      "claims": [
+        {
+          "applicability": "APP-AI-01@1",
+          "claim_id": "AI-01",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": "MAP-AI-01@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No unique current implementation/procedure and matching intact receipt",
+          "requirement": "REQ-AI-01@1",
+          "scope": "ai-triage-production",
+          "source": "SRC-AIMS-PROXY@1",
+          "status": "UNKNOWN"
+        },
+        {
+          "applicability": "APP-AI-02@1",
+          "claim_id": "AI-02",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": null,
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No reviewed mapping",
+          "requirement": "REQ-AI-02@1",
+          "scope": "ai-triage-production",
+          "source": "SRC-AIMS-PROXY@1",
+          "status": "NOT_ASSESSED"
+        },
+        {
+          "applicability": "APP-AI-03@1",
+          "claim_id": "AI-03",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": null,
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No reviewed mapping",
+          "requirement": "REQ-AI-03@1",
+          "scope": "ai-triage-production",
+          "source": "SRC-AIMS-PROXY@1",
+          "status": "NOT_ASSESSED"
+        },
+        {
+          "applicability": "APP-IS-01@1",
+          "claim_id": "IS-01",
+          "eligible_receipt": "fcbe13fc861263c5764b343d2595a39629e1f9657dc04b24c600856f406abb33",
+          "implementation": "IMP-AC-001@1",
+          "mapping": "MAP-IS-01@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-AC-001@1",
+          "reason": "Required evidence insufficient",
+          "requirement": "REQ-IS-01@1",
+          "scope": "ledger-production",
+          "source": "SRC-ISMS-PROXY@1",
+          "status": "UNKNOWN"
+        },
+        {
+          "applicability": "APP-IS-02@1",
+          "claim_id": "IS-02",
+          "eligible_receipt": "e5fca56568a5043ecacb36f7a0565e556b2c184a5608e41d9c4a2f9c529bd826",
+          "implementation": "IMP-CM-001@1",
+          "mapping": "MAP-IS-02@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-CM-001@1",
+          "reason": "Evaluated every observed in-period change",
+          "requirement": "REQ-IS-02@1",
+          "scope": "ledger-production",
+          "source": "SRC-ISMS-PROXY@1",
+          "status": "PASS"
+        },
+        {
+          "applicability": "APP-IS-03@1",
+          "claim_id": "IS-03",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": null,
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No reviewed mapping",
+          "requirement": "REQ-IS-03@1",
+          "scope": "ledger-production",
+          "source": "SRC-ISMS-PROXY@1",
+          "status": "NOT_ASSESSED"
+        },
+        {
+          "applicability": "APP-SO-01@1",
+          "claim_id": "SO-01",
+          "eligible_receipt": "fcbe13fc861263c5764b343d2595a39629e1f9657dc04b24c600856f406abb33",
+          "implementation": "IMP-AC-001@1",
+          "mapping": "MAP-SO-01@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-AC-001@1",
+          "reason": "Required evidence insufficient",
+          "requirement": "REQ-SO-01@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "UNKNOWN"
+        },
+        {
+          "applicability": "APP-SO-02@1",
+          "claim_id": "SO-02",
+          "eligible_receipt": "e5fca56568a5043ecacb36f7a0565e556b2c184a5608e41d9c4a2f9c529bd826",
+          "implementation": "IMP-CM-001@1",
+          "mapping": "MAP-SO-02@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-CM-001@1",
+          "reason": "Evaluated every observed in-period change",
+          "requirement": "REQ-SO-02@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "PASS"
+        },
+        {
+          "applicability": "APP-SO-03@1",
+          "claim_id": "SO-03",
+          "eligible_receipt": null,
+          "implementation": "IMP-CM-001@1",
+          "mapping": "MAP-SO-03@1",
+          "period": [
+            "2026-11-01T00:00:00Z",
+            "2026-12-01T00:00:00Z"
+          ],
+          "procedure": "PROC-CM-001@1",
+          "reason": "No unique current implementation/procedure and matching intact receipt",
+          "requirement": "REQ-SO-03@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "UNKNOWN"
+        },
+        {
+          "applicability": "APP-SO-04@1",
+          "claim_id": "SO-04",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": "MAP-SO-04@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "Non-equivalent relation needs an explicit scoped test",
+          "requirement": "REQ-SO-04@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "PARTIAL_NOT_ASSESSED"
+        }
+      ],
+      "contract_digest": "fce7736a3f8df5c23e3f34ed0c715f7b91e11fcb6a088536e3d468dc03db470a",
+      "eligible_claims": 4,
+      "unique_eligible_receipts": 2
+    },
+    {
+      "case": "F08",
+      "claims": [
+        {
+          "applicability": "APP-AI-01@1",
+          "claim_id": "AI-01",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": "MAP-AI-01@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No unique current implementation/procedure and matching intact receipt",
+          "requirement": "REQ-AI-01@1",
+          "scope": "ai-triage-production",
+          "source": "SRC-AIMS-PROXY@1",
+          "status": "UNKNOWN"
+        },
+        {
+          "applicability": "APP-AI-02@1",
+          "claim_id": "AI-02",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": null,
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No reviewed mapping",
+          "requirement": "REQ-AI-02@1",
+          "scope": "ai-triage-production",
+          "source": "SRC-AIMS-PROXY@1",
+          "status": "NOT_ASSESSED"
+        },
+        {
+          "applicability": "APP-AI-03@1",
+          "claim_id": "AI-03",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": null,
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No reviewed mapping",
+          "requirement": "REQ-AI-03@1",
+          "scope": "ai-triage-production",
+          "source": "SRC-AIMS-PROXY@1",
+          "status": "NOT_ASSESSED"
+        },
+        {
+          "applicability": "APP-IS-01@1",
+          "claim_id": "IS-01",
+          "eligible_receipt": "8375218f515bb91ac3b59f01661e5414f6442e918dfb936a225114799270e50f",
+          "implementation": "IMP-AC-001@1",
+          "mapping": "MAP-IS-01@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-AC-001@1",
+          "reason": "Required evidence insufficient",
+          "requirement": "REQ-IS-01@1",
+          "scope": "ledger-production",
+          "source": "SRC-ISMS-PROXY@1",
+          "status": "UNKNOWN"
+        },
+        {
+          "applicability": "APP-IS-02@1",
+          "claim_id": "IS-02",
+          "eligible_receipt": "92d000aae7a252d5f10c7766c5ccbe36dfeb70748f62c143e10d0816a34d1984",
+          "implementation": "IMP-CM-001@1",
+          "mapping": "MAP-IS-02@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-CM-001@1",
+          "reason": "Evaluated every observed in-period change",
+          "requirement": "REQ-IS-02@1",
+          "scope": "ledger-production",
+          "source": "SRC-ISMS-PROXY@1",
+          "status": "PASS"
+        },
+        {
+          "applicability": "APP-IS-03@1",
+          "claim_id": "IS-03",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": null,
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No reviewed mapping",
+          "requirement": "REQ-IS-03@1",
+          "scope": "ledger-production",
+          "source": "SRC-ISMS-PROXY@1",
+          "status": "NOT_ASSESSED"
+        },
+        {
+          "applicability": "APP-SO-01@1",
+          "claim_id": "SO-01",
+          "eligible_receipt": "8375218f515bb91ac3b59f01661e5414f6442e918dfb936a225114799270e50f",
+          "implementation": "IMP-AC-001@1",
+          "mapping": "MAP-SO-01@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-AC-001@1",
+          "reason": "Required evidence insufficient",
+          "requirement": "REQ-SO-01@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "UNKNOWN"
+        },
+        {
+          "applicability": "APP-SO-02@1",
+          "claim_id": "SO-02",
+          "eligible_receipt": "92d000aae7a252d5f10c7766c5ccbe36dfeb70748f62c143e10d0816a34d1984",
+          "implementation": "IMP-CM-001@1",
+          "mapping": "MAP-SO-02@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-CM-001@1",
+          "reason": "Evaluated every observed in-period change",
+          "requirement": "REQ-SO-02@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "PASS"
+        },
+        {
+          "applicability": "APP-SO-03@1",
+          "claim_id": "SO-03",
+          "eligible_receipt": null,
+          "implementation": "IMP-CM-001@1",
+          "mapping": "MAP-SO-03@1",
+          "period": [
+            "2026-11-01T00:00:00Z",
+            "2026-12-01T00:00:00Z"
+          ],
+          "procedure": "PROC-CM-001@1",
+          "reason": "No unique current implementation/procedure and matching intact receipt",
+          "requirement": "REQ-SO-03@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "UNKNOWN"
+        },
+        {
+          "applicability": "APP-SO-04@1",
+          "claim_id": "SO-04",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": "MAP-SO-04@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "Non-equivalent relation needs an explicit scoped test",
+          "requirement": "REQ-SO-04@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "PARTIAL_NOT_ASSESSED"
+        }
+      ],
+      "contract_digest": "fce7736a3f8df5c23e3f34ed0c715f7b91e11fcb6a088536e3d468dc03db470a",
+      "eligible_claims": 4,
+      "unique_eligible_receipts": 2
+    },
+    {
+      "case": "F09",
+      "claims": [
+        {
+          "applicability": "APP-AI-01@1",
+          "claim_id": "AI-01",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": "MAP-AI-01@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No unique current implementation/procedure and matching intact receipt",
+          "requirement": "REQ-AI-01@1",
+          "scope": "ai-triage-production",
+          "source": "SRC-AIMS-PROXY@1",
+          "status": "UNKNOWN"
+        },
+        {
+          "applicability": "APP-AI-02@1",
+          "claim_id": "AI-02",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": null,
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No reviewed mapping",
+          "requirement": "REQ-AI-02@1",
+          "scope": "ai-triage-production",
+          "source": "SRC-AIMS-PROXY@1",
+          "status": "NOT_ASSESSED"
+        },
+        {
+          "applicability": "APP-AI-03@1",
+          "claim_id": "AI-03",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": null,
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No reviewed mapping",
+          "requirement": "REQ-AI-03@1",
+          "scope": "ai-triage-production",
+          "source": "SRC-AIMS-PROXY@1",
+          "status": "NOT_ASSESSED"
+        },
+        {
+          "applicability": "APP-IS-01@1",
+          "claim_id": "IS-01",
+          "eligible_receipt": "19cec477867b9faf3f9ccf30b2acb1ea5cf2c18ca98b8c0ece2b460cb2c94d63",
+          "implementation": "IMP-AC-001@1",
+          "mapping": "MAP-IS-01@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-AC-001@1",
+          "reason": "Required evidence insufficient",
+          "requirement": "REQ-IS-01@1",
+          "scope": "ledger-production",
+          "source": "SRC-ISMS-PROXY@1",
+          "status": "UNKNOWN"
+        },
+        {
+          "applicability": "APP-IS-02@1",
+          "claim_id": "IS-02",
+          "eligible_receipt": "c6bef1fa5d0b652ce2be4c9967af34f9b206f636da13b5b9257406cfadd9f4eb",
+          "implementation": "IMP-CM-001@1",
+          "mapping": "MAP-IS-02@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-CM-001@1",
+          "reason": "Evaluated every observed in-period change",
+          "requirement": "REQ-IS-02@1",
+          "scope": "ledger-production",
+          "source": "SRC-ISMS-PROXY@1",
+          "status": "PASS"
+        },
+        {
+          "applicability": "APP-IS-03@1",
+          "claim_id": "IS-03",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": null,
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No reviewed mapping",
+          "requirement": "REQ-IS-03@1",
+          "scope": "ledger-production",
+          "source": "SRC-ISMS-PROXY@1",
+          "status": "NOT_ASSESSED"
+        },
+        {
+          "applicability": "APP-SO-01@1",
+          "claim_id": "SO-01",
+          "eligible_receipt": "19cec477867b9faf3f9ccf30b2acb1ea5cf2c18ca98b8c0ece2b460cb2c94d63",
+          "implementation": "IMP-AC-001@1",
+          "mapping": "MAP-SO-01@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-AC-001@1",
+          "reason": "Required evidence insufficient",
+          "requirement": "REQ-SO-01@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "UNKNOWN"
+        },
+        {
+          "applicability": "APP-SO-02@1",
+          "claim_id": "SO-02",
+          "eligible_receipt": "c6bef1fa5d0b652ce2be4c9967af34f9b206f636da13b5b9257406cfadd9f4eb",
+          "implementation": "IMP-CM-001@1",
+          "mapping": "MAP-SO-02@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-CM-001@1",
+          "reason": "Evaluated every observed in-period change",
+          "requirement": "REQ-SO-02@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "PASS"
+        },
+        {
+          "applicability": "APP-SO-03@1",
+          "claim_id": "SO-03",
+          "eligible_receipt": null,
+          "implementation": "IMP-CM-001@1",
+          "mapping": "MAP-SO-03@1",
+          "period": [
+            "2026-11-01T00:00:00Z",
+            "2026-12-01T00:00:00Z"
+          ],
+          "procedure": "PROC-CM-001@1",
+          "reason": "No unique current implementation/procedure and matching intact receipt",
+          "requirement": "REQ-SO-03@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "UNKNOWN"
+        },
+        {
+          "applicability": "APP-SO-04@1",
+          "claim_id": "SO-04",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": "MAP-SO-04@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "Non-equivalent relation needs an explicit scoped test",
+          "requirement": "REQ-SO-04@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "PARTIAL_NOT_ASSESSED"
+        }
+      ],
+      "contract_digest": "fce7736a3f8df5c23e3f34ed0c715f7b91e11fcb6a088536e3d468dc03db470a",
+      "eligible_claims": 4,
+      "unique_eligible_receipts": 2
+    },
+    {
+      "case": "F10",
+      "claims": [
+        {
+          "applicability": "APP-AI-01@1",
+          "claim_id": "AI-01",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": "MAP-AI-01@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No unique current implementation/procedure and matching intact receipt",
+          "requirement": "REQ-AI-01@1",
+          "scope": "ai-triage-production",
+          "source": "SRC-AIMS-PROXY@1",
+          "status": "UNKNOWN"
+        },
+        {
+          "applicability": "APP-AI-02@1",
+          "claim_id": "AI-02",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": null,
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No reviewed mapping",
+          "requirement": "REQ-AI-02@1",
+          "scope": "ai-triage-production",
+          "source": "SRC-AIMS-PROXY@1",
+          "status": "NOT_ASSESSED"
+        },
+        {
+          "applicability": "APP-AI-03@1",
+          "claim_id": "AI-03",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": null,
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No reviewed mapping",
+          "requirement": "REQ-AI-03@1",
+          "scope": "ai-triage-production",
+          "source": "SRC-AIMS-PROXY@1",
+          "status": "NOT_ASSESSED"
+        },
+        {
+          "applicability": "APP-IS-01@1",
+          "claim_id": "IS-01",
+          "eligible_receipt": "217a4e1deb450880d6fc7bc546e7ccbfd5cdc2628d028f658f69b7fc4db19c62",
+          "implementation": "IMP-AC-001@1",
+          "mapping": "MAP-IS-01@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-AC-001@1",
+          "reason": "Reconciled eligible privileged human accounts",
+          "requirement": "REQ-IS-01@1",
+          "scope": "ledger-production",
+          "source": "SRC-ISMS-PROXY@1",
+          "status": "PASS"
+        },
+        {
+          "applicability": "APP-IS-02@1",
+          "claim_id": "IS-02",
+          "eligible_receipt": "aa8ded52be1cac33e879ca062dc8d2c1b1ce330d2c71b08c284ca3b9b0d0e574",
+          "implementation": "IMP-CM-001@1",
+          "mapping": "MAP-IS-02@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-CM-001@1",
+          "reason": "Required evidence insufficient",
+          "requirement": "REQ-IS-02@1",
+          "scope": "ledger-production",
+          "source": "SRC-ISMS-PROXY@1",
+          "status": "UNKNOWN"
+        },
+        {
+          "applicability": "APP-IS-03@1",
+          "claim_id": "IS-03",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": null,
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No reviewed mapping",
+          "requirement": "REQ-IS-03@1",
+          "scope": "ledger-production",
+          "source": "SRC-ISMS-PROXY@1",
+          "status": "NOT_ASSESSED"
+        },
+        {
+          "applicability": "APP-SO-01@1",
+          "claim_id": "SO-01",
+          "eligible_receipt": "217a4e1deb450880d6fc7bc546e7ccbfd5cdc2628d028f658f69b7fc4db19c62",
+          "implementation": "IMP-AC-001@1",
+          "mapping": "MAP-SO-01@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-AC-001@1",
+          "reason": "Reconciled eligible privileged human accounts",
+          "requirement": "REQ-SO-01@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "PASS"
+        },
+        {
+          "applicability": "APP-SO-02@1",
+          "claim_id": "SO-02",
+          "eligible_receipt": "aa8ded52be1cac33e879ca062dc8d2c1b1ce330d2c71b08c284ca3b9b0d0e574",
+          "implementation": "IMP-CM-001@1",
+          "mapping": "MAP-SO-02@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-CM-001@1",
+          "reason": "Required evidence insufficient",
+          "requirement": "REQ-SO-02@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "UNKNOWN"
+        },
+        {
+          "applicability": "APP-SO-03@1",
+          "claim_id": "SO-03",
+          "eligible_receipt": null,
+          "implementation": "IMP-CM-001@1",
+          "mapping": "MAP-SO-03@1",
+          "period": [
+            "2026-11-01T00:00:00Z",
+            "2026-12-01T00:00:00Z"
+          ],
+          "procedure": "PROC-CM-001@1",
+          "reason": "No unique current implementation/procedure and matching intact receipt",
+          "requirement": "REQ-SO-03@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "UNKNOWN"
+        },
+        {
+          "applicability": "APP-SO-04@1",
+          "claim_id": "SO-04",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": "MAP-SO-04@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "Non-equivalent relation needs an explicit scoped test",
+          "requirement": "REQ-SO-04@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "PARTIAL_NOT_ASSESSED"
+        }
+      ],
+      "contract_digest": "fce7736a3f8df5c23e3f34ed0c715f7b91e11fcb6a088536e3d468dc03db470a",
+      "eligible_claims": 4,
+      "unique_eligible_receipts": 2
+    },
+    {
+      "case": "F11",
+      "claims": [
+        {
+          "applicability": "APP-AI-01@1",
+          "claim_id": "AI-01",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": "MAP-AI-01@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No unique current implementation/procedure and matching intact receipt",
+          "requirement": "REQ-AI-01@1",
+          "scope": "ai-triage-production",
+          "source": "SRC-AIMS-PROXY@1",
+          "status": "UNKNOWN"
+        },
+        {
+          "applicability": "APP-AI-02@1",
+          "claim_id": "AI-02",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": null,
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No reviewed mapping",
+          "requirement": "REQ-AI-02@1",
+          "scope": "ai-triage-production",
+          "source": "SRC-AIMS-PROXY@1",
+          "status": "NOT_ASSESSED"
+        },
+        {
+          "applicability": "APP-AI-03@1",
+          "claim_id": "AI-03",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": null,
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No reviewed mapping",
+          "requirement": "REQ-AI-03@1",
+          "scope": "ai-triage-production",
+          "source": "SRC-AIMS-PROXY@1",
+          "status": "NOT_ASSESSED"
+        },
+        {
+          "applicability": "APP-IS-01@1",
+          "claim_id": "IS-01",
+          "eligible_receipt": "9b738d950c55b38101f3a3756c96ec5671015639f71f0cd9c0f5e7e4f6c13087",
+          "implementation": "IMP-AC-001@1",
+          "mapping": "MAP-IS-01@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-AC-001@1",
+          "reason": "Reconciled eligible privileged human accounts",
+          "requirement": "REQ-IS-01@1",
+          "scope": "ledger-production",
+          "source": "SRC-ISMS-PROXY@1",
+          "status": "PASS"
+        },
+        {
+          "applicability": "APP-IS-02@1",
+          "claim_id": "IS-02",
+          "eligible_receipt": "420e1638b1c7a1de623999c2841df8eda75bbc707cc4b2d097ea2c28756fff3e",
+          "implementation": "IMP-CM-001@1",
+          "mapping": "MAP-IS-02@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-CM-001@1",
+          "reason": "Evaluated every observed in-period change",
+          "requirement": "REQ-IS-02@1",
+          "scope": "ledger-production",
+          "source": "SRC-ISMS-PROXY@1",
+          "status": "EXCEPTION"
+        },
+        {
+          "applicability": "APP-IS-03@1",
+          "claim_id": "IS-03",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": null,
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No reviewed mapping",
+          "requirement": "REQ-IS-03@1",
+          "scope": "ledger-production",
+          "source": "SRC-ISMS-PROXY@1",
+          "status": "NOT_ASSESSED"
+        },
+        {
+          "applicability": "APP-SO-01@1",
+          "claim_id": "SO-01",
+          "eligible_receipt": "9b738d950c55b38101f3a3756c96ec5671015639f71f0cd9c0f5e7e4f6c13087",
+          "implementation": "IMP-AC-001@1",
+          "mapping": "MAP-SO-01@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-AC-001@1",
+          "reason": "Reconciled eligible privileged human accounts",
+          "requirement": "REQ-SO-01@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "PASS"
+        },
+        {
+          "applicability": "APP-SO-02@1",
+          "claim_id": "SO-02",
+          "eligible_receipt": "420e1638b1c7a1de623999c2841df8eda75bbc707cc4b2d097ea2c28756fff3e",
+          "implementation": "IMP-CM-001@1",
+          "mapping": "MAP-SO-02@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-CM-001@1",
+          "reason": "Evaluated every observed in-period change",
+          "requirement": "REQ-SO-02@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "EXCEPTION"
+        },
+        {
+          "applicability": "APP-SO-03@1",
+          "claim_id": "SO-03",
+          "eligible_receipt": null,
+          "implementation": "IMP-CM-001@1",
+          "mapping": "MAP-SO-03@1",
+          "period": [
+            "2026-11-01T00:00:00Z",
+            "2026-12-01T00:00:00Z"
+          ],
+          "procedure": "PROC-CM-001@1",
+          "reason": "No unique current implementation/procedure and matching intact receipt",
+          "requirement": "REQ-SO-03@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "UNKNOWN"
+        },
+        {
+          "applicability": "APP-SO-04@1",
+          "claim_id": "SO-04",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": "MAP-SO-04@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "Non-equivalent relation needs an explicit scoped test",
+          "requirement": "REQ-SO-04@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "PARTIAL_NOT_ASSESSED"
+        }
+      ],
+      "contract_digest": "fce7736a3f8df5c23e3f34ed0c715f7b91e11fcb6a088536e3d468dc03db470a",
+      "eligible_claims": 4,
+      "unique_eligible_receipts": 2
+    },
+    {
+      "case": "F12",
+      "claims": [
+        {
+          "applicability": "APP-AI-01@1",
+          "claim_id": "AI-01",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": "MAP-AI-01@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No unique current implementation/procedure and matching intact receipt",
+          "requirement": "REQ-AI-01@1",
+          "scope": "ai-triage-production",
+          "source": "SRC-AIMS-PROXY@1",
+          "status": "UNKNOWN"
+        },
+        {
+          "applicability": "APP-AI-02@1",
+          "claim_id": "AI-02",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": null,
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No reviewed mapping",
+          "requirement": "REQ-AI-02@1",
+          "scope": "ai-triage-production",
+          "source": "SRC-AIMS-PROXY@1",
+          "status": "NOT_ASSESSED"
+        },
+        {
+          "applicability": "APP-AI-03@1",
+          "claim_id": "AI-03",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": null,
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No reviewed mapping",
+          "requirement": "REQ-AI-03@1",
+          "scope": "ai-triage-production",
+          "source": "SRC-AIMS-PROXY@1",
+          "status": "NOT_ASSESSED"
+        },
+        {
+          "applicability": "APP-IS-01@1",
+          "claim_id": "IS-01",
+          "eligible_receipt": "d0582977fbabfd230ead3ca888b0b9c218269638d050682df4340494b57a5c69",
+          "implementation": "IMP-AC-001@1",
+          "mapping": "MAP-IS-01@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-AC-001@1",
+          "reason": "Reconciled eligible privileged human accounts",
+          "requirement": "REQ-IS-01@1",
+          "scope": "ledger-production",
+          "source": "SRC-ISMS-PROXY@1",
+          "status": "PASS"
+        },
+        {
+          "applicability": "APP-IS-02@1",
+          "claim_id": "IS-02",
+          "eligible_receipt": "ba964726c72037c4804091f43fade63913fa7d69034d2410a6f279855df6bb4e",
+          "implementation": "IMP-CM-001@1",
+          "mapping": "MAP-IS-02@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-CM-001@1",
+          "reason": "Evaluated every observed in-period change",
+          "requirement": "REQ-IS-02@1",
+          "scope": "ledger-production",
+          "source": "SRC-ISMS-PROXY@1",
+          "status": "FAIL"
+        },
+        {
+          "applicability": "APP-IS-03@1",
+          "claim_id": "IS-03",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": null,
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No reviewed mapping",
+          "requirement": "REQ-IS-03@1",
+          "scope": "ledger-production",
+          "source": "SRC-ISMS-PROXY@1",
+          "status": "NOT_ASSESSED"
+        },
+        {
+          "applicability": "APP-SO-01@1",
+          "claim_id": "SO-01",
+          "eligible_receipt": "d0582977fbabfd230ead3ca888b0b9c218269638d050682df4340494b57a5c69",
+          "implementation": "IMP-AC-001@1",
+          "mapping": "MAP-SO-01@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-AC-001@1",
+          "reason": "Reconciled eligible privileged human accounts",
+          "requirement": "REQ-SO-01@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "PASS"
+        },
+        {
+          "applicability": "APP-SO-02@1",
+          "claim_id": "SO-02",
+          "eligible_receipt": "ba964726c72037c4804091f43fade63913fa7d69034d2410a6f279855df6bb4e",
+          "implementation": "IMP-CM-001@1",
+          "mapping": "MAP-SO-02@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-CM-001@1",
+          "reason": "Evaluated every observed in-period change",
+          "requirement": "REQ-SO-02@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "FAIL"
+        },
+        {
+          "applicability": "APP-SO-03@1",
+          "claim_id": "SO-03",
+          "eligible_receipt": null,
+          "implementation": "IMP-CM-001@1",
+          "mapping": "MAP-SO-03@1",
+          "period": [
+            "2026-11-01T00:00:00Z",
+            "2026-12-01T00:00:00Z"
+          ],
+          "procedure": "PROC-CM-001@1",
+          "reason": "No unique current implementation/procedure and matching intact receipt",
+          "requirement": "REQ-SO-03@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "UNKNOWN"
+        },
+        {
+          "applicability": "APP-SO-04@1",
+          "claim_id": "SO-04",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": "MAP-SO-04@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "Non-equivalent relation needs an explicit scoped test",
+          "requirement": "REQ-SO-04@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "PARTIAL_NOT_ASSESSED"
+        }
+      ],
+      "contract_digest": "fce7736a3f8df5c23e3f34ed0c715f7b91e11fcb6a088536e3d468dc03db470a",
+      "eligible_claims": 4,
+      "unique_eligible_receipts": 2
+    },
+    {
+      "case": "F13",
+      "claims": [
+        {
+          "applicability": "APP-AI-01@1",
+          "claim_id": "AI-01",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": "MAP-AI-01@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No unique current implementation/procedure and matching intact receipt",
+          "requirement": "REQ-AI-01@1",
+          "scope": "ai-triage-production",
+          "source": "SRC-AIMS-PROXY@1",
+          "status": "UNKNOWN"
+        },
+        {
+          "applicability": "APP-AI-02@1",
+          "claim_id": "AI-02",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": null,
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No reviewed mapping",
+          "requirement": "REQ-AI-02@1",
+          "scope": "ai-triage-production",
+          "source": "SRC-AIMS-PROXY@1",
+          "status": "NOT_ASSESSED"
+        },
+        {
+          "applicability": "APP-AI-03@1",
+          "claim_id": "AI-03",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": null,
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No reviewed mapping",
+          "requirement": "REQ-AI-03@1",
+          "scope": "ai-triage-production",
+          "source": "SRC-AIMS-PROXY@1",
+          "status": "NOT_ASSESSED"
+        },
+        {
+          "applicability": "APP-IS-01@1",
+          "claim_id": "IS-01",
+          "eligible_receipt": "860853cba61155a0472750f1e73eb20f3ba21c53bb68fa47f290637f072a665d",
+          "implementation": "IMP-AC-001@1",
+          "mapping": "MAP-IS-01@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-AC-001@1",
+          "reason": "Required evidence insufficient",
+          "requirement": "REQ-IS-01@1",
+          "scope": "ledger-production",
+          "source": "SRC-ISMS-PROXY@1",
+          "status": "UNKNOWN"
+        },
+        {
+          "applicability": "APP-IS-02@1",
+          "claim_id": "IS-02",
+          "eligible_receipt": "ca17179b3e6174ab06bebd5cd0b821142703663e4d44c482fcd5c9b956c47563",
+          "implementation": "IMP-CM-001@1",
+          "mapping": "MAP-IS-02@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-CM-001@1",
+          "reason": "Evaluated every observed in-period change",
+          "requirement": "REQ-IS-02@1",
+          "scope": "ledger-production",
+          "source": "SRC-ISMS-PROXY@1",
+          "status": "PASS"
+        },
+        {
+          "applicability": "APP-IS-03@1",
+          "claim_id": "IS-03",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": null,
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No reviewed mapping",
+          "requirement": "REQ-IS-03@1",
+          "scope": "ledger-production",
+          "source": "SRC-ISMS-PROXY@1",
+          "status": "NOT_ASSESSED"
+        },
+        {
+          "applicability": "APP-SO-01@1",
+          "claim_id": "SO-01",
+          "eligible_receipt": "860853cba61155a0472750f1e73eb20f3ba21c53bb68fa47f290637f072a665d",
+          "implementation": "IMP-AC-001@1",
+          "mapping": "MAP-SO-01@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-AC-001@1",
+          "reason": "Required evidence insufficient",
+          "requirement": "REQ-SO-01@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "UNKNOWN"
+        },
+        {
+          "applicability": "APP-SO-02@1",
+          "claim_id": "SO-02",
+          "eligible_receipt": "ca17179b3e6174ab06bebd5cd0b821142703663e4d44c482fcd5c9b956c47563",
+          "implementation": "IMP-CM-001@1",
+          "mapping": "MAP-SO-02@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-CM-001@1",
+          "reason": "Evaluated every observed in-period change",
+          "requirement": "REQ-SO-02@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "PASS"
+        },
+        {
+          "applicability": "APP-SO-03@1",
+          "claim_id": "SO-03",
+          "eligible_receipt": null,
+          "implementation": "IMP-CM-001@1",
+          "mapping": "MAP-SO-03@1",
+          "period": [
+            "2026-11-01T00:00:00Z",
+            "2026-12-01T00:00:00Z"
+          ],
+          "procedure": "PROC-CM-001@1",
+          "reason": "No unique current implementation/procedure and matching intact receipt",
+          "requirement": "REQ-SO-03@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "UNKNOWN"
+        },
+        {
+          "applicability": "APP-SO-04@1",
+          "claim_id": "SO-04",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": "MAP-SO-04@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "Non-equivalent relation needs an explicit scoped test",
+          "requirement": "REQ-SO-04@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "PARTIAL_NOT_ASSESSED"
+        }
+      ],
+      "contract_digest": "fce7736a3f8df5c23e3f34ed0c715f7b91e11fcb6a088536e3d468dc03db470a",
+      "eligible_claims": 4,
+      "unique_eligible_receipts": 2
+    },
+    {
+      "case": "F14",
+      "claims": [
+        {
+          "applicability": "APP-AI-01@1",
+          "claim_id": "AI-01",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": "MAP-AI-01@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No unique current implementation/procedure and matching intact receipt",
+          "requirement": "REQ-AI-01@1",
+          "scope": "ai-triage-production",
+          "source": "SRC-AIMS-PROXY@1",
+          "status": "UNKNOWN"
+        },
+        {
+          "applicability": "APP-AI-02@1",
+          "claim_id": "AI-02",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": null,
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No reviewed mapping",
+          "requirement": "REQ-AI-02@1",
+          "scope": "ai-triage-production",
+          "source": "SRC-AIMS-PROXY@1",
+          "status": "NOT_ASSESSED"
+        },
+        {
+          "applicability": "APP-AI-03@1",
+          "claim_id": "AI-03",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": null,
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No reviewed mapping",
+          "requirement": "REQ-AI-03@1",
+          "scope": "ai-triage-production",
+          "source": "SRC-AIMS-PROXY@1",
+          "status": "NOT_ASSESSED"
+        },
+        {
+          "applicability": "APP-IS-01@1",
+          "claim_id": "IS-01",
+          "eligible_receipt": "6863f2ba3a16e98d976a45baa6b4e405e347c5aaab45e86f92902db1f22d0413",
+          "implementation": "IMP-AC-001@1",
+          "mapping": "MAP-IS-01@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-AC-001@1",
+          "reason": "Reconciled eligible privileged human accounts",
+          "requirement": "REQ-IS-01@1",
+          "scope": "ledger-production",
+          "source": "SRC-ISMS-PROXY@1",
+          "status": "PASS"
+        },
+        {
+          "applicability": "APP-IS-02@1",
+          "claim_id": "IS-02",
+          "eligible_receipt": "5c01a80f50dceaf59b295625acd5ab3361c67581c56198bfa2dbac034a289de7",
+          "implementation": "IMP-CM-001@1",
+          "mapping": "MAP-IS-02@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-CM-001@1",
+          "reason": "Evaluated every observed in-period change",
+          "requirement": "REQ-IS-02@1",
+          "scope": "ledger-production",
+          "source": "SRC-ISMS-PROXY@1",
+          "status": "FAIL"
+        },
+        {
+          "applicability": "APP-IS-03@1",
+          "claim_id": "IS-03",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": null,
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No reviewed mapping",
+          "requirement": "REQ-IS-03@1",
+          "scope": "ledger-production",
+          "source": "SRC-ISMS-PROXY@1",
+          "status": "NOT_ASSESSED"
+        },
+        {
+          "applicability": "APP-SO-01@1",
+          "claim_id": "SO-01",
+          "eligible_receipt": "6863f2ba3a16e98d976a45baa6b4e405e347c5aaab45e86f92902db1f22d0413",
+          "implementation": "IMP-AC-001@1",
+          "mapping": "MAP-SO-01@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-AC-001@1",
+          "reason": "Reconciled eligible privileged human accounts",
+          "requirement": "REQ-SO-01@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "PASS"
+        },
+        {
+          "applicability": "APP-SO-02@1",
+          "claim_id": "SO-02",
+          "eligible_receipt": "5c01a80f50dceaf59b295625acd5ab3361c67581c56198bfa2dbac034a289de7",
+          "implementation": "IMP-CM-001@1",
+          "mapping": "MAP-SO-02@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-CM-001@1",
+          "reason": "Evaluated every observed in-period change",
+          "requirement": "REQ-SO-02@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "FAIL"
+        },
+        {
+          "applicability": "APP-SO-03@1",
+          "claim_id": "SO-03",
+          "eligible_receipt": null,
+          "implementation": "IMP-CM-001@1",
+          "mapping": "MAP-SO-03@1",
+          "period": [
+            "2026-11-01T00:00:00Z",
+            "2026-12-01T00:00:00Z"
+          ],
+          "procedure": "PROC-CM-001@1",
+          "reason": "No unique current implementation/procedure and matching intact receipt",
+          "requirement": "REQ-SO-03@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "UNKNOWN"
+        },
+        {
+          "applicability": "APP-SO-04@1",
+          "claim_id": "SO-04",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": "MAP-SO-04@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "Non-equivalent relation needs an explicit scoped test",
+          "requirement": "REQ-SO-04@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "PARTIAL_NOT_ASSESSED"
+        }
+      ],
+      "contract_digest": "fce7736a3f8df5c23e3f34ed0c715f7b91e11fcb6a088536e3d468dc03db470a",
+      "eligible_claims": 4,
+      "unique_eligible_receipts": 2
+    },
+    {
+      "case": "F15",
+      "claims": [
+        {
+          "applicability": "APP-AI-01@1",
+          "claim_id": "AI-01",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": "MAP-AI-01@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No unique current implementation/procedure and matching intact receipt",
+          "requirement": "REQ-AI-01@1",
+          "scope": "ai-triage-production",
+          "source": "SRC-AIMS-PROXY@1",
+          "status": "UNKNOWN"
+        },
+        {
+          "applicability": "APP-AI-02@1",
+          "claim_id": "AI-02",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": null,
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No reviewed mapping",
+          "requirement": "REQ-AI-02@1",
+          "scope": "ai-triage-production",
+          "source": "SRC-AIMS-PROXY@1",
+          "status": "NOT_ASSESSED"
+        },
+        {
+          "applicability": "APP-AI-03@1",
+          "claim_id": "AI-03",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": null,
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No reviewed mapping",
+          "requirement": "REQ-AI-03@1",
+          "scope": "ai-triage-production",
+          "source": "SRC-AIMS-PROXY@1",
+          "status": "NOT_ASSESSED"
+        },
+        {
+          "applicability": "APP-IS-01@1",
+          "claim_id": "IS-01",
+          "eligible_receipt": "1a42b59d8c52f52416d6122dffcbcb0e8ab669558e56f368aa7e36c53b6183d1",
+          "implementation": "IMP-AC-001@1",
+          "mapping": "MAP-IS-01@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-AC-001@1",
+          "reason": "Reconciled eligible privileged human accounts",
+          "requirement": "REQ-IS-01@1",
+          "scope": "ledger-production",
+          "source": "SRC-ISMS-PROXY@1",
+          "status": "FAIL"
+        },
+        {
+          "applicability": "APP-IS-02@1",
+          "claim_id": "IS-02",
+          "eligible_receipt": "0325fc892d62bdf9c81f5cb6a03b14a4f1d73d56377becec009dfccfeb86d596",
+          "implementation": "IMP-CM-001@1",
+          "mapping": "MAP-IS-02@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-CM-001@1",
+          "reason": "Evaluated every observed in-period change",
+          "requirement": "REQ-IS-02@1",
+          "scope": "ledger-production",
+          "source": "SRC-ISMS-PROXY@1",
+          "status": "PASS"
+        },
+        {
+          "applicability": "APP-IS-03@1",
+          "claim_id": "IS-03",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": null,
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No reviewed mapping",
+          "requirement": "REQ-IS-03@1",
+          "scope": "ledger-production",
+          "source": "SRC-ISMS-PROXY@1",
+          "status": "NOT_ASSESSED"
+        },
+        {
+          "applicability": "APP-SO-01@1",
+          "claim_id": "SO-01",
+          "eligible_receipt": "1a42b59d8c52f52416d6122dffcbcb0e8ab669558e56f368aa7e36c53b6183d1",
+          "implementation": "IMP-AC-001@1",
+          "mapping": "MAP-SO-01@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-AC-001@1",
+          "reason": "Reconciled eligible privileged human accounts",
+          "requirement": "REQ-SO-01@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "FAIL"
+        },
+        {
+          "applicability": "APP-SO-02@1",
+          "claim_id": "SO-02",
+          "eligible_receipt": "0325fc892d62bdf9c81f5cb6a03b14a4f1d73d56377becec009dfccfeb86d596",
+          "implementation": "IMP-CM-001@1",
+          "mapping": "MAP-SO-02@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-CM-001@1",
+          "reason": "Evaluated every observed in-period change",
+          "requirement": "REQ-SO-02@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "PASS"
+        },
+        {
+          "applicability": "APP-SO-03@1",
+          "claim_id": "SO-03",
+          "eligible_receipt": null,
+          "implementation": "IMP-CM-001@1",
+          "mapping": "MAP-SO-03@1",
+          "period": [
+            "2026-11-01T00:00:00Z",
+            "2026-12-01T00:00:00Z"
+          ],
+          "procedure": "PROC-CM-001@1",
+          "reason": "No unique current implementation/procedure and matching intact receipt",
+          "requirement": "REQ-SO-03@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "UNKNOWN"
+        },
+        {
+          "applicability": "APP-SO-04@1",
+          "claim_id": "SO-04",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": "MAP-SO-04@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "Non-equivalent relation needs an explicit scoped test",
+          "requirement": "REQ-SO-04@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "PARTIAL_NOT_ASSESSED"
+        }
+      ],
+      "contract_digest": "fce7736a3f8df5c23e3f34ed0c715f7b91e11fcb6a088536e3d468dc03db470a",
+      "eligible_claims": 4,
+      "unique_eligible_receipts": 2
+    },
+    {
+      "case": "F16",
+      "claims": [
+        {
+          "applicability": "APP-AI-01@1",
+          "claim_id": "AI-01",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": "MAP-AI-01@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No unique current implementation/procedure and matching intact receipt",
+          "requirement": "REQ-AI-01@1",
+          "scope": "ai-triage-production",
+          "source": "SRC-AIMS-PROXY@1",
+          "status": "UNKNOWN"
+        },
+        {
+          "applicability": "APP-AI-02@1",
+          "claim_id": "AI-02",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": null,
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No reviewed mapping",
+          "requirement": "REQ-AI-02@1",
+          "scope": "ai-triage-production",
+          "source": "SRC-AIMS-PROXY@1",
+          "status": "NOT_ASSESSED"
+        },
+        {
+          "applicability": "APP-AI-03@1",
+          "claim_id": "AI-03",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": null,
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No reviewed mapping",
+          "requirement": "REQ-AI-03@1",
+          "scope": "ai-triage-production",
+          "source": "SRC-AIMS-PROXY@1",
+          "status": "NOT_ASSESSED"
+        },
+        {
+          "applicability": "APP-IS-01@1",
+          "claim_id": "IS-01",
+          "eligible_receipt": "d8e1972c95e79c07d9f4c1e6902cbc7f3d5d98bbb14ffff03bc027a7c7df13ff",
+          "implementation": "IMP-AC-001@1",
+          "mapping": "MAP-IS-01@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-AC-001@1",
+          "reason": "Reconciled eligible privileged human accounts",
+          "requirement": "REQ-IS-01@1",
+          "scope": "ledger-production",
+          "source": "SRC-ISMS-PROXY@1",
+          "status": "PASS"
+        },
+        {
+          "applicability": "APP-IS-02@1",
+          "claim_id": "IS-02",
+          "eligible_receipt": "a94cb88c39a1c1351a1bea392ce303403ea721686afabf1e19b7f9cf6fac02d6",
+          "implementation": "IMP-CM-001@1",
+          "mapping": "MAP-IS-02@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-CM-001@1",
+          "reason": "Required evidence insufficient",
+          "requirement": "REQ-IS-02@1",
+          "scope": "ledger-production",
+          "source": "SRC-ISMS-PROXY@1",
+          "status": "UNKNOWN"
+        },
+        {
+          "applicability": "APP-IS-03@1",
+          "claim_id": "IS-03",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": null,
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No reviewed mapping",
+          "requirement": "REQ-IS-03@1",
+          "scope": "ledger-production",
+          "source": "SRC-ISMS-PROXY@1",
+          "status": "NOT_ASSESSED"
+        },
+        {
+          "applicability": "APP-SO-01@1",
+          "claim_id": "SO-01",
+          "eligible_receipt": "d8e1972c95e79c07d9f4c1e6902cbc7f3d5d98bbb14ffff03bc027a7c7df13ff",
+          "implementation": "IMP-AC-001@1",
+          "mapping": "MAP-SO-01@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-AC-001@1",
+          "reason": "Reconciled eligible privileged human accounts",
+          "requirement": "REQ-SO-01@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "PASS"
+        },
+        {
+          "applicability": "APP-SO-02@1",
+          "claim_id": "SO-02",
+          "eligible_receipt": "a94cb88c39a1c1351a1bea392ce303403ea721686afabf1e19b7f9cf6fac02d6",
+          "implementation": "IMP-CM-001@1",
+          "mapping": "MAP-SO-02@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-CM-001@1",
+          "reason": "Required evidence insufficient",
+          "requirement": "REQ-SO-02@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "UNKNOWN"
+        },
+        {
+          "applicability": "APP-SO-03@1",
+          "claim_id": "SO-03",
+          "eligible_receipt": null,
+          "implementation": "IMP-CM-001@1",
+          "mapping": "MAP-SO-03@1",
+          "period": [
+            "2026-11-01T00:00:00Z",
+            "2026-12-01T00:00:00Z"
+          ],
+          "procedure": "PROC-CM-001@1",
+          "reason": "No unique current implementation/procedure and matching intact receipt",
+          "requirement": "REQ-SO-03@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "UNKNOWN"
+        },
+        {
+          "applicability": "APP-SO-04@1",
+          "claim_id": "SO-04",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": "MAP-SO-04@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "Non-equivalent relation needs an explicit scoped test",
+          "requirement": "REQ-SO-04@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "PARTIAL_NOT_ASSESSED"
+        }
+      ],
+      "contract_digest": "fce7736a3f8df5c23e3f34ed0c715f7b91e11fcb6a088536e3d468dc03db470a",
+      "eligible_claims": 4,
+      "unique_eligible_receipts": 2
+    },
+    {
+      "case": "F17",
+      "claims": [
+        {
+          "applicability": "APP-AI-01@1",
+          "claim_id": "AI-01",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": "MAP-AI-01@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No unique current implementation/procedure and matching intact receipt",
+          "requirement": "REQ-AI-01@1",
+          "scope": "ai-triage-production",
+          "source": "SRC-AIMS-PROXY@1",
+          "status": "UNKNOWN"
+        },
+        {
+          "applicability": "APP-AI-02@1",
+          "claim_id": "AI-02",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": null,
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No reviewed mapping",
+          "requirement": "REQ-AI-02@1",
+          "scope": "ai-triage-production",
+          "source": "SRC-AIMS-PROXY@1",
+          "status": "NOT_ASSESSED"
+        },
+        {
+          "applicability": "APP-AI-03@1",
+          "claim_id": "AI-03",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": null,
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No reviewed mapping",
+          "requirement": "REQ-AI-03@1",
+          "scope": "ai-triage-production",
+          "source": "SRC-AIMS-PROXY@1",
+          "status": "NOT_ASSESSED"
+        },
+        {
+          "applicability": "APP-IS-01@1",
+          "claim_id": "IS-01",
+          "eligible_receipt": "febcba725311e8d08ceff8fea1cdbc5405022a16de197d1a2387644667f58e59",
+          "implementation": "IMP-AC-001@1",
+          "mapping": "MAP-IS-01@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-AC-001@1",
+          "reason": "Required evidence insufficient",
+          "requirement": "REQ-IS-01@1",
+          "scope": "ledger-production",
+          "source": "SRC-ISMS-PROXY@1",
+          "status": "UNKNOWN"
+        },
+        {
+          "applicability": "APP-IS-02@1",
+          "claim_id": "IS-02",
+          "eligible_receipt": "6ca97639cf4935eaca96f14ec20101171e7d37ebaaf8e302d7a3469767116921",
+          "implementation": "IMP-CM-001@1",
+          "mapping": "MAP-IS-02@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-CM-001@1",
+          "reason": "Evaluated every observed in-period change",
+          "requirement": "REQ-IS-02@1",
+          "scope": "ledger-production",
+          "source": "SRC-ISMS-PROXY@1",
+          "status": "PASS"
+        },
+        {
+          "applicability": "APP-IS-03@1",
+          "claim_id": "IS-03",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": null,
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No reviewed mapping",
+          "requirement": "REQ-IS-03@1",
+          "scope": "ledger-production",
+          "source": "SRC-ISMS-PROXY@1",
+          "status": "NOT_ASSESSED"
+        },
+        {
+          "applicability": "APP-SO-01@1",
+          "claim_id": "SO-01",
+          "eligible_receipt": "febcba725311e8d08ceff8fea1cdbc5405022a16de197d1a2387644667f58e59",
+          "implementation": "IMP-AC-001@1",
+          "mapping": "MAP-SO-01@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-AC-001@1",
+          "reason": "Required evidence insufficient",
+          "requirement": "REQ-SO-01@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "UNKNOWN"
+        },
+        {
+          "applicability": "APP-SO-02@1",
+          "claim_id": "SO-02",
+          "eligible_receipt": "6ca97639cf4935eaca96f14ec20101171e7d37ebaaf8e302d7a3469767116921",
+          "implementation": "IMP-CM-001@1",
+          "mapping": "MAP-SO-02@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-CM-001@1",
+          "reason": "Evaluated every observed in-period change",
+          "requirement": "REQ-SO-02@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "PASS"
+        },
+        {
+          "applicability": "APP-SO-03@1",
+          "claim_id": "SO-03",
+          "eligible_receipt": null,
+          "implementation": "IMP-CM-001@1",
+          "mapping": "MAP-SO-03@1",
+          "period": [
+            "2026-11-01T00:00:00Z",
+            "2026-12-01T00:00:00Z"
+          ],
+          "procedure": "PROC-CM-001@1",
+          "reason": "No unique current implementation/procedure and matching intact receipt",
+          "requirement": "REQ-SO-03@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "UNKNOWN"
+        },
+        {
+          "applicability": "APP-SO-04@1",
+          "claim_id": "SO-04",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": "MAP-SO-04@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "Non-equivalent relation needs an explicit scoped test",
+          "requirement": "REQ-SO-04@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "PARTIAL_NOT_ASSESSED"
+        }
+      ],
+      "contract_digest": "fce7736a3f8df5c23e3f34ed0c715f7b91e11fcb6a088536e3d468dc03db470a",
+      "eligible_claims": 4,
+      "unique_eligible_receipts": 2
+    },
+    {
+      "case": "F18",
+      "claims": [
+        {
+          "applicability": "APP-AI-01@1",
+          "claim_id": "AI-01",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": "MAP-AI-01@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No unique current implementation/procedure and matching intact receipt",
+          "requirement": "REQ-AI-01@1",
+          "scope": "ai-triage-production",
+          "source": "SRC-AIMS-PROXY@1",
+          "status": "UNKNOWN"
+        },
+        {
+          "applicability": "APP-AI-02@1",
+          "claim_id": "AI-02",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": null,
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No reviewed mapping",
+          "requirement": "REQ-AI-02@1",
+          "scope": "ai-triage-production",
+          "source": "SRC-AIMS-PROXY@1",
+          "status": "NOT_ASSESSED"
+        },
+        {
+          "applicability": "APP-AI-03@1",
+          "claim_id": "AI-03",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": null,
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No reviewed mapping",
+          "requirement": "REQ-AI-03@1",
+          "scope": "ai-triage-production",
+          "source": "SRC-AIMS-PROXY@1",
+          "status": "NOT_ASSESSED"
+        },
+        {
+          "applicability": "APP-IS-01@1",
+          "claim_id": "IS-01",
+          "eligible_receipt": "6bd2163e760f1f38d038e6300eb4babc095162e35578740a2d8f7215970cf8b7",
+          "implementation": "IMP-AC-001@1",
+          "mapping": "MAP-IS-01@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-AC-001@1",
+          "reason": "Reconciled eligible privileged human accounts",
+          "requirement": "REQ-IS-01@1",
+          "scope": "ledger-production",
+          "source": "SRC-ISMS-PROXY@1",
+          "status": "PASS"
+        },
+        {
+          "applicability": "APP-IS-02@1",
+          "claim_id": "IS-02",
+          "eligible_receipt": "9fc15b2326befe744fffafc7d6409672bb7f14d8f8787d597d95d929901dc4b5",
+          "implementation": "IMP-CM-001@1",
+          "mapping": "MAP-IS-02@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-CM-001@1",
+          "reason": "Evaluated every observed in-period change",
+          "requirement": "REQ-IS-02@1",
+          "scope": "ledger-production",
+          "source": "SRC-ISMS-PROXY@1",
+          "status": "PASS"
+        },
+        {
+          "applicability": "APP-IS-03@1",
+          "claim_id": "IS-03",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": null,
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No reviewed mapping",
+          "requirement": "REQ-IS-03@1",
+          "scope": "ledger-production",
+          "source": "SRC-ISMS-PROXY@1",
+          "status": "NOT_ASSESSED"
+        },
+        {
+          "applicability": "APP-SO-01@1",
+          "claim_id": "SO-01",
+          "eligible_receipt": "6bd2163e760f1f38d038e6300eb4babc095162e35578740a2d8f7215970cf8b7",
+          "implementation": "IMP-AC-001@1",
+          "mapping": "MAP-SO-01@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-AC-001@1",
+          "reason": "Reconciled eligible privileged human accounts",
+          "requirement": "REQ-SO-01@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "PASS"
+        },
+        {
+          "applicability": "APP-SO-02@1",
+          "claim_id": "SO-02",
+          "eligible_receipt": "9fc15b2326befe744fffafc7d6409672bb7f14d8f8787d597d95d929901dc4b5",
+          "implementation": "IMP-CM-001@1",
+          "mapping": "MAP-SO-02@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-CM-001@1",
+          "reason": "Evaluated every observed in-period change",
+          "requirement": "REQ-SO-02@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "PASS"
+        },
+        {
+          "applicability": "APP-SO-03@1",
+          "claim_id": "SO-03",
+          "eligible_receipt": null,
+          "implementation": "IMP-CM-001@1",
+          "mapping": "MAP-SO-03@1",
+          "period": [
+            "2026-11-01T00:00:00Z",
+            "2026-12-01T00:00:00Z"
+          ],
+          "procedure": "PROC-CM-001@1",
+          "reason": "No unique current implementation/procedure and matching intact receipt",
+          "requirement": "REQ-SO-03@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "UNKNOWN"
+        },
+        {
+          "applicability": "APP-SO-04@1",
+          "claim_id": "SO-04",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": "MAP-SO-04@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "Non-equivalent relation needs an explicit scoped test",
+          "requirement": "REQ-SO-04@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "PARTIAL_NOT_ASSESSED"
+        }
+      ],
+      "contract_digest": "fce7736a3f8df5c23e3f34ed0c715f7b91e11fcb6a088536e3d468dc03db470a",
+      "eligible_claims": 4,
+      "unique_eligible_receipts": 2
+    },
+    {
+      "case": "F19",
+      "claims": [
+        {
+          "applicability": "APP-AI-01@1",
+          "claim_id": "AI-01",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": "MAP-AI-01@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No unique current implementation/procedure and matching intact receipt",
+          "requirement": "REQ-AI-01@1",
+          "scope": "ai-triage-production",
+          "source": "SRC-AIMS-PROXY@1",
+          "status": "UNKNOWN"
+        },
+        {
+          "applicability": "APP-AI-02@1",
+          "claim_id": "AI-02",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": null,
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No reviewed mapping",
+          "requirement": "REQ-AI-02@1",
+          "scope": "ai-triage-production",
+          "source": "SRC-AIMS-PROXY@1",
+          "status": "NOT_ASSESSED"
+        },
+        {
+          "applicability": "APP-AI-03@1",
+          "claim_id": "AI-03",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": null,
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No reviewed mapping",
+          "requirement": "REQ-AI-03@1",
+          "scope": "ai-triage-production",
+          "source": "SRC-AIMS-PROXY@1",
+          "status": "NOT_ASSESSED"
+        },
+        {
+          "applicability": "APP-IS-01@1",
+          "claim_id": "IS-01",
+          "eligible_receipt": "9c7bbb861740b6c296cec6a5cf45ed432d462850b740c859b308a16adde6502f",
+          "implementation": "IMP-AC-001@1",
+          "mapping": "MAP-IS-01@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-AC-001@1",
+          "reason": "Required evidence insufficient",
+          "requirement": "REQ-IS-01@1",
+          "scope": "ledger-production",
+          "source": "SRC-ISMS-PROXY@1",
+          "status": "UNKNOWN"
+        },
+        {
+          "applicability": "APP-IS-02@1",
+          "claim_id": "IS-02",
+          "eligible_receipt": "5f687647c79d103841f4aec02ac4c85e69b5011c10a2996398e148f1c08cb26d",
+          "implementation": "IMP-CM-001@1",
+          "mapping": "MAP-IS-02@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-CM-001@1",
+          "reason": "Evaluated every observed in-period change",
+          "requirement": "REQ-IS-02@1",
+          "scope": "ledger-production",
+          "source": "SRC-ISMS-PROXY@1",
+          "status": "PASS"
+        },
+        {
+          "applicability": "APP-IS-03@1",
+          "claim_id": "IS-03",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": null,
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No reviewed mapping",
+          "requirement": "REQ-IS-03@1",
+          "scope": "ledger-production",
+          "source": "SRC-ISMS-PROXY@1",
+          "status": "NOT_ASSESSED"
+        },
+        {
+          "applicability": "APP-SO-01@1",
+          "claim_id": "SO-01",
+          "eligible_receipt": "9c7bbb861740b6c296cec6a5cf45ed432d462850b740c859b308a16adde6502f",
+          "implementation": "IMP-AC-001@1",
+          "mapping": "MAP-SO-01@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-AC-001@1",
+          "reason": "Required evidence insufficient",
+          "requirement": "REQ-SO-01@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "UNKNOWN"
+        },
+        {
+          "applicability": "APP-SO-02@1",
+          "claim_id": "SO-02",
+          "eligible_receipt": "5f687647c79d103841f4aec02ac4c85e69b5011c10a2996398e148f1c08cb26d",
+          "implementation": "IMP-CM-001@1",
+          "mapping": "MAP-SO-02@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-CM-001@1",
+          "reason": "Evaluated every observed in-period change",
+          "requirement": "REQ-SO-02@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "PASS"
+        },
+        {
+          "applicability": "APP-SO-03@1",
+          "claim_id": "SO-03",
+          "eligible_receipt": null,
+          "implementation": "IMP-CM-001@1",
+          "mapping": "MAP-SO-03@1",
+          "period": [
+            "2026-11-01T00:00:00Z",
+            "2026-12-01T00:00:00Z"
+          ],
+          "procedure": "PROC-CM-001@1",
+          "reason": "No unique current implementation/procedure and matching intact receipt",
+          "requirement": "REQ-SO-03@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "UNKNOWN"
+        },
+        {
+          "applicability": "APP-SO-04@1",
+          "claim_id": "SO-04",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": "MAP-SO-04@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "Non-equivalent relation needs an explicit scoped test",
+          "requirement": "REQ-SO-04@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "PARTIAL_NOT_ASSESSED"
+        }
+      ],
+      "contract_digest": "fce7736a3f8df5c23e3f34ed0c715f7b91e11fcb6a088536e3d468dc03db470a",
+      "eligible_claims": 4,
+      "unique_eligible_receipts": 2
+    },
+    {
+      "case": "F20",
+      "claims": [
+        {
+          "applicability": "APP-AI-01@1",
+          "claim_id": "AI-01",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": "MAP-AI-01@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No unique current implementation/procedure and matching intact receipt",
+          "requirement": "REQ-AI-01@1",
+          "scope": "ai-triage-production",
+          "source": "SRC-AIMS-PROXY@1",
+          "status": "UNKNOWN"
+        },
+        {
+          "applicability": "APP-AI-02@1",
+          "claim_id": "AI-02",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": null,
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No reviewed mapping",
+          "requirement": "REQ-AI-02@1",
+          "scope": "ai-triage-production",
+          "source": "SRC-AIMS-PROXY@1",
+          "status": "NOT_ASSESSED"
+        },
+        {
+          "applicability": "APP-AI-03@1",
+          "claim_id": "AI-03",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": null,
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No reviewed mapping",
+          "requirement": "REQ-AI-03@1",
+          "scope": "ai-triage-production",
+          "source": "SRC-AIMS-PROXY@1",
+          "status": "NOT_ASSESSED"
+        },
+        {
+          "applicability": "APP-IS-01@1",
+          "claim_id": "IS-01",
+          "eligible_receipt": "52c13f009fef0da269e78dce3872afde839656688c49b78c3437bc6a40037521",
+          "implementation": "IMP-AC-001@1",
+          "mapping": "MAP-IS-01@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-AC-001@1",
+          "reason": "No observed eligible human account; no affirmative operating conclusion",
+          "requirement": "REQ-IS-01@1",
+          "scope": "ledger-production",
+          "source": "SRC-ISMS-PROXY@1",
+          "status": "UNKNOWN"
+        },
+        {
+          "applicability": "APP-IS-02@1",
+          "claim_id": "IS-02",
+          "eligible_receipt": "d55ba2d166c0b6f098945d92888d83ecd71f65167b870d51d2200681dfed8429",
+          "implementation": "IMP-CM-001@1",
+          "mapping": "MAP-IS-02@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-CM-001@1",
+          "reason": "No observed executed change; no affirmative operating conclusion",
+          "requirement": "REQ-IS-02@1",
+          "scope": "ledger-production",
+          "source": "SRC-ISMS-PROXY@1",
+          "status": "UNKNOWN"
+        },
+        {
+          "applicability": "APP-IS-03@1",
+          "claim_id": "IS-03",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": null,
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "No reviewed mapping",
+          "requirement": "REQ-IS-03@1",
+          "scope": "ledger-production",
+          "source": "SRC-ISMS-PROXY@1",
+          "status": "NOT_ASSESSED"
+        },
+        {
+          "applicability": "APP-SO-01@1",
+          "claim_id": "SO-01",
+          "eligible_receipt": "52c13f009fef0da269e78dce3872afde839656688c49b78c3437bc6a40037521",
+          "implementation": "IMP-AC-001@1",
+          "mapping": "MAP-SO-01@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-AC-001@1",
+          "reason": "No observed eligible human account; no affirmative operating conclusion",
+          "requirement": "REQ-SO-01@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "UNKNOWN"
+        },
+        {
+          "applicability": "APP-SO-02@1",
+          "claim_id": "SO-02",
+          "eligible_receipt": "d55ba2d166c0b6f098945d92888d83ecd71f65167b870d51d2200681dfed8429",
+          "implementation": "IMP-CM-001@1",
+          "mapping": "MAP-SO-02@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": "PROC-CM-001@1",
+          "reason": "No observed executed change; no affirmative operating conclusion",
+          "requirement": "REQ-SO-02@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "UNKNOWN"
+        },
+        {
+          "applicability": "APP-SO-03@1",
+          "claim_id": "SO-03",
+          "eligible_receipt": null,
+          "implementation": "IMP-CM-001@1",
+          "mapping": "MAP-SO-03@1",
+          "period": [
+            "2026-11-01T00:00:00Z",
+            "2026-12-01T00:00:00Z"
+          ],
+          "procedure": "PROC-CM-001@1",
+          "reason": "No unique current implementation/procedure and matching intact receipt",
+          "requirement": "REQ-SO-03@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "UNKNOWN"
+        },
+        {
+          "applicability": "APP-SO-04@1",
+          "claim_id": "SO-04",
+          "eligible_receipt": null,
+          "implementation": null,
+          "mapping": "MAP-SO-04@1",
+          "period": [
+            "2026-12-01T00:00:00Z",
+            "2026-12-31T00:00:00Z"
+          ],
+          "procedure": null,
+          "reason": "Non-equivalent relation needs an explicit scoped test",
+          "requirement": "REQ-SO-04@1",
+          "scope": "ledger-production",
+          "source": "SRC-SOC-PROXY@1",
+          "status": "PARTIAL_NOT_ASSESSED"
+        }
+      ],
+      "contract_digest": "fce7736a3f8df5c23e3f34ed0c715f7b91e11fcb6a088536e3d468dc03db470a",
+      "eligible_claims": 4,
+      "unique_eligible_receipts": 2
+    }
+  ],
+  "contract_digest": "fce7736a3f8df5c23e3f34ed0c715f7b91e11fcb6a088536e3d468dc03db470a",
+  "label": "SYNTHETIC REVIEW; no real framework or human approval"
+}

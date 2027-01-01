@@ -1,0 +1,79 @@
+{
+  "events": [
+    {
+      "as_of": "2026-12-31T12:00:00Z",
+      "authority": "SIMULATION ONLY; no actual risk acceptance or closure",
+      "disposition": "OPEN_REVIEW_REQUIRED",
+      "finding_key": "fee8fa58837581e657b3942fbe594ea14da12a2573e9d1cb10b4a17bbbf1906c",
+      "historical_receipt": "6f43e6f154d0ca2254db87479e6c94a9996f6510530be6a931e4f790ed545589",
+      "observed_condition": "FAIL",
+      "reason": "No disposition recorded",
+      "review_id": null
+    },
+    {
+      "as_of": "2027-01-02T00:00:00Z",
+      "authority": "SIMULATION ONLY; no actual risk acceptance or closure",
+      "disposition": "TEMPORARY_EXCEPTION",
+      "finding_key": "fee8fa58837581e657b3942fbe594ea14da12a2573e9d1cb10b4a17bbbf1906c",
+      "historical_receipt": "6f43e6f154d0ca2254db87479e6c94a9996f6510530be6a931e4f790ed545589",
+      "observed_condition": "FAIL",
+      "reason": "Fictional disposition; observed failure remains",
+      "review_id": "eceba41763975d2e86c98519bb48ac7ad0c965cb4aa34e6158f7673798d4c6f3"
+    },
+    {
+      "as_of": "2027-01-07T00:00:00Z",
+      "authority": "SIMULATION ONLY; no actual risk acceptance or closure",
+      "disposition": "REOPENED",
+      "finding_key": "fee8fa58837581e657b3942fbe594ea14da12a2573e9d1cb10b4a17bbbf1906c",
+      "historical_receipt": "6f43e6f154d0ca2254db87479e6c94a9996f6510530be6a931e4f790ed545589",
+      "observed_condition": "FAIL",
+      "reason": "Review validity ended",
+      "review_id": "eceba41763975d2e86c98519bb48ac7ad0c965cb4aa34e6158f7673798d4c6f3"
+    },
+    {
+      "as_of": "2027-02-01T00:00:00Z",
+      "authority": "SIMULATION ONLY; no actual risk acceptance or closure",
+      "disposition": "CLOSED_IN_SIMULATION",
+      "finding_key": "fee8fa58837581e657b3942fbe594ea14da12a2573e9d1cb10b4a17bbbf1906c",
+      "historical_receipt": "6f43e6f154d0ca2254db87479e6c94a9996f6510530be6a931e4f790ed545589",
+      "observed_condition": "FAIL",
+      "reason": "Independent fictional retest review",
+      "review_id": "5ceea0c0eec05b2b5c806e591be753c7a9173d8b0b44f4bcd9ed336f2ee596d7"
+    }
+  ],
+  "historical_receipt": "6f43e6f154d0ca2254db87479e6c94a9996f6510530be6a931e4f790ed545589",
+  "label": "FICTIONAL review events; not actual approvals",
+  "records": [
+    {
+      "action": "TEMPORARY_EXCEPTION",
+      "actor": "FIXTURE-RISK-OWNER",
+      "context_digest": "6646d83a381950f833e68daf1e6900e3a3c8eebb75f181fafe369fe2ef1bc0dc",
+      "expires": "2027-01-07T00:00:00Z",
+      "finding_key": "fee8fa58837581e657b3942fbe594ea14da12a2573e9d1cb10b4a17bbbf1906c",
+      "issued": "2027-01-01T00:00:00Z",
+      "prior_receipt": "6f43e6f154d0ca2254db87479e6c94a9996f6510530be6a931e4f790ed545589",
+      "rationale": "Synthetic recovery window; failure remains open for monitoring.",
+      "retest_receipt": null,
+      "review_id": "eceba41763975d2e86c98519bb48ac7ad0c965cb4aa34e6158f7673798d4c6f3",
+      "risk_decision": "25e151ffef78931fceb1213d5e8964b865af641f6f7ab820ff6d72bdb2e93a6a",
+      "scope": "ledger-production",
+      "synthetic": true
+    },
+    {
+      "action": "APPROVE_CLOSURE",
+      "actor": "FIXTURE-REVIEWER",
+      "context_digest": "03fae062e893e23430e74b42faccba858e4f56c4d2620d76d2f7e68de77e31d0",
+      "expires": "2027-02-28T00:00:00Z",
+      "finding_key": "fee8fa58837581e657b3942fbe594ea14da12a2573e9d1cb10b4a17bbbf1906c",
+      "issued": "2027-01-31T13:00:00Z",
+      "prior_receipt": "6f43e6f154d0ca2254db87479e6c94a9996f6510530be6a931e4f790ed545589",
+      "rationale": "Synthetic independent review of later complete passing receipts.",
+      "retest_receipt": "1c4448cb9daee757acea92ebdc65a4fd1844dfd051db6a366be86efa88169baf",
+      "review_id": "5ceea0c0eec05b2b5c806e591be753c7a9173d8b0b44f4bcd9ed336f2ee596d7",
+      "risk_decision": "25e151ffef78931fceb1213d5e8964b865af641f6f7ab820ff6d72bdb2e93a6a",
+      "scope": "ledger-production",
+      "synthetic": true
+    }
+  ],
+  "risk_recommendation_unchanged": "RECOMMEND_TREATMENT"
+}
